@@ -34,7 +34,7 @@ repositories:
     function: "HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a fast"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "Apache 2.0"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -82,7 +82,7 @@ repositories:
     function: "motlab A video engine where every scene is code, and an agent skill that writes the scenes for you."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT atau Apache 2.0"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -94,7 +94,7 @@ repositories:
     function: "> **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "Per-skill (LICENSE.txt tiap skill)"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -166,7 +166,7 @@ repositories:
     function: "> [!IMPORTANT] > **This repository is deprecated.** For current Codex skill and plugin examples, use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own skills to Codex, follow"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "Lihat LICENSE; repo deprecated"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -370,7 +370,7 @@ repositories:
     function: "Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatically, as demonstrated in the videos of [3Blue1Brown](https://www.3blue1brown.com/). > [!NOTE]"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -406,7 +406,7 @@ repositories:
     function: "Motion Canvas Motion Canvas is two things:"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -490,7 +490,7 @@ repositories:
     function: "librosa `librosa` is a Python library for audio and music signal processing. It provides the foundational algorithms and tools required for building music information retrieval (MIR) systems."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "ISC"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -526,7 +526,7 @@ repositories:
     function: "[UI UX Pro Max](https://uupm.cc) An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -562,7 +562,7 @@ repositories:
     function: "FFmpeg README FFmpeg is a collection of libraries and tools to process multimedia content"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "LGPL/GPL campuran per komponen"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -574,7 +574,7 @@ repositories:
     function: "**Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of methods, most notably audio loudness. ---"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "Unlicense"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -610,7 +610,7 @@ repositories:
     function: "Muse Video Skills A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipeline"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -682,7 +682,7 @@ repositories:
     function: "Openverse is a search engine for openly-licensed media. Openverse"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT (kode); aset per item"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -694,7 +694,7 @@ repositories:
     function: "video-use Introducing **video-use** — edit videos with Claude Code. 100% open source."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -706,7 +706,7 @@ repositories:
     function: "**English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md) ---"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "AGPL-3.0"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
