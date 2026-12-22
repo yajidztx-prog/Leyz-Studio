@@ -1,4 +1,4 @@
-# Katalog repository Leyz-Studio — 63 repository unik.
+# Katalog repository Leyz-Studio — 63 record (62 unik + 1 POSSIBLE_DUPLICATE).
 # status: OBSERVED = README dibaca langsung dari GitHub 2026-12-22;
 # ESTIMATED = simpulan nama/konteks pengumpul; UNKNOWN = belum terverifikasi.
 # Teknologi & lisensi UNKNOWN kecuali disebut eksplisit di README yang dibaca.
@@ -187,14 +187,14 @@ repositories:
     name: "artemnovitckii/animation-skills"
     url: "https://github.com/artemnovitckii/animation-skills"
     category: "Animation & Motion"
-    function: "Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul."
+    function: "POSSIBLE_DUPLICATE dari artemnovitckii/claude-animation-skills; duplikasi belum terbukti, repository 404 per 22 Desember 2026, record dipertahankan."
     key_features: []
     technology: UNKNOWN
     license: UNKNOWN
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
-    verification_status: UNKNOWN
+    verification_status: POSSIBLE_DUPLICATE
   - id: artemnovitckii-claude-animation-skills
     name: "artemnovitckii/claude-animation-skills"
     url: "https://github.com/artemnovitckii/claude-animation-skills"
@@ -259,14 +259,14 @@ repositories:
     name: "franciscop/ola"
     url: "https://github.com/franciscop/ola"
     category: "Animation & Motion"
-    function: "Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul."
+    function: "Library animasi/ola (readme.md huruf kecil terverifikasi 2026-12-22)."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
-    verification_status: UNKNOWN
+    verification_status: OBSERVED
   - id: greensock-gsap-skills
     name: "greensock/gsap-skills"
     url: "https://github.com/greensock/gsap-skills"
@@ -279,18 +279,18 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
-  - id: immamdouhaboam-motion-graphics-skills
-    name: "imMamdouhaboam/motion-graphics-skills"
-    url: "https://github.com/imMamdouhaboam/motion-graphics-skills"
+  - id: immamdouhaboammar-motion-graphics-skills
+    name: "imMamdouhaboammar/motion-graphics-skills"
+    url: "https://github.com/imMamdouhaboammar/motion-graphics-skills"
     category: "Animation & Motion"
-    function: "Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul."
+    function: "Motion graphics skills untuk brand films dan kinetic typography (README terverifikasi 2026-12-22)."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "Proprietary and Confidential, All Rights Reserved (LICENSE dibaca 2026-12-22)"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
-    verification_status: UNKNOWN
+    verification_status: OBSERVED
   - id: jeremyckahn-shifty
     name: "jeremyckahn/shifty"
     url: "https://github.com/jeremyckahn/shifty"
@@ -387,18 +387,18 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
-  - id: mattypark-motion-graphics
-    name: "mattypark/Motion-Graphics"
-    url: "https://github.com/mattypark/Motion-Graphics"
+  - id: mattypark-motion-graphics-skill
+    name: "mattypark/Motion-graphics-skill"
+    url: "https://github.com/mattypark/Motion-graphics-skill"
     category: "Animation & Motion"
-    function: "Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul."
+    function: "Motion graphics skill (README terverifikasi 2026-12-22); tanpa file LICENSE, README menyatakan all rights reserved."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "All rights reserved (tanpa file LICENSE)"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
-    verification_status: UNKNOWN
+    verification_status: OBSERVED
   - id: motion-canvas-motion-canvas
     name: "motion-canvas/motion-canvas"
     url: "https://github.com/motion-canvas/motion-canvas"
@@ -727,7 +727,7 @@ repositories:
     name: "hackerlolord/roblox-shorts-skill-suite"
     url: "https://github.com/hackerlolord/roblox-shorts-skill-suite"
     category: "Video Production"
-    function: "Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul."
+    function: "Roblox Shorts skill suite menurut daftar pengumpul; repository 404 per 22 Desember 2026, terakhir terlihat 16 Desember 2026."
     key_features: []
     technology: UNKNOWN
     license: UNKNOWN
