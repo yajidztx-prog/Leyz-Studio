@@ -1,5 +1,5 @@
 # Katalog repository Leyz-Studio — 63 record (62 unik + 1 POSSIBLE_DUPLICATE).
-# source_status: OBSERVED = source dibaca langsung dari GitHub (katalog 2026-12-22, audit Batch 1, Batch 2, dan Batch 3 2026-12-23);
+# source_status: OBSERVED = source dibaca langsung dari GitHub (katalog 2026-12-22, audit Batch 1, Batch 2, Batch 3, dan Batch 4 2026-12-23);
 # ESTIMATED = simpulan nama/konteks pengumpul; UNKNOWN = belum terverifikasi.
 # Teknologi & lisensi UNKNOWN kecuali disebut eksplisit di README yang dibaca.
 repositories:
@@ -122,7 +122,7 @@ repositories:
     function: "Cookiy AI — Open-Source User Research Skill for AI Agents **Cookiy AI User Research Skill** is the open-source, MIT-licensed agent skill powered by the world's first agentic AI user researcher. Plan, run, and synthesize "
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -136,7 +136,7 @@ repositories:
     function: "Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, anal"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -150,7 +150,7 @@ repositories:
     function: "Skills For Designers and Engineers For designers and engineers to help them build better user interfaces."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -164,7 +164,7 @@ repositories:
     function: "Animation skills for Claude Code and Codex Two free, MIT licensed agent skills. Your agent draws the graphic, animates it and hands you code or transparent video."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -178,7 +178,7 @@ repositories:
     function: "Plugins This repository contains a curated collection of Codex plugin examples."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "ESTIMATED"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -234,7 +234,7 @@ repositories:
     function: "Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished vertical animation. No footage, no editing app, and everything renders on your own computer."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -262,7 +262,7 @@ repositories:
     function: "Camel Motion Pack 1.0.0 Panel CEP untuk After Effects 2024 di Windows. Ada 14 alat, 18 gaya animasi teks dan empat bentuk kursor. Tema utama memakai gradasi merah maroon dengan siluet unta di bukit pasir."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -528,7 +528,7 @@ repositories:
     function: "Manim Skill **Create videos like you write code, with your coding agent**"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -682,7 +682,7 @@ repositories:
     function: "Muse Hub Punya beberapa akun Muse dan capek pindah browser terus? Muse Hub menyimpan tiap akun di ruangnya sendiri. Login sekali, sesinya tetap terpisah dari akun lain. Kamu tinggal klik akun yang mau dipakai."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "UNKNOWN"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -696,7 +696,7 @@ repositories:
     function: "Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -724,7 +724,7 @@ repositories:
     function: "virtual-office-muse A Muse-native skill for building a 3D Virtual Office in Muse from scratch — for a content creator or a small content team."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -738,7 +738,7 @@ repositories:
     function: "> [!WARNING] > muse2gate ini bukan produk resmi Meta atau Muse, dan nggak ada afiliasinya sama Meta. Jalurnya nggak resmi, jadi sewaktu-waktu bisa berhenti jalan kalau protokolnya berubah. Pakai akun kamu sendiri aja ya,"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -766,7 +766,7 @@ repositories:
     function: "**Muse Deck** keeps several [muse.ai](https://muse.ai) accounts signed in side by side, each in its own isolated profile (logins never"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -780,7 +780,7 @@ repositories:
     function: "mused **Unofficial muse ACP & MCP Server for personal [Muse](https://muse.ai/) cloud agents.**"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
