@@ -1,5 +1,5 @@
 # Katalog Leyz-Studio — 63 record. Audit Batch 1-4 dan closing 2026-12-23.
-# Tahap 1 Knowledge Hub: entity_type, subcategory, additional_categories, capability_tags, evidence_status.
+# Tahap 1-2 Knowledge Hub: entity/tags dan informasi teknis OBSERVED/UNKNOWN.
 repositories:
 - id: alchemist0823-three-quarks
   name: Alchemist0823/three.quarks
@@ -26,6 +26,12 @@ repositories:
   - rendering
   - threejs
   evidence_status: OBSERVED
+  dependencies: OBSERVED three >=0.182.0, quarks.core
+  compatibility: OBSERVED Linux SwiftShader; GPU UNKNOWN
+  security_risks: OBSERVED tanpa fetch/subprocess pada dist
+  usage_method: Library partikel Three.js
+  integration_needs: Butuh Three.js >=0.182, bukan r160
+  license_limits: MIT
 - id: el4cteo-blender-skills
   name: EL4CTEO/blender-skills
   url: https://github.com/EL4CTEO/blender-skills
@@ -51,6 +57,12 @@ repositories:
   - blender-3d
   - rendering
   evidence_status: OBSERVED
+  dependencies: OBSERVED Blender 5.2 LTS/5.3, Python bpy
+  compatibility: OBSERVED Linux Blender 5.3.1; Windows/Android UNKNOWN
+  security_risks: OBSERVED subprocess Blender, tanpa jaringan pada file diaudit
+  usage_method: Skill headless render_batch
+  integration_needs: Folder terpisah, percent/samples eksplisit
+  license_limits: MIT
 - id: heygen-com-hyperframes
   name: heygen-com/hyperframes
   url: https://github.com/heygen-com/hyperframes
@@ -76,6 +88,12 @@ repositories:
   - rendering
   - video
   evidence_status: OBSERVED
+  dependencies: OBSERVED monorepo, Puppeteer, FFmpeg; rincian UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: OBSERVED telemetri PostHog dengan opt-out HYPERFRAMES_NO_TELEMETRY/DO_NOT_TRACK
+  usage_method: NOT_TESTED, tidak diinstal
+  integration_needs: Hanya bila HTML/GSAP dibutuhkan, telemetri mati
+  license_limits: Apache 2.0
 - id: pmndrs-react-three-rapier
   name: pmndrs/react-three-rapier
   url: https://github.com/pmndrs/react-three-rapier
@@ -98,6 +116,12 @@ repositories:
   - rendering
   - threejs
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: remotion-dev-skills
   name: remotion-dev/skills
   url: https://github.com/remotion-dev/skills
@@ -120,6 +144,12 @@ repositories:
   - motion-graphics
   - rendering
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku)
 - id: sharriffajar-rustren
   name: sharriffajar/rustren
   url: https://github.com/sharriffajar/rustren
@@ -144,6 +174,12 @@ repositories:
   - rendering
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: AGPL-3.0
 - id: staryone-motlab
   name: staryone/motlab
   url: https://github.com/staryone/motlab
@@ -167,6 +203,13 @@ repositories:
   - rendering
   - video
   evidence_status: OBSERVED
+  dependencies: 'OBSERVED: mediabunny 1.66.5, Node >=24, Chrome/Chromium, FFmpeg'
+  compatibility: OBSERVED Linux; Windows/Android UNKNOWN
+  security_risks: OBSERVED subprocess Chrome/FFmpeg, fetch lokal viewer, update eksplisit; tanpa telemetri
+    teramati
+  usage_method: CLI render scene canvas lokal
+  integration_needs: Folder terpisah, --ignore-scripts, CHROME eksplisit
+  license_limits: MIT atau Apache 2.0
 - id: anthropics-skills
   name: anthropics/skills
   url: https://github.com/anthropics/skills
@@ -190,6 +233,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: Per-skill (LICENSE.txt tiap skill)
 - id: cookiy-ai-user-research-skill
   name: cookiy-ai/user-research-skill
   url: https://github.com/cookiy-ai/user-research-skill
@@ -214,6 +263,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: coreyhaines31-marketingskills
   name: coreyhaines31/marketingskills
   url: https://github.com/coreyhaines31/marketingskills
@@ -238,6 +293,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: emilkowalski-skills
   name: emilkowalski/skills
   url: https://github.com/emilkowalski/skills
@@ -260,6 +321,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: kelvinkn17-skills
   name: kelvinkn17/skills
   url: https://github.com/kelvinkn17/skills
@@ -284,6 +351,12 @@ repositories:
   - animation
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: openai-plugins
   name: openai/plugins
   url: https://github.com/openai/plugins
@@ -306,6 +379,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: ESTIMATED
 - id: openai-skills
   name: openai/skills
   url: https://github.com/openai/skills
@@ -330,6 +409,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: Lihat LICENSE; repo deprecated
 - id: airbnb-lottie-web
   name: airbnb/lottie-web
   url: https://github.com/airbnb/lottie-web
@@ -356,6 +441,12 @@ repositories:
   - lottie
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: artemnovitckii-animation-skills
   name: artemnovitckii/animation-skills
   url: https://github.com/artemnovitckii/animation-skills
@@ -378,6 +469,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: POSSIBLE_DUPLICATE
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: UNKNOWN
 - id: artemnovitckii-claude-animation-skills
   name: artemnovitckii/claude-animation-skills
   url: https://github.com/artemnovitckii/claude-animation-skills
@@ -403,6 +500,12 @@ repositories:
   - motion-graphics
   - rendering
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: bangtutorial-bang-motion
   name: bangtutorial/bang-motion
   url: https://github.com/bangtutorial/bang-motion
@@ -425,6 +528,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: camelmurder-camel-motion-pack
   name: Camelmurder/Camel-Motion-pack
   url: https://github.com/Camelmurder/Camel-Motion-pack
@@ -450,6 +559,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: createjs-tweenjs
   name: CreateJS/TweenJS
   url: https://github.com/CreateJS/TweenJS
@@ -474,6 +589,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: flohoeller-affectui
   name: flohoeller/affectui
   url: https://github.com/flohoeller/affectui
@@ -496,6 +617,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: franciscop-ola
   name: franciscop/ola
   url: https://github.com/franciscop/ola
@@ -518,6 +645,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: greensock-gsap-skills
   name: greensock/gsap-skills
   url: https://github.com/greensock/gsap-skills
@@ -540,6 +673,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: immamdouhaboammar-motion-graphics-skills
   name: imMamdouhaboammar/motion-graphics-skills
   url: https://github.com/imMamdouhaboammar/motion-graphics-skills
@@ -563,6 +702,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: Proprietary and Confidential, All Rights Reserved (LICENSE dibaca 2026-12-22)
 - id: jeremyckahn-shifty
   name: jeremyckahn/shifty
   url: https://github.com/jeremyckahn/shifty
@@ -585,6 +730,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: jonobr1-two-js
   name: jonobr1/two.js
   url: https://github.com/jonobr1/two.js
@@ -611,6 +762,12 @@ repositories:
   - motion-graphics
   - rendering
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: juliangarnier-anime
   name: juliangarnier/anime
   url: https://github.com/juliangarnier/anime
@@ -634,6 +791,12 @@ repositories:
   - canvas-2d
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: konvajs-konva
   name: konvajs/konva
   url: https://github.com/konvajs/konva
@@ -660,6 +823,12 @@ repositories:
   - canvas-2d
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: lottiefiles-motion-design-skill
   name: LottieFiles/motion-design-skill
   url: https://github.com/LottieFiles/motion-design-skill
@@ -684,6 +853,12 @@ repositories:
   - lottie
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: lume-lume
   name: lume/lume
   url: https://github.com/lume/lume
@@ -708,6 +883,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: manimcommunity-manim
   name: ManimCommunity/manim
   url: https://github.com/ManimCommunity/manim
@@ -734,6 +915,12 @@ repositories:
   - motion-graphics
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: mattdesl-gifenc
   name: mattdesl/gifenc
   url: https://github.com/mattdesl/gifenc
@@ -756,6 +943,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: mattypark-motion-graphics-skill
   name: mattypark/Motion-graphics-skill
   url: https://github.com/mattypark/Motion-graphics-skill
@@ -780,6 +973,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: All rights reserved (tanpa file LICENSE)
 - id: motion-canvas-motion-canvas
   name: motion-canvas/motion-canvas
   url: https://github.com/motion-canvas/motion-canvas
@@ -803,6 +1002,12 @@ repositories:
   - canvas-2d
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: motiondivision-motion
   name: motiondivision/motion
   url: https://github.com/motiondivision/motion
@@ -825,6 +1030,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: systoai-design-astra-animation
   name: systoai-design/astra-animation
   url: https://github.com/systoai-design/astra-animation
@@ -850,6 +1061,12 @@ repositories:
   - animation
   - motion-graphics
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT kecuali docs/media dan soundtrack
 - id: tioprtma-yo-motion-lyric-skill
   name: tioprtma/yo-motion-lyric-skill
   url: https://github.com/tioprtma/yo-motion-lyric-skill
@@ -878,6 +1095,12 @@ repositories:
   - motion-graphics
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: PolyForm Noncommercial 1.0.0 (font OFL-1.1)
 - id: yusuke710-manim-skill
   name: Yusuke710/manim-skill
   url: https://github.com/Yusuke710/manim-skill
@@ -901,6 +1124,12 @@ repositories:
   - motion-graphics
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: zainalsalamun-naltech-motion-skills
   name: zainalsalamun/naltech-motion-skills
   url: https://github.com/zainalsalamun/naltech-motion-skills
@@ -927,6 +1156,12 @@ repositories:
   - motion-graphics
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: adityaputrabramasta-vscode-lyric-studio
   name: adityaputrabramasta/vscode-lyric-studio
   url: https://github.com/adityaputrabramasta/vscode-lyric-studio
@@ -952,6 +1187,12 @@ repositories:
   - lyrics-video
   - typography
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: librosa-librosa
   name: librosa/librosa
   url: https://github.com/librosa/librosa
@@ -976,6 +1217,12 @@ repositories:
   - audio
   - music
   evidence_status: OBSERVED
+  dependencies: OBSERVED Python, setuptools
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: Library analisis audio
+  integration_needs: Persetujuan instalasi terpisah
+  license_limits: ISC
 - id: annnguyentt-anatomy-reveal-skill
   name: annnguyentt/anatomy-reveal-skill
   url: https://github.com/annnguyentt/anatomy-reveal-skill
@@ -999,6 +1246,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: lucasmarkes-hairline
   name: lucasmarkes/hairline
   url: https://github.com/lucasmarkes/hairline
@@ -1022,6 +1275,12 @@ repositories:
   capability_tags:
   - threejs
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: nextlevelbuilder-ui-ux-pro-max-skill
   name: nextlevelbuilder/ui-ux-pro-max-skill
   url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
@@ -1045,6 +1304,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: wheresryan22-anatomy
   name: wheresryan22/anatomy
   url: https://github.com/wheresryan22/anatomy
@@ -1066,6 +1331,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: cocopon-tweakpane
   name: cocopon/tweakpane
   url: https://github.com/cocopon/tweakpane
@@ -1087,6 +1358,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: ffmpeg-ffmpeg
   name: FFmpeg/FFmpeg
   url: https://github.com/FFmpeg/FFmpeg
@@ -1108,6 +1385,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: LGPL/GPL campuran per komponen
 - id: wyattblue-auto-editor
   name: WyattBlue/auto-editor
   url: https://github.com/WyattBlue/auto-editor
@@ -1132,6 +1415,12 @@ repositories:
   - audio
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: Unlicense
 - id: andikachr-muse-hub-releases
   name: andikachr/muse-hub-releases
   url: https://github.com/andikachr/muse-hub-releases
@@ -1157,6 +1446,12 @@ repositories:
   capability_tags:
   - muse
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: UNKNOWN
 - id: bndrwe-bob
   name: bndrwe/bob
   url: https://github.com/bndrwe/bob
@@ -1179,6 +1474,12 @@ repositories:
   - muse
   - rendering
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: bungrahman-muse-video-skills
   name: bungrahman/muse-video-skills
   url: https://github.com/bungrahman/muse-video-skills
@@ -1206,6 +1507,12 @@ repositories:
   - video
   - youtube
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: bungrahman-virtual-office-muse
   name: bungrahman/virtual-office-muse
   url: https://github.com/bungrahman/virtual-office-muse
@@ -1229,6 +1536,12 @@ repositories:
   capability_tags:
   - muse
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: h4rcakedv-muse2gate
   name: h4rcakedv/muse2gate
   url: https://github.com/h4rcakedv/muse2gate
@@ -1255,6 +1568,12 @@ repositories:
   capability_tags:
   - muse
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: hiwise-qm-muse-skill
   name: hiwise/qm-muse-skill
   url: https://github.com/hiwise/qm-muse-skill
@@ -1278,6 +1597,12 @@ repositories:
   capability_tags:
   - muse
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: moccalatte-muse-deck
   name: moccalatte/muse-deck
   url: https://github.com/moccalatte/muse-deck
@@ -1302,6 +1627,12 @@ repositories:
   capability_tags:
   - muse
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: yodeput-mused
   name: yodeput/mused
   url: https://github.com/yodeput/mused
@@ -1324,6 +1655,12 @@ repositories:
   capability_tags:
   - muse
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: wordpress-openverse
   name: WordPress/openverse
   url: https://github.com/WordPress/openverse
@@ -1345,6 +1682,12 @@ repositories:
   capability_tags:
   - UNKNOWN
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT (kode); aset per item
 - id: browser-use-video-use
   name: browser-use/video-use
   url: https://github.com/browser-use/video-use
@@ -1366,6 +1709,12 @@ repositories:
   capability_tags:
   - video
   evidence_status: OBSERVED
+  dependencies: OBSERVED Python >=3.10, requests, librosa
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN jalur jaringan/browser/kredensial
+  usage_method: Skill editing video
+  integration_needs: Audit source dulu, tanpa kredensial
+  license_limits: MIT
 - id: calesthio-openmontage
   name: calesthio/OpenMontage
   url: https://github.com/calesthio/OpenMontage
@@ -1389,6 +1738,12 @@ repositories:
   capability_tags:
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: AGPL-3.0
 - id: fahniazz-claude-shorts-skills
   name: fahniazz/claude-shorts-skills
   url: https://github.com/fahniazz/claude-shorts-skills
@@ -1411,6 +1766,12 @@ repositories:
   - short-form
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: hackerlolord-roblox-shorts-skill-suite
   name: hackerlolord/roblox-shorts-skill-suite
   url: https://github.com/hackerlolord/roblox-shorts-skill-suite
@@ -1433,6 +1794,12 @@ repositories:
   - short-form
   - video
   evidence_status: UNKNOWN
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: UNKNOWN
 - id: jakeschincariol-youtube-agent-skill
   name: Jakeschincariol/youtube-agent-skill
   url: https://github.com/Jakeschincariol/youtube-agent-skill
@@ -1457,6 +1824,12 @@ repositories:
   - video
   - youtube
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: MIT
 - id: juneyaooo-rea-video
   name: JuneYaooo/rea-video
   url: https://github.com/JuneYaooo/rea-video
@@ -1480,3 +1853,9 @@ repositories:
   capability_tags:
   - video
   evidence_status: OBSERVED
+  dependencies: UNKNOWN
+  compatibility: UNKNOWN
+  security_risks: UNKNOWN
+  usage_method: UNKNOWN
+  integration_needs: Pemeriksaan dan persetujuan sebelum instalasi/integrasi
+  license_limits: Apache 2.0
