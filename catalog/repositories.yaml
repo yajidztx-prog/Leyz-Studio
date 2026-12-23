@@ -1,889 +1,1482 @@
-# Katalog repository Leyz-Studio — 63 record (62 unik + 1 POSSIBLE_DUPLICATE).
-# source_status: OBSERVED = source dibaca langsung dari GitHub (katalog 2026-12-22, audit Batch 1, Batch 2, Batch 3, dan Batch 4 2026-12-23);
-# ESTIMATED = simpulan nama/konteks pengumpul; UNKNOWN = belum terverifikasi.
-# Teknologi & lisensi UNKNOWN kecuali disebut eksplisit di README yang dibaca.
+# Katalog Leyz-Studio — 63 record. Audit Batch 1-4 dan closing 2026-12-23.
+# Tahap 1 Knowledge Hub: entity_type, subcategory, additional_categories, capability_tags, evidence_status.
 repositories:
-  - id: alchemist0823-three-quarks
-    name: "Alchemist0823/three.quarks"
-    url: "https://github.com/Alchemist0823/three.quarks"
-    category: "3D & Rendering"
-    function: "three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js](https://threejs.org), written in TypeScript."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: el4cteo-blender-skills
-    name: "EL4CTEO/blender-skills"
-    url: "https://github.com/EL4CTEO/blender-skills"
-    category: "3D & Rendering"
-    function: "Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate, render and verify exports in **Blender 5.2 LTS and 5.3**. Each skill teaches the agent how to approach a Blender task, whic"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: heygen-com-hyperframes
-    name: "heygen-com/hyperframes"
-    url: "https://github.com/heygen-com/hyperframes"
-    category: "3D & Rendering"
-    function: "HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a fast"
-    key_features: []
-    technology: UNKNOWN
-    license: "Apache 2.0"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: pmndrs-react-three-rapier
-    name: "pmndrs/react-three-rapier"
-    url: "https://github.com/pmndrs/react-three-rapier"
-    category: "3D & Rendering"
-    function: "Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: remotion-dev-skills
-    name: "remotion-dev/skills"
-    url: "https://github.com/remotion-dev/skills"
-    category: "3D & Rendering"
-    function: "Remotion Agent Skills The official [Remotion](https://www.remotion.dev/) Agent Skills."
-    key_features: []
-    technology: UNKNOWN
-    license: "UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku)"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: sharriffajar-rustren
-    name: "sharriffajar/rustren"
-    url: "https://github.com/sharriffajar/rustren"
-    category: "3D & Rendering"
-    function: "rustren Browserless video render engine in Rust — built to be **fast** and **predictable for AI-generated video**."
-    key_features: []
-    technology: UNKNOWN
-    license: "AGPL-3.0"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: staryone-motlab
-    name: "staryone/motlab"
-    url: "https://github.com/staryone/motlab"
-    category: "3D & Rendering"
-    function: "motlab A video engine where every scene is code, and an agent skill that writes the scenes for you."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT atau Apache 2.0"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: anthropics-skills
-    name: "anthropics/skills"
-    url: "https://github.com/anthropics/skills"
-    category: "AI & Agent Skills"
-    function: "> **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills"
-    key_features: []
-    technology: UNKNOWN
-    license: "Per-skill (LICENSE.txt tiap skill)"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: cookiy-ai-user-research-skill
-    name: "cookiy-ai/user-research-skill"
-    url: "https://github.com/cookiy-ai/user-research-skill"
-    category: "AI & Agent Skills"
-    function: "Cookiy AI — Open-Source User Research Skill for AI Agents **Cookiy AI User Research Skill** is the open-source, MIT-licensed agent skill powered by the world's first agentic AI user researcher. Plan, run, and synthesize "
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: coreyhaines31-marketingskills
-    name: "coreyhaines31/marketingskills"
-    url: "https://github.com/coreyhaines31/marketingskills"
-    category: "AI & Agent Skills"
-    function: "Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, anal"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: emilkowalski-skills
-    name: "emilkowalski/skills"
-    url: "https://github.com/emilkowalski/skills"
-    category: "AI & Agent Skills"
-    function: "Skills For Designers and Engineers For designers and engineers to help them build better user interfaces."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: kelvinkn17-skills
-    name: "kelvinkn17/skills"
-    url: "https://github.com/kelvinkn17/skills"
-    category: "AI & Agent Skills"
-    function: "Animation skills for Claude Code and Codex Two free, MIT licensed agent skills. Your agent draws the graphic, animates it and hands you code or transparent video."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: openai-plugins
-    name: "openai/plugins"
-    url: "https://github.com/openai/plugins"
-    category: "AI & Agent Skills"
-    function: "Plugins This repository contains a curated collection of Codex plugin examples."
-    key_features: []
-    technology: UNKNOWN
-    license: "ESTIMATED"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: openai-skills
-    name: "openai/skills"
-    url: "https://github.com/openai/skills"
-    category: "AI & Agent Skills"
-    function: "> [!IMPORTANT] > **This repository is deprecated.** For current Codex skill and plugin examples, use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own skills to Codex, follow"
-    key_features: []
-    technology: UNKNOWN
-    license: "Lihat LICENSE; repo deprecated"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: airbnb-lottie-web
-    name: "airbnb/lottie-web"
-    url: "https://github.com/airbnb/lottie-web"
-    category: "Animation & Motion"
-    function: "Lottie for Web, [Android](https://github.com/airbnb/lottie-android), [iOS](https://github.com/airbnb/lottie-ios), [React Native](https://github.com/airbnb/lottie-react-native), and [Windows](https://aka.ms/lottie) Lottie"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: artemnovitckii-animation-skills
-    name: "artemnovitckii/animation-skills"
-    url: "https://github.com/artemnovitckii/animation-skills"
-    category: "Animation & Motion"
-    function: "POSSIBLE_DUPLICATE dari claude-animation-skills; duplikasi belum terbukti, URL 404 per 2026-12-23, record dipertahankan."
-    key_features: []
-    technology: UNKNOWN
-    license: UNKNOWN
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: POSSIBLE_DUPLICATE
-    source_status: POSSIBLE_DUPLICATE
-    test_status: NOT_TESTED
-  - id: artemnovitckii-claude-animation-skills
-    name: "artemnovitckii/claude-animation-skills"
-    url: "https://github.com/artemnovitckii/claude-animation-skills"
-    category: "Animation & Motion"
-    function: "Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished vertical animation. No footage, no editing app, and everything renders on your own computer."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: bangtutorial-bang-motion
-    name: "bangtutorial/bang-motion"
-    url: "https://github.com/bangtutorial/bang-motion"
-    category: "Animation & Motion"
-    function: "Bang Motion **An agent skill that turns your AI coding agent into a motion designer.**<br>"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: camelmurder-camel-motion-pack
-    name: "Camelmurder/Camel-Motion-pack"
-    url: "https://github.com/Camelmurder/Camel-Motion-pack"
-    category: "Animation & Motion"
-    function: "Camel Motion Pack 1.0.0 Panel CEP untuk After Effects 2024 di Windows. Ada 14 alat, 18 gaya animasi teks dan empat bentuk kursor. Tema utama memakai gradasi merah maroon dengan siluet unta di bukit pasir."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: createjs-tweenjs
-    name: "CreateJS/TweenJS"
-    url: "https://github.com/CreateJS/TweenJS"
-    category: "Animation & Motion"
-    function: "TweenJS TweenJS is a simple tweening library for use in Javascript. It was developed to integrate well with the EaselJS library,"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: flohoeller-affectui
-    name: "flohoeller/affectui"
-    url: "https://github.com/flohoeller/affectui"
-    category: "Animation & Motion"
-    function: "&nbsp;·&nbsp; &nbsp;·&nbsp;"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: franciscop-ola
-    name: "franciscop/ola"
-    url: "https://github.com/franciscop/ola"
-    category: "Animation & Motion"
-    function: "Library animasi/ola (readme.md huruf kecil terverifikasi 2026-12-22)."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: greensock-gsap-skills
-    name: "greensock/gsap-skills"
-    url: "https://github.com/greensock/gsap-skills"
-    category: "Animation & Motion"
-    function: "```text ██████╗ ███████╗ █████╗ ██████╗"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: immamdouhaboammar-motion-graphics-skills
-    name: "imMamdouhaboammar/motion-graphics-skills"
-    url: "https://github.com/imMamdouhaboammar/motion-graphics-skills"
-    category: "Animation & Motion"
-    function: "RECORD_ONLY: proprietary All Rights Reserved; jangan jalankan, instal, salin, atau integrasikan."
-    key_features: []
-    technology: UNKNOWN
-    license: "Proprietary and Confidential, All Rights Reserved (LICENSE dibaca 2026-12-22)"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-    usage_status: RECORD_ONLY
-  - id: jeremyckahn-shifty
-    name: "jeremyckahn/shifty"
-    url: "https://github.com/jeremyckahn/shifty"
-    category: "Animation & Motion"
-    function: "Shifty - The fastest TypeScript animation engine on the web - `main`: [![CI](https://github.com/jeremyckahn/shifty/workflows/CI/badge.svg?branch=main)](https://github.com/jeremyckahn/shifty/actions?query=workflow%3ACI+br"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: jonobr1-two-js
-    name: "jonobr1/two.js"
-    url: "https://github.com/jonobr1/two.js"
-    category: "Animation & Motion"
-    function: "Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render in multiple contexts: webgl, canvas2d, and svg."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: juliangarnier-anime
-    name: "juliangarnier/anime"
-    url: "https://github.com/juliangarnier/anime"
-    category: "Animation & Motion"
-    function: "Anime.js It works with CSS, SVG, HTML, WebGL, WebGPU and Canvas2D objects."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: konvajs-konva
-    name: "konvajs/konva"
-    url: "https://github.com/konvajs/konva"
-    category: "Animation & Motion"
-    function: "Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape its own events, drag behavior, transforms, animation, cache, and export controls. Use Konva for design editors, white"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: lottiefiles-motion-design-skill
-    name: "LottieFiles/motion-design-skill"
-    url: "https://github.com/LottieFiles/motion-design-skill"
-    category: "Animation & Motion"
-    function: "src=\"https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1\" alt=\"dotLottie Animation\""
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: lume-lume
-    name: "lume/lume"
-    url: "https://github.com/lume/lume"
-    category: "Animation & Motion"
-    function: "<a href=\"//lume.io\"><img src=\"./logo.svg\" width=\"200\" alt=\"LUME\" title=\"LUME\" /></a> **A toolkit that simplifies the creation of rich and interactive 2D or 3D experiences.**"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: manimcommunity-manim
-    name: "ManimCommunity/manim"
-    url: "https://github.com/ManimCommunity/manim"
-    category: "Animation & Motion"
-    function: "Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatically, as demonstrated in the videos of [3Blue1Brown](https://www.3blue1brown.com/). > [!NOTE]"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: mattdesl-gifenc
-    name: "mattdesl/gifenc"
-    url: "https://github.com/mattdesl/gifenc"
-    category: "Animation & Motion"
-    function: "gifenc A fast and lightweight pure-JavaScript GIF encoder. Features:"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: mattypark-motion-graphics-skill
-    name: "mattypark/Motion-graphics-skill"
-    url: "https://github.com/mattypark/Motion-graphics-skill"
-    category: "Animation & Motion"
-    function: "RECORD_ONLY: all rights reserved tanpa file LICENSE; jangan jalankan, instal, salin, atau integrasikan."
-    key_features: []
-    technology: UNKNOWN
-    license: "All rights reserved (tanpa file LICENSE)"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-    usage_status: RECORD_ONLY
-  - id: motion-canvas-motion-canvas
-    name: "motion-canvas/motion-canvas"
-    url: "https://github.com/motion-canvas/motion-canvas"
-    category: "Animation & Motion"
-    function: "Motion Canvas Motion Canvas is two things:"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: motiondivision-motion
-    name: "motiondivision/motion"
-    url: "https://github.com/motiondivision/motion"
-    category: "Animation & Motion"
-    function: "An open source animation library<br />for JavaScript, React and Vue ```bash"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: systoai-design-astra-animation
-    name: "systoai-design/astra-animation"
-    url: "https://github.com/systoai-design/astra-animation"
-    category: "Animation & Motion"
-    function: "astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding agent to direct a launch film like a motion studio would: one camera journey, characters that carry the story across every cut, m"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT kecuali docs/media dan soundtrack"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: tioprtma-yo-motion-lyric-skill
-    name: "tioprtma/yo-motion-lyric-skill"
-    url: "https://github.com/tioprtma/yo-motion-lyric-skill"
-    category: "Animation & Motion"
-    function: "YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps** motion-lyric videos in **Remotion** from a single audio file — compatible with **Google Antigravity, Claude "
-    key_features: []
-    technology: UNKNOWN
-    license: "PolyForm Noncommercial 1.0.0 (font OFL-1.1)"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: yusuke710-manim-skill
-    name: "Yusuke710/manim-skill"
-    url: "https://github.com/Yusuke710/manim-skill"
-    category: "Animation & Motion"
-    function: "Manim Skill **Create videos like you write code, with your coding agent**"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: zainalsalamun-naltech-motion-skills
-    name: "zainalsalamun/naltech-motion-skills"
-    url: "https://github.com/zainalsalamun/naltech-motion-skills"
-    category: "Animation & Motion"
-    function: "Naltech Motion Skills Open-source **Agent Skills** (mengikuti standar modular [Agent Skills / `remotion-dev/skills`](https://github.com/remotion-dev/skills)) untuk membuat video animasi langsung dengan kode — **Kartun Po"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: adityaputrabramasta-vscode-lyric-studio
-    name: "adityaputrabramasta/vscode-lyric-studio"
-    url: "https://github.com/adityaputrabramasta/vscode-lyric-studio"
-    category: "Audio"
-    function: "⚡ VS Code Lyric Studio Studio-grade 3D Curved OLED Monitor Kinetic Coding Typography Engine & AI Agent Skill"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: librosa-librosa
-    name: "librosa/librosa"
-    url: "https://github.com/librosa/librosa"
-    category: "Audio"
-    function: "librosa `librosa` is a Python library for audio and music signal processing. It provides the foundational algorithms and tools required for building music information retrieval (MIR) systems."
-    key_features: []
-    technology: UNKNOWN
-    license: "ISC"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: annnguyentt-anatomy-reveal-skill
-    name: "annnguyentt/anatomy-reveal-skill"
-    url: "https://github.com/annnguyentt/anatomy-reveal-skill"
-    category: "Design"
-    function: "Anatomy Reveal An agent skill that builds **any physical object** as a crafted isometric anatomy figure (many small, real, convex parts, ink on paper) and turns it into two things:"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: lucasmarkes-hairline
-    name: "lucasmarkes/hairline"
-    url: "https://github.com/lucasmarkes/hairline"
-    category: "Design"
-    function: "hairline Thirty-three isometric line figures that answer the pointer. For React and for anything with a DOM."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: nextlevelbuilder-ui-ux-pro-max-skill
-    name: "nextlevelbuilder/ui-ux-pro-max-skill"
-    url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-    category: "Design"
-    function: "[UI UX Pro Max](https://uupm.cc) An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: wheresryan22-anatomy
-    name: "wheresryan22/anatomy"
-    url: "https://github.com/wheresryan22/anatomy"
-    category: "Design"
-    function: "&nbsp; &nbsp;"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: cocopon-tweakpane
-    name: "cocopon/tweakpane"
-    url: "https://github.com/cocopon/tweakpane"
-    category: "Developer Tools"
-    function: "Tweakpane Tweakpane is a compact pane library for fine-tuning parameters and monitoring"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: ffmpeg-ffmpeg
-    name: "FFmpeg/FFmpeg"
-    url: "https://github.com/FFmpeg/FFmpeg"
-    category: "Developer Tools"
-    function: "FFmpeg README FFmpeg is a collection of libraries and tools to process multimedia content"
-    key_features: []
-    technology: UNKNOWN
-    license: "LGPL/GPL campuran per komponen"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: TESTED
-  - id: wyattblue-auto-editor
-    name: "WyattBlue/auto-editor"
-    url: "https://github.com/WyattBlue/auto-editor"
-    category: "Developer Tools"
-    function: "**Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of methods, most notably audio loudness. ---"
-    key_features: []
-    technology: UNKNOWN
-    license: "Unlicense"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: andikachr-muse-hub-releases
-    name: "andikachr/muse-hub-releases"
-    url: "https://github.com/andikachr/muse-hub-releases"
-    category: "Muse"
-    function: "Muse Hub Punya beberapa akun Muse dan capek pindah browser terus? Muse Hub menyimpan tiap akun di ruangnya sendiri. Login sekali, sesinya tetap terpisah dari akun lain. Kamu tinggal klik akun yang mau dipakai."
-    key_features: []
-    technology: UNKNOWN
-    license: "UNKNOWN"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: bndrwe-bob
-    name: "bndrwe/bob"
-    url: "https://github.com/bndrwe/bob"
-    category: "Muse"
-    function: "Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: bungrahman-muse-video-skills
-    name: "bungrahman/muse-video-skills"
-    url: "https://github.com/bungrahman/muse-video-skills"
-    category: "Muse"
-    function: "Muse Video Skills A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipeline"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: bungrahman-virtual-office-muse
-    name: "bungrahman/virtual-office-muse"
-    url: "https://github.com/bungrahman/virtual-office-muse"
-    category: "Muse"
-    function: "virtual-office-muse A Muse-native skill for building a 3D Virtual Office in Muse from scratch — for a content creator or a small content team."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: h4rcakedv-muse2gate
-    name: "h4rcakedv/muse2gate"
-    url: "https://github.com/h4rcakedv/muse2gate"
-    category: "Muse"
-    function: "> [!WARNING] > muse2gate ini bukan produk resmi Meta atau Muse, dan nggak ada afiliasinya sama Meta. Jalurnya nggak resmi, jadi sewaktu-waktu bisa berhenti jalan kalau protokolnya berubah. Pakai akun kamu sendiri aja ya,"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: hiwise-qm-muse-skill
-    name: "hiwise/qm-muse-skill"
-    url: "https://github.com/hiwise/qm-muse-skill"
-    category: "Muse"
-    function: "qm-muse-skill 一组面向 AI agent 的视频复刻 skill：从拆解一条参考视频，到逐镜复刻生成、配音、拼装验货的完整工作流。每个 skill 是一个目录，内含标准格式的 `SKILL.md`（YAML frontmatter + 操作手册），可被支持 Agent Skills 格式的工具直接加载。"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: moccalatte-muse-deck
-    name: "moccalatte/muse-deck"
-    url: "https://github.com/moccalatte/muse-deck"
-    category: "Muse"
-    function: "**Muse Deck** keeps several [muse.ai](https://muse.ai) accounts signed in side by side, each in its own isolated profile (logins never"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: yodeput-mused
-    name: "yodeput/mused"
-    url: "https://github.com/yodeput/mused"
-    category: "Muse"
-    function: "mused **Unofficial muse ACP & MCP Server for personal [Muse](https://muse.ai/) cloud agents.**"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: wordpress-openverse
-    name: "WordPress/openverse"
-    url: "https://github.com/WordPress/openverse"
-    category: "Research & Assets"
-    function: "Openverse is a search engine for openly-licensed media. Openverse"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT (kode); aset per item"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: browser-use-video-use
-    name: "browser-use/video-use"
-    url: "https://github.com/browser-use/video-use"
-    category: "Video Production"
-    function: "video-use Introducing **video-use** — edit videos with Claude Code. 100% open source."
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: calesthio-openmontage
-    name: "calesthio/OpenMontage"
-    url: "https://github.com/calesthio/OpenMontage"
-    category: "Video Production"
-    function: "**English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md) ---"
-    key_features: []
-    technology: UNKNOWN
-    license: "AGPL-3.0"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: fahniazz-claude-shorts-skills
-    name: "fahniazz/claude-shorts-skills"
-    url: "https://github.com/fahniazz/claude-shorts-skills"
-    category: "Video Production"
-    function: "Shorts Studio Skills **English** · [Bahasa Indonesia](README.id.md)"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: hackerlolord-roblox-shorts-skill-suite
-    name: "hackerlolord/roblox-shorts-skill-suite"
-    url: "https://github.com/hackerlolord/roblox-shorts-skill-suite"
-    category: "Video Production"
-    function: "UNKNOWN: repository asli 404 per 2026-12-23; mirror pihak ketiga sspaaron/roblox-shorts-skill-suite adalah petunjuk belum diverifikasi, bukan pengganti resmi."
-    key_features: []
-    technology: UNKNOWN
-    license: UNKNOWN
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: UNKNOWN
-    source_status: UNKNOWN
-    test_status: NOT_TESTED
-  - id: jakeschincariol-youtube-agent-skill
-    name: "Jakeschincariol/youtube-agent-skill"
-    url: "https://github.com/Jakeschincariol/youtube-agent-skill"
-    category: "Video Production"
-    function: "The YouTube agent skill Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to"
-    key_features: []
-    technology: UNKNOWN
-    license: "MIT"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
-  - id: juneyaooo-rea-video
-    name: "JuneYaooo/rea-video"
-    url: "https://github.com/JuneYaooo/rea-video"
-    category: "Video Production"
-    function: "Reverse-engineer any video. Shot by shot: was it filmed, AI-generated or coded, and how to remake it."
-    key_features: []
-    technology: UNKNOWN
-    license: "Apache 2.0"
-    potential_use: UNKNOWN
-    strengths: []
-    weaknesses: []
-    verification_status: OBSERVED
-    source_status: OBSERVED
-    test_status: NOT_TESTED
+- id: alchemist0823-three-quarks
+  name: Alchemist0823/three.quarks
+  url: https://github.com/Alchemist0823/three.quarks
+  category: 3D & Rendering
+  function: three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library
+    for [three.js](https://threejs.org), written in TypeScript.
+  key_features:
+  - three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for
+    [three.js](https://threejs.org), written in TypeScript.
+  technology: TypeScript
+  license: MIT
+  potential_use: partikel sinematik
+  strengths: relevan pipeline Three.js
+  weaknesses: beban SwiftShader perlu uji
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: library/framework
+  subcategory: 3D & Rendering
+  additional_categories: []
+  capability_tags:
+  - particles
+  - rendering
+  - threejs
+  evidence_status: OBSERVED
+- id: el4cteo-blender-skills
+  name: EL4CTEO/blender-skills
+  url: https://github.com/EL4CTEO/blender-skills
+  category: 3D & Rendering
+  function: Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate,
+    render and verify exports in **Blender 5.2 LTS and 5.3**. Each skill teaches the agent how to approach
+    a Blender task, whic
+  key_features:
+  - 'Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate,
+    render and verify exports in **Blender 5.2 LTS and 5.3**. Each '
+  technology: UNKNOWN
+  license: MIT
+  potential_use: scene building agentik
+  strengths: '/kekurangan/potensi: Kelebihan: relevan pipeline Blender'
+  weaknesses: belum teruji headless
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: 3D & Rendering
+  additional_categories: []
+  capability_tags:
+  - blender-3d
+  - rendering
+  evidence_status: OBSERVED
+- id: heygen-com-hyperframes
+  name: heygen-com/hyperframes
+  url: https://github.com/heygen-com/hyperframes
+  category: 3D & Rendering
+  function: 'HyperFrames is HeyGen''s AI video editor for people and agents. Describe a video, bring your
+    own footage, or remake a video you love, and get a real project you can change down to the frame:
+    ask for a bigger title, a fast'
+  key_features:
+  - 'HyperFrames is HeyGen''s AI video editor for people and agents. Describe a video, bring your own
+    footage, or remake a video you love, and get a real project you '
+  technology: UNKNOWN
+  license: Apache 2.0
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/engine
+  subcategory: 3D & Rendering
+  additional_categories: []
+  capability_tags:
+  - rendering
+  - video
+  evidence_status: OBSERVED
+- id: pmndrs-react-three-rapier
+  name: pmndrs/react-three-rapier
+  url: https://github.com/pmndrs/react-three-rapier
+  category: 3D & Rendering
+  function: Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul.
+  key_features:
+  - Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul.
+  technology: UNKNOWN
+  license: MIT
+  potential_use: simulasi interaktif
+  strengths: fisika 3D web
+  weaknesses: terikat React
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: 3D & Rendering
+  additional_categories: []
+  capability_tags:
+  - rendering
+  - threejs
+  evidence_status: OBSERVED
+- id: remotion-dev-skills
+  name: remotion-dev/skills
+  url: https://github.com/remotion-dev/skills
+  category: 3D & Rendering
+  function: Remotion Agent Skills The official [Remotion](https://www.remotion.dev/) Agent Skills.
+  key_features:
+  - Remotion Agent Skills The official [Remotion](https://www.remotion.dev/) Agent Skills.
+  technology: UNKNOWN
+  license: UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku)
+  potential_use: menunggu kejelasan lisensi
+  strengths: '/kekurangan/potensi: Kelebihan: skill Remotion dari organisasi remotion-dev'
+  weaknesses: lisensi UNKNOWN
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: 3D & Rendering
+  additional_categories: []
+  capability_tags:
+  - motion-graphics
+  - rendering
+  evidence_status: OBSERVED
+- id: sharriffajar-rustren
+  name: sharriffajar/rustren
+  url: https://github.com/sharriffajar/rustren
+  category: 3D & Rendering
+  function: rustren Browserless video render engine in Rust — built to be **fast** and **predictable for
+    AI-generated video**.
+  key_features:
+  - rustren Browserless video render engine in Rust — built to be **fast** and **predictable for AI-generated
+    video**.
+  technology: Rust
+  license: AGPL-3.0
+  potential_use: dipelajari polanya
+  strengths: '/kekurangan/potensi: Kelebihan: render Rust tanpa browser'
+  weaknesses: AGPL-3.0 perlu penilaian integrasi
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/engine
+  subcategory: 3D & Rendering
+  additional_categories: []
+  capability_tags:
+  - rendering
+  - video
+  evidence_status: OBSERVED
+- id: staryone-motlab
+  name: staryone/motlab
+  url: https://github.com/staryone/motlab
+  category: 3D & Rendering
+  function: motlab A video engine where every scene is code, and an agent skill that writes the scenes
+    for you.
+  key_features:
+  - motlab A video engine where every scene is code, and an agent skill that writes the scenes for you.
+  technology: UNKNOWN
+  license: MIT atau Apache 2.0
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/engine
+  subcategory: 3D & Rendering
+  additional_categories: []
+  capability_tags:
+  - rendering
+  - video
+  evidence_status: OBSERVED
+- id: anthropics-skills
+  name: anthropics/skills
+  url: https://github.com/anthropics/skills
+  category: AI & Agent Skills
+  function: '> **Note:** This repository contains Anthropic''s implementation of skills for Claude. For
+    information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills'
+  key_features:
+  - '> **Note:** This repository contains Anthropic''s implementation of skills for Claude. For information
+    about the Agent Skills standard, see [agentskills.io](http'
+  technology: UNKNOWN
+  license: Per-skill (LICENSE.txt tiap skill)
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: AI & Agent Skills
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: cookiy-ai-user-research-skill
+  name: cookiy-ai/user-research-skill
+  url: https://github.com/cookiy-ai/user-research-skill
+  category: AI & Agent Skills
+  function: 'Cookiy AI — Open-Source User Research Skill for AI Agents **Cookiy AI User Research Skill**
+    is the open-source, MIT-licensed agent skill powered by the world''s first agentic AI user researcher.
+    Plan, run, and synthesize '
+  key_features:
+  - 'Cookiy AI — Open-Source User Research Skill for AI Agents **Cookiy AI User Research Skill** is the
+    open-source, MIT-licensed agent skill powered by the world''s '
+  technology: UNKNOWN
+  license: MIT
+  potential_use: riset produk
+  strengths: alur riset pengguna terarah
+  weaknesses: belum teruji
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: AI & Agent Skills
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: coreyhaines31-marketingskills
+  name: coreyhaines31/marketingskills
+  url: https://github.com/coreyhaines31/marketingskills
+  category: AI & Agent Skills
+  function: Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks.
+    Built for technical marketers and founders who want AI coding agents to help with conversion optimization,
+    copywriting, SEO, anal
+  key_features:
+  - 'Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks. Built
+    for technical marketers and founders who want AI coding agents '
+  technology: UNKNOWN
+  license: MIT
+  potential_use: konten dan landing page
+  strengths: skill pemasaran lengkap
+  weaknesses: kualitas output bergantung konteks
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: AI & Agent Skills
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: emilkowalski-skills
+  name: emilkowalski/skills
+  url: https://github.com/emilkowalski/skills
+  category: AI & Agent Skills
+  function: Skills For Designers and Engineers For designers and engineers to help them build better user
+    interfaces.
+  key_features:
+  - Skills For Designers and Engineers For designers and engineers to help them build better user interfaces.
+  technology: UNKNOWN
+  license: MIT
+  potential_use: standar gerak UI
+  strengths: standar springs/easing premium
+  weaknesses: fokus antarmuka
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: AI & Agent Skills
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: kelvinkn17-skills
+  name: kelvinkn17/skills
+  url: https://github.com/kelvinkn17/skills
+  category: AI & Agent Skills
+  function: Animation skills for Claude Code and Codex Two free, MIT licensed agent skills. Your agent
+    draws the graphic, animates it and hands you code or transparent video.
+  key_features:
+  - Animation skills for Claude Code and Codex Two free, MIT licensed agent skills. Your agent draws the
+    graphic, animates it and hands you code or transparent vide
+  technology: UNKNOWN
+  license: MIT
+  potential_use: efek visual agentik
+  strengths: partikel 3D dan ikon isometrik
+  weaknesses: belum teruji
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: AI & Agent Skills
+  additional_categories: []
+  capability_tags:
+  - animation
+  - video
+  evidence_status: OBSERVED
+- id: openai-plugins
+  name: openai/plugins
+  url: https://github.com/openai/plugins
+  category: AI & Agent Skills
+  function: Plugins This repository contains a curated collection of Codex plugin examples.
+  key_features:
+  - Plugins This repository contains a curated collection of Codex plugin examples.
+  technology: UNKNOWN
+  license: ESTIMATED
+  potential_use: pola plugin agent
+  strengths: contoh plugin Codex terkurasi
+  weaknesses: lisensi ESTIMATED, isi dan cakupan LICENSE belum diverifikasi, lisensi per plugin belum
+    diketahui
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: AI & Agent Skills
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: openai-skills
+  name: openai/skills
+  url: https://github.com/openai/skills
+  category: AI & Agent Skills
+  function: '> [!IMPORTANT] > **This repository is deprecated.** For current Codex skill and plugin examples,
+    use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own
+    skills to Codex, follow'
+  key_features:
+  - '> [!IMPORTANT] > **This repository is deprecated.** For current Codex skill and plugin examples,
+    use the [OpenAI Plugins repository](https://github.com/openai/p'
+  technology: UNKNOWN
+  license: Lihat LICENSE; repo deprecated
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: AI & Agent Skills
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: airbnb-lottie-web
+  name: airbnb/lottie-web
+  url: https://github.com/airbnb/lottie-web
+  category: Animation & Motion
+  function: Lottie for Web, [Android](https://github.com/airbnb/lottie-android), [iOS](https://github.com/airbnb/lottie-ios),
+    [React Native](https://github.com/airbnb/lottie-react-native), and [Windows](https://aka.ms/lottie)
+    Lottie
+  key_features:
+  - Lottie for Web, [Android](https://github.com/airbnb/lottie-android), [iOS](https://github.com/airbnb/lottie-ios),
+    [React Native](https://github.com/airbnb/lotti
+  technology: UNKNOWN
+  license: MIT
+  potential_use: animasi vektor ringan
+  strengths: jembatan AE ke web
+  weaknesses: bergantung ekspor Bodymovin
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - lottie
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: artemnovitckii-animation-skills
+  name: artemnovitckii/animation-skills
+  url: https://github.com/artemnovitckii/animation-skills
+  category: Animation & Motion
+  function: POSSIBLE_DUPLICATE dari claude-animation-skills; duplikasi belum terbukti, URL 404 per 2026-12-23,
+    record dipertahankan.
+  key_features: []
+  technology: UNKNOWN
+  license: UNKNOWN
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: POSSIBLE_DUPLICATE
+  source_status: POSSIBLE_DUPLICATE
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: POSSIBLE_DUPLICATE
+- id: artemnovitckii-claude-animation-skills
+  name: artemnovitckii/claude-animation-skills
+  url: https://github.com/artemnovitckii/claude-animation-skills
+  category: Animation & Motion
+  function: Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished
+    vertical animation. No footage, no editing app, and everything renders on your own computer.
+  key_features:
+  - Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished vertical
+    animation. No footage, no editing app, and everything re
+  technology: UNKNOWN
+  license: MIT
+  potential_use: animasi bergaya
+  strengths: animasi gaya retro
+  weaknesses: gaya spesifik
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  - rendering
+  evidence_status: OBSERVED
+- id: bangtutorial-bang-motion
+  name: bangtutorial/bang-motion
+  url: https://github.com/bangtutorial/bang-motion
+  category: Animation & Motion
+  function: Bang Motion **An agent skill that turns your AI coding agent into a motion designer.**<br>
+  key_features:
+  - Bang Motion **An agent skill that turns your AI coding agent into a motion designer.**<br>
+  technology: UNKNOWN
+  license: MIT
+  potential_use: workflow motion agentik
+  strengths: '/kekurangan/potensi: Kelebihan: konteks Indonesia'
+  weaknesses: cakupan belum dipetakan
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: camelmurder-camel-motion-pack
+  name: Camelmurder/Camel-Motion-pack
+  url: https://github.com/Camelmurder/Camel-Motion-pack
+  category: Animation & Motion
+  function: Camel Motion Pack 1.0.0 Panel CEP untuk After Effects 2024 di Windows. Ada 14 alat, 18 gaya
+    animasi teks dan empat bentuk kursor. Tema utama memakai gradasi merah maroon dengan siluet unta di
+    bukit pasir.
+  key_features:
+  - Camel Motion Pack 1.0.0 Panel CEP untuk After Effects 2024 di Windows. Ada 14 alat, 18 gaya animasi
+    teks dan empat bentuk kursor. Tema utama memakai gradasi mer
+  technology: UNKNOWN
+  license: MIT
+  potential_use: workflow motion profesional
+  strengths: 14 tools keyframe After Effects
+  weaknesses: terikat AE dan Windows
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: createjs-tweenjs
+  name: CreateJS/TweenJS
+  url: https://github.com/CreateJS/TweenJS
+  category: Animation & Motion
+  function: TweenJS TweenJS is a simple tweening library for use in Javascript. It was developed to integrate
+    well with the EaselJS library,
+  key_features:
+  - TweenJS TweenJS is a simple tweening library for use in Javascript. It was developed to integrate
+    well with the EaselJS library,
+  technology: JavaScript
+  license: MIT
+  potential_use: referensi tween
+  strengths: sederhana, klasik
+  weaknesses: generasi lama
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: library/framework
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: flohoeller-affectui
+  name: flohoeller/affectui
+  url: https://github.com/flohoeller/affectui
+  category: Animation & Motion
+  function: '&nbsp;·&nbsp; &nbsp;·&nbsp;'
+  key_features:
+  - '&nbsp;·&nbsp; &nbsp;·&nbsp;'
+  technology: UNKNOWN
+  license: MIT
+  potential_use: eksperimen antarmuka
+  strengths: konsep ekspresif
+  weaknesses: kemampuan rinci UNKNOWN
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: franciscop-ola
+  name: franciscop/ola
+  url: https://github.com/franciscop/ola
+  category: Animation & Motion
+  function: Library animasi/ola (readme.md huruf kecil terverifikasi 2026-12-22).
+  key_features:
+  - Library animasi/ola (readme.md huruf kecil terverifikasi 2026-12-22).
+  technology: UNKNOWN
+  license: MIT
+  potential_use: interpolasi parameter
+  strengths: sederhana
+  weaknesses: fungsi tunggal
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: library/framework
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: greensock-gsap-skills
+  name: greensock/gsap-skills
+  url: https://github.com/greensock/gsap-skills
+  category: Animation & Motion
+  function: '```text ██████╗ ███████╗ █████╗ ██████╗'
+  key_features:
+  - '```text ██████╗ ███████╗ █████╗ ██████╗'
+  technology: UNKNOWN
+  license: MIT
+  potential_use: motion antarmuka
+  strengths: '/kekurangan/potensi: Kelebihan: organisasi GreenSock'
+  weaknesses: fokus web, bukan render video
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: immamdouhaboammar-motion-graphics-skills
+  name: imMamdouhaboammar/motion-graphics-skills
+  url: https://github.com/imMamdouhaboammar/motion-graphics-skills
+  category: Animation & Motion
+  function: 'RECORD_ONLY: proprietary All Rights Reserved; jangan jalankan, instal, salin, atau integrasikan.'
+  key_features:
+  - 'RECORD_ONLY: proprietary All Rights Reserved; jangan jalankan, instal, salin, atau integrasikan.'
+  technology: UNKNOWN
+  license: Proprietary and Confidential, All Rights Reserved (LICENSE dibaca 2026-12-22)
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  usage_status: RECORD_ONLY
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: jeremyckahn-shifty
+  name: jeremyckahn/shifty
+  url: https://github.com/jeremyckahn/shifty
+  category: Animation & Motion
+  function: 'Shifty - The fastest TypeScript animation engine on the web - `main`: [![CI](https://github.com/jeremyckahn/shifty/workflows/CI/badge.svg?branch=main)](https://github.com/jeremyckahn/shifty/actions?query=workflow%3ACI+br'
+  key_features:
+  - 'Shifty - The fastest TypeScript animation engine on the web - `main`: [![CI](https://github.com/jeremyckahn/shifty/workflows/CI/badge.svg?branch=main)](https://'
+  technology: TypeScript
+  license: MIT
+  potential_use: tween kustom
+  strengths: ringan
+  weaknesses: cakupan sempit
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: jonobr1-two-js
+  name: jonobr1/two.js
+  url: https://github.com/jonobr1/two.js
+  category: Animation & Motion
+  function: 'Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling
+    the same api to render in multiple contexts: webgl, canvas2d, and svg.'
+  key_features:
+  - 'Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling
+    the same api to render in multiple contexts: webgl, canvas2d, a'
+  technology: JavaScript
+  license: MIT
+  potential_use: grafis generatif 2D
+  strengths: fleksibel SVG/canvas/WebGL
+  weaknesses: komunitas lebih kecil
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - canvas-2d
+  - motion-graphics
+  - rendering
+  evidence_status: OBSERVED
+- id: juliangarnier-anime
+  name: juliangarnier/anime
+  url: https://github.com/juliangarnier/anime
+  category: Animation & Motion
+  function: Anime.js It works with CSS, SVG, HTML, WebGL, WebGPU and Canvas2D objects.
+  key_features:
+  - Anime.js It works with CSS, SVG, HTML, WebGL, WebGPU and Canvas2D objects.
+  technology: JavaScript
+  license: MIT
+  potential_use: animasi web/canvas
+  strengths: serbaguna
+  weaknesses: tumpang tindih GSAP
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - canvas-2d
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: konvajs-konva
+  name: konvajs/konva
+  url: https://github.com/konvajs/konva
+  category: Animation & Motion
+  function: Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives
+    each shape its own events, drag behavior, transforms, animation, cache, and export controls. Use Konva
+    for design editors, white
+  key_features:
+  - Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape
+    its own events, drag behavior, transforms, animation, cac
+  technology: UNKNOWN
+  license: MIT
+  potential_use: editor/diagram interaktif
+  strengths: scene graph dan event
+  weaknesses: bukan engine video
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: library/framework
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - canvas-2d
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: lottiefiles-motion-design-skill
+  name: LottieFiles/motion-design-skill
+  url: https://github.com/LottieFiles/motion-design-skill
+  category: Animation & Motion
+  function: src="https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1" alt="dotLottie
+    Animation"
+  key_features:
+  - src="https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1" alt="dotLottie Animation"
+  technology: UNKNOWN
+  license: MIT
+  potential_use: standar kualitas gerak
+  strengths: '/kekurangan/potensi: Kelebihan: fondasi prinsip animasi'
+  weaknesses: panduan, bukan engine
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - lottie
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: lume-lume
+  name: lume/lume
+  url: https://github.com/lume/lume
+  category: Animation & Motion
+  function: <a href="//lume.io"><img src="./logo.svg" width="200" alt="LUME" title="LUME" /></a> **A toolkit
+    that simplifies the creation of rich and interactive 2D or 3D experiences.**
+  key_features:
+  - <a href="//lume.io"><img src="./logo.svg" width="200" alt="LUME" title="LUME" /></a> **A toolkit that
+    simplifies the creation of rich and interactive 2D or 3D e
+  technology: UNKNOWN
+  license: MIT
+  potential_use: 3D web ringan
+  strengths: deklaratif
+  weaknesses: ekosistem kecil
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: manimcommunity-manim
+  name: ManimCommunity/manim
+  url: https://github.com/ManimCommunity/manim
+  category: Animation & Motion
+  function: Manim is an animation engine for explanatory math videos. It's used to create precise animations
+    programmatically, as demonstrated in the videos of [3Blue1Brown](https://www.3blue1brown.com/). >
+    [!NOTE]
+  key_features:
+  - Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatically,
+    as demonstrated in the videos of [3Blue1Brown
+  technology: UNKNOWN
+  license: MIT
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  - video
+  evidence_status: OBSERVED
+- id: mattdesl-gifenc
+  name: mattdesl/gifenc
+  url: https://github.com/mattdesl/gifenc
+  category: Animation & Motion
+  function: 'gifenc A fast and lightweight pure-JavaScript GIF encoder. Features:'
+  key_features:
+  - 'gifenc A fast and lightweight pure-JavaScript GIF encoder. Features:'
+  technology: JavaScript
+  license: MIT
+  potential_use: ekspor pratinjau
+  strengths: cepat, ringan
+  weaknesses: GIF terbatas warna
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: mattypark-motion-graphics-skill
+  name: mattypark/Motion-graphics-skill
+  url: https://github.com/mattypark/Motion-graphics-skill
+  category: Animation & Motion
+  function: 'RECORD_ONLY: all rights reserved tanpa file LICENSE; jangan jalankan, instal, salin, atau
+    integrasikan.'
+  key_features:
+  - 'RECORD_ONLY: all rights reserved tanpa file LICENSE; jangan jalankan, instal, salin, atau integrasikan.'
+  technology: UNKNOWN
+  license: All rights reserved (tanpa file LICENSE)
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  usage_status: RECORD_ONLY
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: motion-canvas-motion-canvas
+  name: motion-canvas/motion-canvas
+  url: https://github.com/motion-canvas/motion-canvas
+  category: Animation & Motion
+  function: 'Motion Canvas Motion Canvas is two things:'
+  key_features:
+  - 'Motion Canvas Motion Canvas is two things:'
+  technology: UNKNOWN
+  license: MIT
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - canvas-2d
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: motiondivision-motion
+  name: motiondivision/motion
+  url: https://github.com/motiondivision/motion
+  category: Animation & Motion
+  function: An open source animation library<br />for JavaScript, React and Vue ```bash
+  key_features:
+  - An open source animation library<br />for JavaScript, React and Vue ```bash
+  technology: JavaScript
+  license: MIT
+  potential_use: motion antarmuka
+  strengths: matang, luas dipakai
+  weaknesses: fokus web UI
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: library/framework
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: systoai-design-astra-animation
+  name: systoai-design/astra-animation
+  url: https://github.com/systoai-design/astra-animation
+  category: Animation & Motion
+  function: 'astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding
+    agent to direct a launch film like a motion studio would: one camera journey, characters that carry
+    the story across every cut, m'
+  key_features:
+  - 'astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding agent
+    to direct a launch film like a motion studio would: one camera '
+  technology: UNKNOWN
+  license: MIT kecuali docs/media dan soundtrack
+  potential_use: sinematografi produk tanpa menyalin aset
+  strengths: '/kekurangan/potensi: Kelebihan: pola film produk sinematik'
+  weaknesses: aset media/soundtrack tidak bebas
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  evidence_status: OBSERVED
+- id: tioprtma-yo-motion-lyric-skill
+  name: tioprtma/yo-motion-lyric-skill
+  url: https://github.com/tioprtma/yo-motion-lyric-skill
+  category: Animation & Motion
+  function: 'YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid,
+    original, **60fps** motion-lyric videos in **Remotion** from a single audio file — compatible with
+    **Google Antigravity, Claude '
+  key_features:
+  - YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original,
+    **60fps** motion-lyric videos in **Remotion** from a singl
+  technology: UNKNOWN
+  license: PolyForm Noncommercial 1.0.0 (font OFL-1.1)
+  potential_use: referensi konsep
+  strengths: '/kekurangan/potensi: Kelebihan: lyric motion siap pakai'
+  weaknesses: nonkomersial
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - audio
+  - lyrics-video
+  - motion-graphics
+  - video
+  evidence_status: OBSERVED
+- id: yusuke710-manim-skill
+  name: Yusuke710/manim-skill
+  url: https://github.com/Yusuke710/manim-skill
+  category: Animation & Motion
+  function: Manim Skill **Create videos like you write code, with your coding agent**
+  key_features:
+  - Manim Skill **Create videos like you write code, with your coding agent**
+  technology: UNKNOWN
+  license: MIT
+  potential_use: video edukasi
+  strengths: Manim gaya 3Blue1Brown
+  weaknesses: bergantung Manim
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  - video
+  evidence_status: OBSERVED
+- id: zainalsalamun-naltech-motion-skills
+  name: zainalsalamun/naltech-motion-skills
+  url: https://github.com/zainalsalamun/naltech-motion-skills
+  category: Animation & Motion
+  function: Naltech Motion Skills Open-source **Agent Skills** (mengikuti standar modular [Agent Skills
+    / `remotion-dev/skills`](https://github.com/remotion-dev/skills)) untuk membuat video animasi langsung
+    dengan kode — **Kartun Po
+  key_features:
+  - Naltech Motion Skills Open-source **Agent Skills** (mengikuti standar modular [Agent Skills / `remotion-dev/skills`](https://github.com/remotion-dev/skills))
+    un
+  technology: UNKNOWN
+  license: MIT
+  potential_use: pedoman motion
+  strengths: '/kekurangan/potensi: Kelebihan: standar anti-AI-slop'
+  weaknesses: aturan gaya, bukan alat render
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Animation & Motion
+  additional_categories: []
+  capability_tags:
+  - animation
+  - motion-graphics
+  - video
+  evidence_status: OBSERVED
+- id: adityaputrabramasta-vscode-lyric-studio
+  name: adityaputrabramasta/vscode-lyric-studio
+  url: https://github.com/adityaputrabramasta/vscode-lyric-studio
+  category: Audio
+  function: ⚡ VS Code Lyric Studio Studio-grade 3D Curved OLED Monitor Kinetic Coding Typography Engine
+    & AI Agent Skill
+  key_features:
+  - ⚡ VS Code Lyric Studio Studio-grade 3D Curved OLED Monitor Kinetic Coding Typography Engine & AI Agent
+    Skill
+  technology: UNKNOWN
+  license: MIT
+  potential_use: lyric video
+  strengths: konteks Indonesia
+  weaknesses: terikat editor
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Audio
+  additional_categories: []
+  capability_tags:
+  - audio
+  - lyrics-video
+  - typography
+  evidence_status: OBSERVED
+- id: librosa-librosa
+  name: librosa/librosa
+  url: https://github.com/librosa/librosa
+  category: Audio
+  function: librosa `librosa` is a Python library for audio and music signal processing. It provides the
+    foundational algorithms and tools required for building music information retrieval (MIR) systems.
+  key_features:
+  - librosa `librosa` is a Python library for audio and music signal processing. It provides the foundational
+    algorithms and tools required for building music infor
+  technology: Python
+  license: ISC
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: library/framework
+  subcategory: Audio
+  additional_categories: []
+  capability_tags:
+  - audio
+  - music
+  evidence_status: OBSERVED
+- id: annnguyentt-anatomy-reveal-skill
+  name: annnguyentt/anatomy-reveal-skill
+  url: https://github.com/annnguyentt/anatomy-reveal-skill
+  category: Design
+  function: 'Anatomy Reveal An agent skill that builds **any physical object** as a crafted isometric
+    anatomy figure (many small, real, convex parts, ink on paper) and turns it into two things:'
+  key_features:
+  - Anatomy Reveal An agent skill that builds **any physical object** as a crafted isometric anatomy figure
+    (many small, real, convex parts, ink on paper) and turns
+  technology: UNKNOWN
+  license: MIT
+  potential_use: explainer visual
+  strengths: pasangan anatomy
+  weaknesses: belum teruji
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Design
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: lucasmarkes-hairline
+  name: lucasmarkes/hairline
+  url: https://github.com/lucasmarkes/hairline
+  category: Design
+  function: hairline Thirty-three isometric line figures that answer the pointer. For React and for anything
+    with a DOM.
+  key_features:
+  - hairline Thirty-three isometric line figures that answer the pointer. For React and for anything with
+    a DOM.
+  technology: UNKNOWN
+  license: MIT
+  potential_use: ilustrasi antarmuka
+  strengths: aset visual unik
+  weaknesses: gaya sangat spesifik
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Design
+  additional_categories: []
+  capability_tags:
+  - threejs
+  evidence_status: OBSERVED
+- id: nextlevelbuilder-ui-ux-pro-max-skill
+  name: nextlevelbuilder/ui-ux-pro-max-skill
+  url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  category: Design
+  function: '[UI UX Pro Max](https://uupm.cc) An AI skill that provides design intelligence for building
+    professional UI/UX across multiple platforms and frameworks.'
+  key_features:
+  - '[UI UX Pro Max](https://uupm.cc) An AI skill that provides design intelligence for building professional
+    UI/UX across multiple platforms and frameworks.'
+  technology: UNKNOWN
+  license: MIT
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Design
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: wheresryan22-anatomy
+  name: wheresryan22/anatomy
+  url: https://github.com/wheresryan22/anatomy
+  category: Design
+  function: '&nbsp; &nbsp;'
+  key_features:
+  - '&nbsp; &nbsp;'
+  technology: UNKNOWN
+  license: MIT
+  potential_use: edukasi teknis
+  strengths: visual penjelasan
+  weaknesses: gaya spesifik
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Design
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: cocopon-tweakpane
+  name: cocopon/tweakpane
+  url: https://github.com/cocopon/tweakpane
+  category: Developer Tools
+  function: Tweakpane Tweakpane is a compact pane library for fine-tuning parameters and monitoring
+  key_features:
+  - Tweakpane Tweakpane is a compact pane library for fine-tuning parameters and monitoring
+  technology: UNKNOWN
+  license: MIT
+  potential_use: panel kontrol prototipe
+  strengths: cocok tuning scene
+  weaknesses: alat bantu saja
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: library/framework
+  subcategory: Developer Tools
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: ffmpeg-ffmpeg
+  name: FFmpeg/FFmpeg
+  url: https://github.com/FFmpeg/FFmpeg
+  category: Developer Tools
+  function: FFmpeg README FFmpeg is a collection of libraries and tools to process multimedia content
+  key_features:
+  - FFmpeg README FFmpeg is a collection of libraries and tools to process multimedia content
+  technology: UNKNOWN
+  license: LGPL/GPL campuran per komponen
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: TESTED
+  entity_type: tool/engine
+  subcategory: Developer Tools
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: wyattblue-auto-editor
+  name: WyattBlue/auto-editor
+  url: https://github.com/WyattBlue/auto-editor
+  category: Developer Tools
+  function: '**Auto-Editor** is a command line application for automatically **editing video and audio**
+    by analyzing a variety of methods, most notably audio loudness. ---'
+  key_features:
+  - '**Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing
+    a variety of methods, most notably audio loudness. ---'
+  technology: UNKNOWN
+  license: Unlicense
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/engine
+  subcategory: Developer Tools
+  additional_categories: []
+  capability_tags:
+  - audio
+  - video
+  evidence_status: OBSERVED
+- id: andikachr-muse-hub-releases
+  name: andikachr/muse-hub-releases
+  url: https://github.com/andikachr/muse-hub-releases
+  category: Muse
+  function: Muse Hub Punya beberapa akun Muse dan capek pindah browser terus? Muse Hub menyimpan tiap
+    akun di ruangnya sendiri. Login sekali, sesinya tetap terpisah dari akun lain. Kamu tinggal klik akun
+    yang mau dipakai.
+  key_features:
+  - Muse Hub Punya beberapa akun Muse dan capek pindah browser terus? Muse Hub menyimpan tiap akun di
+    ruangnya sendiri. Login sekali, sesinya tetap terpisah dari ak
+  technology: UNKNOWN
+  license: UNKNOWN
+  potential_use: referensi produk saja
+  strengths: aplikasi multi-akun siap pakai
+  weaknesses: file LICENSE tidak ditemukan, lisensi UNKNOWN, source code tidak tersedia, keamanan binary
+    tidak dapat disimpulkan
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Muse
+  additional_categories: []
+  capability_tags:
+  - muse
+  evidence_status: OBSERVED
+- id: bndrwe-bob
+  name: bndrwe/bob
+  url: https://github.com/bndrwe/bob
+  category: Muse
+  function: Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies.
+  key_features:
+  - Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies.
+  technology: UNKNOWN
+  license: MIT
+  potential_use: render agentik ringan
+  strengths: engine 3D agentik ringan menurut README
+  weaknesses: klaim ukuran/kemampuan ESTIMATED
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Muse
+  additional_categories: []
+  capability_tags:
+  - muse
+  - rendering
+  evidence_status: OBSERVED
+- id: bungrahman-muse-video-skills
+  name: bungrahman/muse-video-skills
+  url: https://github.com/bungrahman/muse-video-skills
+  category: Muse
+  function: Muse Video Skills A suite of production skills for **Muse**, the personal AI agent — battle-tested
+    workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with
+    code-driven pipeline
+  key_features:
+  - Muse Video Skills A suite of production skills for **Muse**, the personal AI agent — battle-tested
+    workflows for producing vertical short-form videos (YouTube S
+  technology: UNKNOWN
+  license: MIT
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Muse
+  additional_categories: []
+  capability_tags:
+  - muse
+  - short-form
+  - video
+  - youtube
+  evidence_status: OBSERVED
+- id: bungrahman-virtual-office-muse
+  name: bungrahman/virtual-office-muse
+  url: https://github.com/bungrahman/virtual-office-muse
+  category: Muse
+  function: virtual-office-muse A Muse-native skill for building a 3D Virtual Office in Muse from scratch
+    — for a content creator or a small content team.
+  key_features:
+  - virtual-office-muse A Muse-native skill for building a 3D Virtual Office in Muse from scratch — for
+    a content creator or a small content team.
+  technology: UNKNOWN
+  license: MIT
+  potential_use: ruang kerja virtual
+  strengths: konsep kantor virtual 3D kolaboratif
+  weaknesses: belum teruji
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Muse
+  additional_categories: []
+  capability_tags:
+  - muse
+  evidence_status: OBSERVED
+- id: h4rcakedv-muse2gate
+  name: h4rcakedv/muse2gate
+  url: https://github.com/h4rcakedv/muse2gate
+  category: Muse
+  function: '> [!WARNING] > muse2gate ini bukan produk resmi Meta atau Muse, dan nggak ada afiliasinya
+    sama Meta. Jalurnya nggak resmi, jadi sewaktu-waktu bisa berhenti jalan kalau protokolnya berubah.
+    Pakai akun kamu sendiri aja ya,'
+  key_features:
+  - '> [!WARNING] > muse2gate ini bukan produk resmi Meta atau Muse, dan nggak ada afiliasinya sama Meta.
+    Jalurnya nggak resmi, jadi sewaktu-waktu bisa berhenti jala'
+  technology: UNKNOWN
+  license: MIT
+  potential_use: eksperimen API setelah audit keamanan dan ketentuan layanan
+  strengths: gateway API OpenAI-compatible
+  weaknesses: token admin, cookie sesi, database, backup sesi sensitif; kebocoran kredensial sesi atau
+    token yang masih valid dapat memungkinkan akses tidak sah ke akun, bergantung pada cakupan hak aksesnya;
+    tidak direkomendasikan sebelum audit keamanan dalam
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Muse
+  additional_categories: []
+  capability_tags:
+  - muse
+  evidence_status: OBSERVED
+- id: hiwise-qm-muse-skill
+  name: hiwise/qm-muse-skill
+  url: https://github.com/hiwise/qm-muse-skill
+  category: Muse
+  function: qm-muse-skill 一组面向 AI agent 的视频复刻 skill：从拆解一条参考视频，到逐镜复刻生成、配音、拼装验货的完整工作流。每个 skill 是一个目录，内含标准格式的
+    `SKILL.md`（YAML frontmatter + 操作手册），可被支持 Agent Skills 格式的工具直接加载。
+  key_features:
+  - qm-muse-skill 一组面向 AI agent 的视频复刻 skill：从拆解一条参考视频，到逐镜复刻生成、配音、拼装验货的完整工作流。每个 skill 是一个目录，内含标准格式的 `SKILL.md`（YAML
+    frontmatter + 操作手册），可被支持 Agent Skills 格式的工具直接加载。
+  technology: UNKNOWN
+  license: MIT
+  potential_use: workflow analisis teknik dan verifikasi untuk sintesis orisinal
+  strengths: '/kekurangan/potensi: Kelebihan: pasangan rea-video, verifikasi frame'
+  weaknesses: dokumentasi Mandarin
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Muse
+  additional_categories: []
+  capability_tags:
+  - muse
+  evidence_status: OBSERVED
+- id: moccalatte-muse-deck
+  name: moccalatte/muse-deck
+  url: https://github.com/moccalatte/muse-deck
+  category: Muse
+  function: '**Muse Deck** keeps several [muse.ai](https://muse.ai) accounts signed in side by side, each
+    in its own isolated profile (logins never'
+  key_features:
+  - '**Muse Deck** keeps several [muse.ai](https://muse.ai) accounts signed in side by side, each in its
+    own isolated profile (logins never'
+  technology: UNKNOWN
+  license: MIT
+  potential_use: operasi multi-akun setelah audit keamanan
+  strengths: pengelolaan multi-akun Muse
+  weaknesses: sesi multi-akun, installer belum ditandatangani, konfigurasi VPN; tidak direkomendasikan
+    sebelum audit keamanan dalam
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Muse
+  additional_categories: []
+  capability_tags:
+  - muse
+  evidence_status: OBSERVED
+- id: yodeput-mused
+  name: yodeput/mused
+  url: https://github.com/yodeput/mused
+  category: Muse
+  function: mused **Unofficial muse ACP & MCP Server for personal [Muse](https://muse.ai/) cloud agents.**
+  key_features:
+  - mused **Unofficial muse ACP & MCP Server for personal [Muse](https://muse.ai/) cloud agents.**
+  technology: UNKNOWN
+  license: MIT
+  potential_use: integrasi editor setelah audit keamanan
+  strengths: ACP/MCP coding agent dengan permission gate
+  weaknesses: cookie sesi, protokol tidak resmi/tidak berversi, risiko ketentuan layanan dan pembatasan
+    akun; tidak direkomendasikan sebelum audit keamanan dalam
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Muse
+  additional_categories: []
+  capability_tags:
+  - muse
+  evidence_status: OBSERVED
+- id: wordpress-openverse
+  name: WordPress/openverse
+  url: https://github.com/WordPress/openverse
+  category: Research & Assets
+  function: Openverse is a search engine for openly-licensed media. Openverse
+  key_features:
+  - Openverse is a search engine for openly-licensed media. Openverse
+  technology: UNKNOWN
+  license: MIT (kode); aset per item
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Research & Assets
+  additional_categories: []
+  capability_tags:
+  - UNKNOWN
+  evidence_status: OBSERVED
+- id: browser-use-video-use
+  name: browser-use/video-use
+  url: https://github.com/browser-use/video-use
+  category: Video Production
+  function: video-use Introducing **video-use** — edit videos with Claude Code. 100% open source.
+  key_features:
+  - video-use Introducing **video-use** — edit videos with Claude Code. 100% open source.
+  technology: UNKNOWN
+  license: MIT
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/engine
+  subcategory: Video Production
+  additional_categories: []
+  capability_tags:
+  - video
+  evidence_status: OBSERVED
+- id: calesthio-openmontage
+  name: calesthio/OpenMontage
+  url: https://github.com/calesthio/OpenMontage
+  category: Video Production
+  function: '**English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md)
+    ---'
+  key_features:
+  - '**English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md)
+    ---'
+  technology: UNKNOWN
+  license: AGPL-3.0
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/engine
+  subcategory: Video Production
+  additional_categories: []
+  capability_tags:
+  - video
+  evidence_status: OBSERVED
+- id: fahniazz-claude-shorts-skills
+  name: fahniazz/claude-shorts-skills
+  url: https://github.com/fahniazz/claude-shorts-skills
+  category: Video Production
+  function: Shorts Studio Skills **English** · [Bahasa Indonesia](README.id.md)
+  key_features:
+  - Shorts Studio Skills **English** · [Bahasa Indonesia](README.id.md)
+  technology: UNKNOWN
+  license: MIT
+  potential_use: pipeline shorts
+  strengths: '/kekurangan/potensi: Kelebihan: dwibahasa, konteks Indonesia'
+  weaknesses: per skill belum dipetakan
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Video Production
+  additional_categories: []
+  capability_tags:
+  - short-form
+  - video
+  evidence_status: OBSERVED
+- id: hackerlolord-roblox-shorts-skill-suite
+  name: hackerlolord/roblox-shorts-skill-suite
+  url: https://github.com/hackerlolord/roblox-shorts-skill-suite
+  category: Video Production
+  function: 'UNKNOWN: repository asli 404 per 2026-12-23; mirror pihak ketiga sspaaron/roblox-shorts-skill-suite
+    adalah petunjuk belum diverifikasi, bukan pengganti resmi.'
+  key_features: []
+  technology: UNKNOWN
+  license: UNKNOWN
+  potential_use: UNKNOWN
+  strengths: []
+  weaknesses: []
+  verification_status: UNKNOWN
+  source_status: UNKNOWN
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Video Production
+  additional_categories: []
+  capability_tags:
+  - short-form
+  - video
+  evidence_status: UNKNOWN
+- id: jakeschincariol-youtube-agent-skill
+  name: Jakeschincariol/youtube-agent-skill
+  url: https://github.com/Jakeschincariol/youtube-agent-skill
+  category: Video Production
+  function: The YouTube agent skill Eleven Claude skills that run a YouTube channel. Free, MIT, no signup,
+    no API key, nothing to
+  key_features:
+  - The YouTube agent skill Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no
+    API key, nothing to
+  technology: UNKNOWN
+  license: MIT
+  potential_use: penulisan dan analisis channel
+  strengths: '/kekurangan/potensi: Kelebihan: tanpa kredensial/API key'
+  weaknesses: tanpa publikasi otomatis
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: skill-collection
+  subcategory: Video Production
+  additional_categories: []
+  capability_tags:
+  - video
+  - youtube
+  evidence_status: OBSERVED
+- id: juneyaooo-rea-video
+  name: JuneYaooo/rea-video
+  url: https://github.com/JuneYaooo/rea-video
+  category: Video Production
+  function: 'Reverse-engineer any video. Shot by shot: was it filmed, AI-generated or coded, and how to
+    remake it.'
+  key_features:
+  - 'Reverse-engineer any video. Shot by shot: was it filmed, AI-generated or coded, and how to remake
+    it.'
+  technology: UNKNOWN
+  license: Apache 2.0
+  potential_use: tahap analisis teknik referensi untuk sintesis orisinal
+  strengths: '/kekurangan/potensi: Kelebihan: analisis referensi sistematis'
+  weaknesses: tidak membuat video
+  verification_status: OBSERVED
+  source_status: OBSERVED
+  test_status: NOT_TESTED
+  entity_type: tool/library
+  subcategory: Video Production
+  additional_categories: []
+  capability_tags:
+  - video
+  evidence_status: OBSERVED
