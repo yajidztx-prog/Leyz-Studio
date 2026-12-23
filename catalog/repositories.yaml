@@ -1,5 +1,5 @@
 # Katalog repository Leyz-Studio — 63 record (62 unik + 1 POSSIBLE_DUPLICATE).
-# source_status: OBSERVED = source dibaca langsung dari GitHub (katalog 2026-12-22, audit Batch 1 dan Batch 2 2026-12-23);
+# source_status: OBSERVED = source dibaca langsung dari GitHub (katalog 2026-12-22, audit Batch 1, Batch 2, dan Batch 3 2026-12-23);
 # ESTIMATED = simpulan nama/konteks pengumpul; UNKNOWN = belum terverifikasi.
 # Teknologi & lisensi UNKNOWN kecuali disebut eksplisit di README yang dibaca.
 repositories:
@@ -10,7 +10,7 @@ repositories:
     function: "three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js](https://threejs.org), written in TypeScript."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -52,7 +52,7 @@ repositories:
     function: "Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -206,7 +206,7 @@ repositories:
     function: "Lottie for Web, [Android](https://github.com/airbnb/lottie-android), [iOS](https://github.com/airbnb/lottie-ios), [React Native](https://github.com/airbnb/lottie-react-native), and [Windows](https://aka.ms/lottie) Lottie"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -276,7 +276,7 @@ repositories:
     function: "TweenJS TweenJS is a simple tweening library for use in Javascript. It was developed to integrate well with the EaselJS library,"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -290,7 +290,7 @@ repositories:
     function: "&nbsp;·&nbsp; &nbsp;·&nbsp;"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -346,7 +346,7 @@ repositories:
     function: "Shifty - The fastest TypeScript animation engine on the web - `main`: [![CI](https://github.com/jeremyckahn/shifty/workflows/CI/badge.svg?branch=main)](https://github.com/jeremyckahn/shifty/actions?query=workflow%3ACI+br"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -360,7 +360,7 @@ repositories:
     function: "Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render in multiple contexts: webgl, canvas2d, and svg."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -374,7 +374,7 @@ repositories:
     function: "Anime.js It works with CSS, SVG, HTML, WebGL, WebGPU and Canvas2D objects."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -388,7 +388,7 @@ repositories:
     function: "Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape its own events, drag behavior, transforms, animation, cache, and export controls. Use Konva for design editors, white"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -416,7 +416,7 @@ repositories:
     function: "<a href=\"//lume.io\"><img src=\"./logo.svg\" width=\"200\" alt=\"LUME\" title=\"LUME\" /></a> **A toolkit that simplifies the creation of rich and interactive 2D or 3D experiences.**"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -444,7 +444,7 @@ repositories:
     function: "gifenc A fast and lightweight pure-JavaScript GIF encoder. Features:"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -486,7 +486,7 @@ repositories:
     function: "An open source animation library<br />for JavaScript, React and Vue ```bash"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -556,7 +556,7 @@ repositories:
     function: "⚡ VS Code Lyric Studio Studio-grade 3D Curved OLED Monitor Kinetic Coding Typography Engine & AI Agent Skill"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -584,7 +584,7 @@ repositories:
     function: "Anatomy Reveal An agent skill that builds **any physical object** as a crafted isometric anatomy figure (many small, real, convex parts, ink on paper) and turns it into two things:"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -598,7 +598,7 @@ repositories:
     function: "hairline Thirty-three isometric line figures that answer the pointer. For React and for anything with a DOM."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -626,7 +626,7 @@ repositories:
     function: "&nbsp; &nbsp;"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -640,7 +640,7 @@ repositories:
     function: "Tweakpane Tweakpane is a compact pane library for fine-tuning parameters and monitoring"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
