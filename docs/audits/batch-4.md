@@ -50,7 +50,7 @@ source_status: OBSERVED, test_status: NOT_TESTED untuk 14 repository.
 - Kelebihan: contoh plugin Codex terkurasi. Kekurangan: lisensi ESTIMATED, isi dan cakupan LICENSE belum diverifikasi, lisensi per plugin belum diketahui. Potensi: pola plugin agent.
 - Bukti README: https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/README.md
 - Source: https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565
-- Bukti lisensi: https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/LICENSE
+- Lokasi file LICENSE (isi belum diverifikasi): https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/LICENSE
 
 ## emilkowalski/skills
 - Commit: 82d613b20ae1ef6e8c1951232d8f8edabf784f95
