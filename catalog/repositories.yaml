@@ -1,4 +1,4 @@
-# Katalog Leyz-Studio — 63 record. Tahap 1-2 dan 5 Knowledge Hub.
+# Katalog Leyz-Studio — 63 record. Tahap 1-2, 5-6 Knowledge Hub.
 repositories:
 - id: alchemist0823-three-quarks
   name: Alchemist0823/three.quarks
@@ -204,6 +204,8 @@ repositories:
   subcategory: 3D & Rendering
   additional_categories: []
   capability_tags:
+  - canvas-2d
+  - motion-graphics
   - rendering
   - video
   evidence_status: OBSERVED
