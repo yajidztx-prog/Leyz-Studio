@@ -9,12 +9,20 @@ dokumentasi atau manifest; kebutuhan skill dibedakan dari tool-nya.
 
 ## Klasifikasi
 - Fondasi langsung: engine/library yang berpotensi menjadi bagian
-  pipeline setelah uji terpisah (motlab, hyperframes, three.quarks,
-  librosa; FFmpeg sudah TESTED).
-- Kumpulan skill: instruksi untuk agent (blender-skills, gsap-skills,
-  motion-design-skill, video-use).
-- Referensi: dipelajari teknik dan polanya (rea-video, qm-muse-skill),
-  untuk creative synthesis, bukan replikasi per shot.
+  pipeline setelah uji terpisah. Motlab dan hyperframes adalah engine
+  video berbasis kode, three.quarks library partikel Three.js, librosa
+  library analisis audio; FFmpeg sudah TESTED. Alasan: kode mereka
+  dijalankan sebagai bagian produksi, sehingga kompatibilitas dan beban
+  harus terukur.
+- Kumpulan skill: instruksi dan pola kerja untuk agent, bukan engine.
+  Blender-skills memandu pembuatan scene Blender, gsap-skills easing dan
+  timeline, motion-design-skill prinsip animasi, video-use alur editing.
+  Alasan: nilainya pada pengetahuan prosedural; kebutuhan perangkat
+  mengikuti tool yang dipandunya.
+- Referensi: dipelajari teknik dan polanya untuk creative synthesis,
+  bukan replikasi per shot. Rea-video untuk analisis referensi,
+  qm-muse-skill untuk penguncian karakter, prompt, dan verifikasi frame.
+  Alasan: tujuannya sintesis orisinal, bukan meniru karya.
 
 ## Tepat 10 rekomendasi
 
@@ -90,3 +98,23 @@ diperbolehkan. Tidak dipakai untuk produksi komersial.
 Dua proprietary RECORD_ONLY, tidak masuk daftar penggunaan. Mirror
 hackerlolord bukan sumber resmi. Tidak ada instalasi, eksekusi, atau
 integrasi pada tahap ini.
+
+## Alasan skor per faktor
+Urutan faktor: relevansi, manfaat, kemudahan, kompatibilitas, risiko.
+- blender-skills 5,5,3,3,5: langsung relevan dan bermanfaat; kemudahan
+  dan kompatibilitas sedang karena headless belum terbukti; MIT aman.
+- motlab 5,5,3,2,5: engine relevan dan bermanfaat; kompatibilitas
+  UNKNOWN; lisensi MIT/Apache jelas.
+- hyperframes 5,4,3,2,5: relevan; manfaat besar; perangkat UNKNOWN;
+  Apache 2.0 aman.
+- three.quarks 5,4,3,2,5: relevan Three.js; SwiftShader UNKNOWN;
+  MIT aman.
+- video-use 4,4,3,2,5: editing agentik bermanfaat; dependensi dan
+  kebutuhan browser belum diperiksa; MIT aman.
+- rea-video 4,4,4,3,5: teknik analisis mudah dipelajari; Apache 2.0.
+- qm-muse-skill 3,3,3,2,5: pola verifikasi berguna; dokumentasi
+  Mandarin menurunkan kemudahan; MIT aman.
+- gsap-skills 4,4,5,4,5: skill ringan mudah diterapkan; MIT.
+- motion-design-skill 4,4,5,4,5: prinsip animasi mudah dipelajari; MIT.
+- librosa 4,4,3,3,5: analisis audio bermanfaat; butuh instalasi Python;
+  ISC aman.
