@@ -46,4 +46,10 @@ dipakai ulang. Risiko: meniru karya. Gerbang: evaluasi akhir.
 
 Urutan prioritas: gsap-skills, motion-design-skill, blender-skills,
 three.quarks, librosa, video-use, motlab, hyperframes, rea-video,
-qm-muse-skill. Repository BLOCKED dan RECORD_ONLY tidak diuji.
+qm-muse-skill. Repository yang dibatasi (BLOCKED dalam arti tidak diuji pada roadmap
+ini, bukan status katalog baru): muse-deck, mused, muse2gate karena
+risiko sesi/kredensial dan ketentuan layanan; muse-hub-releases dan
+remotion-dev/skills karena lisensi UNKNOWN; yo-motion-lyric-skill untuk
+skenario komersial; rustren dan OpenMontage untuk skenario distribusi
+tertutup/layanan jaringan tanpa penilaian AGPL; hackerlolord UNKNOWN;
+dua proprietary RECORD_ONLY.
