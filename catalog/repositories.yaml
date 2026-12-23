@@ -1,4 +1,4 @@
-# Katalog Leyz-Studio — 63 record. Tahap 1-2, 5-6 Knowledge Hub.
+# Katalog Leyz-Studio — 63 record. Knowledge Hub Tahap 1-7.
 repositories:
 - id: alchemist0823-three-quarks
   name: Alchemist0823/three.quarks
@@ -16,7 +16,7 @@ repositories:
   weaknesses: beban SwiftShader perlu uji
   verification_status: OBSERVED
   source_status: OBSERVED
-  test_status: NOT_TESTED
+  test_status: TESTED_LIMITED
   entity_type: library/framework
   subcategory: 3D & Rendering
   additional_categories: []
@@ -33,6 +33,8 @@ repositories:
   usage_method: Library partikel Three.js
   integration_needs: Butuh Three.js >=0.182, bukan r160
   license_limits: MIT
+  test_scope: 'TESTED terbatas: benchmark partikel Three.js 0.182 SwiftShader 1000-25000, 48 frame 1280x720.
+    Inkompatibel Three.js r160 (peer >=0.182), berat di SwiftShader.'
 - id: el4cteo-blender-skills
   name: EL4CTEO/blender-skills
   url: https://github.com/EL4CTEO/blender-skills
@@ -50,7 +52,7 @@ repositories:
   weaknesses: belum teruji headless
   verification_status: OBSERVED
   source_status: OBSERVED
-  test_status: NOT_TESTED
+  test_status: TESTED_LIMITED
   entity_type: skill-collection
   subcategory: 3D & Rendering
   additional_categories: []
@@ -67,6 +69,8 @@ repositories:
   usage_method: Skill headless render_batch
   integration_needs: Folder terpisah, percent/samples eksplisit
   license_limits: MIT
+  test_scope: 'TESTED terbatas: skill blender-rendering saja, Blender 5.3.1 Cycles CPU 640x360 16 samples
+    denoising, wall 10.53s vs manual 10.01s, piksel identik. Bukan 28 skill.'
 - id: heygen-com-hyperframes
   name: heygen-com/hyperframes
   url: https://github.com/heygen-com/hyperframes
@@ -199,7 +203,7 @@ repositories:
   weaknesses: []
   verification_status: OBSERVED
   source_status: OBSERVED
-  test_status: NOT_TESTED
+  test_status: TESTED_LIMITED
   entity_type: tool/engine
   subcategory: 3D & Rendering
   additional_categories: []
@@ -216,6 +220,8 @@ repositories:
   usage_method: CLI render scene canvas lokal
   integration_needs: Folder terpisah, --ignore-scripts, CHROME eksplisit
   license_limits: MIT atau Apache 2.0
+  test_scope: 'TESTED terbatas: benchmark canvas 2D lokal 1280x720 5s 24fps, render wall 4.34s, MP4 H.264.
+    Bukan scene kompleks/3D.'
 - id: anthropics-skills
   name: anthropics/skills
   url: https://github.com/anthropics/skills
