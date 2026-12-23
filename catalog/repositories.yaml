@@ -1,5 +1,4 @@
-# Katalog Leyz-Studio — 63 record. Audit Batch 1-4 dan closing 2026-12-23.
-# Tahap 1-2 Knowledge Hub: entity/tags dan informasi teknis OBSERVED/UNKNOWN.
+# Katalog Leyz-Studio — 63 record. Tahap 1-2 dan 5 Knowledge Hub.
 repositories:
 - id: alchemist0823-three-quarks
   name: Alchemist0823/three.quarks
@@ -22,8 +21,10 @@ repositories:
   subcategory: 3D & Rendering
   additional_categories: []
   capability_tags:
+  - camera-animation
   - particles
   - rendering
+  - scientific-visualization
   - threejs
   evidence_status: OBSERVED
   dependencies: OBSERVED three >=0.182.0, quarks.core
@@ -54,7 +55,10 @@ repositories:
   subcategory: 3D & Rendering
   additional_categories: []
   capability_tags:
+  - 3d-modeling
   - blender-3d
+  - camera-animation
+  - cinematic-3d
   - rendering
   evidence_status: OBSERVED
   dependencies: OBSERVED Blender 5.2 LTS/5.3, Python bpy
@@ -912,7 +916,10 @@ repositories:
   additional_categories: []
   capability_tags:
   - animation
+  - camera-animation
+  - manim
   - motion-graphics
+  - scientific-visualization
   - video
   evidence_status: OBSERVED
   dependencies: UNKNOWN
@@ -999,8 +1006,10 @@ repositories:
   additional_categories: []
   capability_tags:
   - animation
+  - camera-animation
   - canvas-2d
   - motion-graphics
+  - scientific-visualization
   evidence_status: OBSERVED
   dependencies: UNKNOWN
   compatibility: UNKNOWN
@@ -1059,6 +1068,8 @@ repositories:
   additional_categories: []
   capability_tags:
   - animation
+  - camera-animation
+  - cinematic-3d
   - motion-graphics
   evidence_status: OBSERVED
   dependencies: UNKNOWN
@@ -1121,7 +1132,9 @@ repositories:
   additional_categories: []
   capability_tags:
   - animation
+  - manim
   - motion-graphics
+  - scientific-visualization
   - video
   evidence_status: OBSERVED
   dependencies: UNKNOWN
@@ -1471,6 +1484,9 @@ repositories:
   subcategory: Muse
   additional_categories: []
   capability_tags:
+  - 3d-modeling
+  - camera-animation
+  - cinematic-3d
   - muse
   - rendering
   evidence_status: OBSERVED
@@ -1596,6 +1612,7 @@ repositories:
   additional_categories: []
   capability_tags:
   - muse
+  - reference-analysis
   evidence_status: OBSERVED
   dependencies: UNKNOWN
   compatibility: UNKNOWN
@@ -1851,6 +1868,7 @@ repositories:
   subcategory: Video Production
   additional_categories: []
   capability_tags:
+  - reference-analysis
   - video
   evidence_status: OBSERVED
   dependencies: UNKNOWN
