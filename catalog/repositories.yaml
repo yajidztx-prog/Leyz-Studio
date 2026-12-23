@@ -24,7 +24,7 @@ repositories:
     function: "Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate, render and verify exports in **Blender 5.2 LTS and 5.3**. Each skill teaches the agent how to approach a Blender task, whic"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -66,7 +66,7 @@ repositories:
     function: "Remotion Agent Skills The official [Remotion](https://www.remotion.dev/) Agent Skills."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku)"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -80,7 +80,7 @@ repositories:
     function: "rustren Browserless video render engine in Rust — built to be **fast** and **predictable for AI-generated video**."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "AGPL-3.0"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -248,7 +248,7 @@ repositories:
     function: "Bang Motion **An agent skill that turns your AI coding agent into a motion designer.**<br>"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -318,7 +318,7 @@ repositories:
     function: "```text ██████╗ ███████╗ █████╗ ██████╗"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -402,7 +402,7 @@ repositories:
     function: "src=\"https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1\" alt=\"dotLottie Animation\""
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -500,7 +500,7 @@ repositories:
     function: "astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding agent to direct a launch film like a motion studio would: one camera journey, characters that carry the story across every cut, m"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT kecuali docs/media dan soundtrack"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -514,7 +514,7 @@ repositories:
     function: "YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps** motion-lyric videos in **Remotion** from a single audio file — compatible with **Google Antigravity, Claude "
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "PolyForm Noncommercial 1.0.0 (font OFL-1.1)"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -542,7 +542,7 @@ repositories:
     function: "Naltech Motion Skills Open-source **Agent Skills** (mengikuti standar modular [Agent Skills / `remotion-dev/skills`](https://github.com/remotion-dev/skills)) untuk membuat video animasi langsung dengan kode — **Kartun Po"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -752,7 +752,7 @@ repositories:
     function: "qm-muse-skill 一组面向 AI agent 的视频复刻 skill：从拆解一条参考视频，到逐镜复刻生成、配音、拼装验货的完整工作流。每个 skill 是一个目录，内含标准格式的 `SKILL.md`（YAML frontmatter + 操作手册），可被支持 Agent Skills 格式的工具直接加载。"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -836,7 +836,7 @@ repositories:
     function: "Shorts Studio Skills **English** · [Bahasa Indonesia](README.id.md)"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -864,7 +864,7 @@ repositories:
     function: "The YouTube agent skill Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to"
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "MIT"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
@@ -878,7 +878,7 @@ repositories:
     function: "Reverse-engineer any video. Shot by shot: was it filmed, AI-generated or coded, and how to remake it."
     key_features: []
     technology: UNKNOWN
-    license: UNKNOWN
+    license: "Apache 2.0"
     potential_use: UNKNOWN
     strengths: []
     weaknesses: []
