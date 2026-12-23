@@ -1,5 +1,5 @@
 # Katalog repository Leyz-Studio — 63 record (62 unik + 1 POSSIBLE_DUPLICATE).
-# status: OBSERVED = README dibaca langsung dari GitHub 2026-12-22;
+# source_status: OBSERVED = source dibaca langsung dari GitHub (katalog 2026-12-22, audit Batch 1 2026-12-23);
 # ESTIMATED = simpulan nama/konteks pengumpul; UNKNOWN = belum terverifikasi.
 # Teknologi & lisensi UNKNOWN kecuali disebut eksplisit di README yang dibaca.
 repositories:
@@ -15,6 +15,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: el4cteo-blender-skills
     name: "EL4CTEO/blender-skills"
     url: "https://github.com/EL4CTEO/blender-skills"
@@ -27,6 +29,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: heygen-com-hyperframes
     name: "heygen-com/hyperframes"
     url: "https://github.com/heygen-com/hyperframes"
@@ -39,6 +43,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: pmndrs-react-three-rapier
     name: "pmndrs/react-three-rapier"
     url: "https://github.com/pmndrs/react-three-rapier"
@@ -51,6 +57,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: remotion-dev-skills
     name: "remotion-dev/skills"
     url: "https://github.com/remotion-dev/skills"
@@ -63,6 +71,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: sharriffajar-rustren
     name: "sharriffajar/rustren"
     url: "https://github.com/sharriffajar/rustren"
@@ -75,6 +85,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: staryone-motlab
     name: "staryone/motlab"
     url: "https://github.com/staryone/motlab"
@@ -87,6 +99,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: anthropics-skills
     name: "anthropics/skills"
     url: "https://github.com/anthropics/skills"
@@ -99,6 +113,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: cookiy-ai-user-research-skill
     name: "cookiy-ai/user-research-skill"
     url: "https://github.com/cookiy-ai/user-research-skill"
@@ -111,6 +127,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: coreyhaines31-marketingskills
     name: "coreyhaines31/marketingskills"
     url: "https://github.com/coreyhaines31/marketingskills"
@@ -123,6 +141,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: emilkowalski-skills
     name: "emilkowalski/skills"
     url: "https://github.com/emilkowalski/skills"
@@ -135,6 +155,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: kelvinkn17-skills
     name: "kelvinkn17/skills"
     url: "https://github.com/kelvinkn17/skills"
@@ -147,6 +169,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: openai-plugins
     name: "openai/plugins"
     url: "https://github.com/openai/plugins"
@@ -159,6 +183,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: openai-skills
     name: "openai/skills"
     url: "https://github.com/openai/skills"
@@ -171,6 +197,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: airbnb-lottie-web
     name: "airbnb/lottie-web"
     url: "https://github.com/airbnb/lottie-web"
@@ -183,6 +211,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: artemnovitckii-animation-skills
     name: "artemnovitckii/animation-skills"
     url: "https://github.com/artemnovitckii/animation-skills"
@@ -195,6 +225,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: POSSIBLE_DUPLICATE
+    source_status: POSSIBLE_DUPLICATE
+    test_status: NOT_TESTED
   - id: artemnovitckii-claude-animation-skills
     name: "artemnovitckii/claude-animation-skills"
     url: "https://github.com/artemnovitckii/claude-animation-skills"
@@ -207,6 +239,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: bangtutorial-bang-motion
     name: "bangtutorial/bang-motion"
     url: "https://github.com/bangtutorial/bang-motion"
@@ -219,6 +253,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: camelmurder-camel-motion-pack
     name: "Camelmurder/Camel-Motion-pack"
     url: "https://github.com/Camelmurder/Camel-Motion-pack"
@@ -231,6 +267,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: createjs-tweenjs
     name: "CreateJS/TweenJS"
     url: "https://github.com/CreateJS/TweenJS"
@@ -243,6 +281,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: flohoeller-affectui
     name: "flohoeller/affectui"
     url: "https://github.com/flohoeller/affectui"
@@ -255,6 +295,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: franciscop-ola
     name: "franciscop/ola"
     url: "https://github.com/franciscop/ola"
@@ -267,6 +309,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: greensock-gsap-skills
     name: "greensock/gsap-skills"
     url: "https://github.com/greensock/gsap-skills"
@@ -279,6 +323,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: immamdouhaboammar-motion-graphics-skills
     name: "imMamdouhaboammar/motion-graphics-skills"
     url: "https://github.com/imMamdouhaboammar/motion-graphics-skills"
@@ -291,6 +337,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: jeremyckahn-shifty
     name: "jeremyckahn/shifty"
     url: "https://github.com/jeremyckahn/shifty"
@@ -303,6 +351,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: jonobr1-two-js
     name: "jonobr1/two.js"
     url: "https://github.com/jonobr1/two.js"
@@ -315,6 +365,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: juliangarnier-anime
     name: "juliangarnier/anime"
     url: "https://github.com/juliangarnier/anime"
@@ -327,6 +379,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: konvajs-konva
     name: "konvajs/konva"
     url: "https://github.com/konvajs/konva"
@@ -339,6 +393,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: lottiefiles-motion-design-skill
     name: "LottieFiles/motion-design-skill"
     url: "https://github.com/LottieFiles/motion-design-skill"
@@ -351,6 +407,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: lume-lume
     name: "lume/lume"
     url: "https://github.com/lume/lume"
@@ -363,6 +421,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: manimcommunity-manim
     name: "ManimCommunity/manim"
     url: "https://github.com/ManimCommunity/manim"
@@ -375,6 +435,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: mattdesl-gifenc
     name: "mattdesl/gifenc"
     url: "https://github.com/mattdesl/gifenc"
@@ -387,6 +449,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: mattypark-motion-graphics-skill
     name: "mattypark/Motion-graphics-skill"
     url: "https://github.com/mattypark/Motion-graphics-skill"
@@ -399,6 +463,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: motion-canvas-motion-canvas
     name: "motion-canvas/motion-canvas"
     url: "https://github.com/motion-canvas/motion-canvas"
@@ -411,6 +477,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: motiondivision-motion
     name: "motiondivision/motion"
     url: "https://github.com/motiondivision/motion"
@@ -423,6 +491,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: systoai-design-astra-animation
     name: "systoai-design/astra-animation"
     url: "https://github.com/systoai-design/astra-animation"
@@ -435,6 +505,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: tioprtma-yo-motion-lyric-skill
     name: "tioprtma/yo-motion-lyric-skill"
     url: "https://github.com/tioprtma/yo-motion-lyric-skill"
@@ -447,6 +519,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: yusuke710-manim-skill
     name: "Yusuke710/manim-skill"
     url: "https://github.com/Yusuke710/manim-skill"
@@ -459,6 +533,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: zainalsalamun-naltech-motion-skills
     name: "zainalsalamun/naltech-motion-skills"
     url: "https://github.com/zainalsalamun/naltech-motion-skills"
@@ -471,6 +547,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: adityaputrabramasta-vscode-lyric-studio
     name: "adityaputrabramasta/vscode-lyric-studio"
     url: "https://github.com/adityaputrabramasta/vscode-lyric-studio"
@@ -483,6 +561,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: librosa-librosa
     name: "librosa/librosa"
     url: "https://github.com/librosa/librosa"
@@ -495,6 +575,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: annnguyentt-anatomy-reveal-skill
     name: "annnguyentt/anatomy-reveal-skill"
     url: "https://github.com/annnguyentt/anatomy-reveal-skill"
@@ -507,6 +589,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: lucasmarkes-hairline
     name: "lucasmarkes/hairline"
     url: "https://github.com/lucasmarkes/hairline"
@@ -519,6 +603,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: nextlevelbuilder-ui-ux-pro-max-skill
     name: "nextlevelbuilder/ui-ux-pro-max-skill"
     url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -531,6 +617,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: wheresryan22-anatomy
     name: "wheresryan22/anatomy"
     url: "https://github.com/wheresryan22/anatomy"
@@ -543,6 +631,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: cocopon-tweakpane
     name: "cocopon/tweakpane"
     url: "https://github.com/cocopon/tweakpane"
@@ -555,6 +645,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: ffmpeg-ffmpeg
     name: "FFmpeg/FFmpeg"
     url: "https://github.com/FFmpeg/FFmpeg"
@@ -567,6 +659,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: TESTED
   - id: wyattblue-auto-editor
     name: "WyattBlue/auto-editor"
     url: "https://github.com/WyattBlue/auto-editor"
@@ -579,6 +673,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: andikachr-muse-hub-releases
     name: "andikachr/muse-hub-releases"
     url: "https://github.com/andikachr/muse-hub-releases"
@@ -591,6 +687,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: bndrwe-bob
     name: "bndrwe/bob"
     url: "https://github.com/bndrwe/bob"
@@ -603,6 +701,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: bungrahman-muse-video-skills
     name: "bungrahman/muse-video-skills"
     url: "https://github.com/bungrahman/muse-video-skills"
@@ -615,6 +715,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: bungrahman-virtual-office-muse
     name: "bungrahman/virtual-office-muse"
     url: "https://github.com/bungrahman/virtual-office-muse"
@@ -627,6 +729,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: h4rcakedv-muse2gate
     name: "h4rcakedv/muse2gate"
     url: "https://github.com/h4rcakedv/muse2gate"
@@ -639,6 +743,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: hiwise-qm-muse-skill
     name: "hiwise/qm-muse-skill"
     url: "https://github.com/hiwise/qm-muse-skill"
@@ -651,6 +757,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: moccalatte-muse-deck
     name: "moccalatte/muse-deck"
     url: "https://github.com/moccalatte/muse-deck"
@@ -663,6 +771,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: yodeput-mused
     name: "yodeput/mused"
     url: "https://github.com/yodeput/mused"
@@ -675,6 +785,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: wordpress-openverse
     name: "WordPress/openverse"
     url: "https://github.com/WordPress/openverse"
@@ -687,6 +799,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: browser-use-video-use
     name: "browser-use/video-use"
     url: "https://github.com/browser-use/video-use"
@@ -699,6 +813,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: calesthio-openmontage
     name: "calesthio/OpenMontage"
     url: "https://github.com/calesthio/OpenMontage"
@@ -711,6 +827,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: fahniazz-claude-shorts-skills
     name: "fahniazz/claude-shorts-skills"
     url: "https://github.com/fahniazz/claude-shorts-skills"
@@ -723,6 +841,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: hackerlolord-roblox-shorts-skill-suite
     name: "hackerlolord/roblox-shorts-skill-suite"
     url: "https://github.com/hackerlolord/roblox-shorts-skill-suite"
@@ -735,6 +855,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: UNKNOWN
+    source_status: UNKNOWN
+    test_status: NOT_TESTED
   - id: jakeschincariol-youtube-agent-skill
     name: "Jakeschincariol/youtube-agent-skill"
     url: "https://github.com/Jakeschincariol/youtube-agent-skill"
@@ -747,6 +869,8 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
   - id: juneyaooo-rea-video
     name: "JuneYaooo/rea-video"
     url: "https://github.com/JuneYaooo/rea-video"
@@ -759,3 +883,5 @@ repositories:
     strengths: []
     weaknesses: []
     verification_status: OBSERVED
+    source_status: OBSERVED
+    test_status: NOT_TESTED
