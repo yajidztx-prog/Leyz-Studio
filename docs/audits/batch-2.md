@@ -42,9 +42,9 @@ test_status: NOT_TESTED untuk seluruh 13 repository batch ini.
   https://github.com/Jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/LICENSE
 
 ## greensock/gsap-skills
-- Kelebihan/kekurangan/potensi: Kelebihan: sumber resmi GreenSock. Kekurangan: fokus web, bukan render video. Potensi: motion antarmuka.
+- Kelebihan/kekurangan/potensi: Kelebihan: organisasi GreenSock. Kekurangan: fokus web, bukan render video. Potensi: motion antarmuka.
 - Commit: aed9cfd3277740755f6bfc1155c7aa645403b760
-- Temuan README: skill resmi GSAP easing dan timeline. Lisensi: MIT.
+- Temuan README: skill GSAP dari organisasi GreenSock easing dan timeline. Lisensi: MIT.
 - Bukti: https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/README.md
   https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/LICENSE
 
@@ -65,7 +65,7 @@ test_status: NOT_TESTED untuk seluruh 13 repository batch ini.
   https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/LICENSE
 
 ## remotion-dev/skills
-- Kelebihan/kekurangan/potensi: Kelebihan: skill resmi Remotion. Kekurangan: lisensi UNKNOWN. Potensi: menunggu kejelasan lisensi.
+- Kelebihan/kekurangan/potensi: Kelebihan: skill Remotion dari organisasi remotion-dev. Kekurangan: lisensi UNKNOWN. Potensi: menunggu kejelasan lisensi.
 - Commit: 2d814248b8204fd4ee081ec67a8d334f020a3b88
 - Status lisensi: UNKNOWN. Temuan manifest: package.json tanpa field
   license, private true, menunjuk monorepo remotion-dev/remotion
