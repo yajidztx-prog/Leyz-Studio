@@ -32,7 +32,7 @@ kemudahan sedang karena kompatibilitas headless belum terbukti;
 kompatibilitas perangkat sebagian UNKNOWN; lisensi jelas.
 Manfaat: scene building agentik. Kekurangan: Blender 5.3.1 headless
 tanpa GPU belum teruji. Potensi: mempercepat produksi 3D.
-Perangkat: skill dapat dibaca di mana saja; tool Blender Windows/Linux,
+Perangkat: skill dapat dibaca di mana saja; kompatibilitas platform tool Blender UNKNOWN tanpa bukti langsung,
 GPU tidak wajib untuk Cycles CPU kita, rincian lain UNKNOWN.
 
 ### 2. staryone/motlab — fondasi potensial, MIT atau Apache 2.0
