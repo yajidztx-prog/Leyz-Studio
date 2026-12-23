@@ -16,7 +16,7 @@ test_status: NOT_TESTED untuk seluruh 13 repository batch ini.
   https://github.com/fahniazz/claude-shorts-skills/blob/63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee/LICENSE
 
 ## JuneYaooo/rea-video
-- Kelebihan/kekurangan/potensi: Kelebihan: analisis referensi sistematis. Kekurangan: tidak membuat video. Potensi: tahap analisis replikasi.
+- Kelebihan/kekurangan/potensi: Kelebihan: analisis referensi sistematis. Kekurangan: tidak membuat video. Potensi: tahap analisis teknik referensi untuk sintesis orisinal.
 - Commit: 80deb2b46c09242aa3bf20fcd2ba65beb84c0345
 - Temuan README: reverse-engineering video per shot, storyboard, rencana analisis;
   tekniknya dipelajari untuk menghasilkan video baru yang orisinal,
@@ -25,7 +25,7 @@ test_status: NOT_TESTED untuk seluruh 13 repository batch ini.
   https://github.com/JuneYaooo/rea-video/blob/80deb2b46c09242aa3bf20fcd2ba65beb84c0345/LICENSE
 
 ## hiwise/qm-muse-skill
-- Kelebihan/kekurangan/potensi: Kelebihan: pasangan rea-video, verifikasi frame. Kekurangan: dokumentasi Mandarin. Potensi: workflow replikasi shot.
+- Kelebihan/kekurangan/potensi: Kelebihan: pasangan rea-video, verifikasi frame. Kekurangan: dokumentasi Mandarin. Potensi: workflow analisis teknik dan verifikasi untuk sintesis orisinal.
 - Commit: 3544c4ffad04739438f002ea22456c5c7581d9b0
 - Temuan README: skill analisis teknik video referensi per shot untuk Muse; tekniknya
   dipelajari untuk menghasilkan video baru yang orisinal, bukan meniru
