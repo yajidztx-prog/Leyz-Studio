@@ -2,44 +2,89 @@
 
 Berdasarkan Deep Repository Audit Batch 1–4 atas 63 record. FFmpeg
 dicatat terpisah sebagai TESTED. Sepuluh rekomendasi berikut NOT_TESTED.
-Skor 1–5 bukan hasil pengujian: relevansi, manfaat, kemudahan,
-kompatibilitas, risiko lisensi/keamanan (5 paling baik/aman).
+Skor 1–5 bukan hasil pengujian: relevansi proyek, manfaat, kemudahan
+implementasi, kompatibilitas perangkat, risiko lisensi/keamanan
+(5 paling baik/aman). Kompatibilitas UNKNOWN jika belum ada bukti
+dokumentasi atau manifest; kebutuhan skill dibedakan dari tool-nya.
+
+## Klasifikasi
+- Fondasi langsung: engine/library yang berpotensi menjadi bagian
+  pipeline setelah uji terpisah (motlab, hyperframes, three.quarks,
+  librosa; FFmpeg sudah TESTED).
+- Kumpulan skill: instruksi untuk agent (blender-skills, gsap-skills,
+  motion-design-skill, video-use).
+- Referensi: dipelajari teknik dan polanya (rea-video, qm-muse-skill),
+  untuk creative synthesis, bukan replikasi per shot.
 
 ## Tepat 10 rekomendasi
-1. EL4CTEO/blender-skills — kumpulan skill. Skor 5,5,3,3,5. MIT.
-2. staryone/motlab — fondasi potensial. Skor 5,5,3,2,5. MIT/Apache 2.0.
-3. heygen-com/hyperframes — fondasi potensial. Skor 5,4,3,2,5. Apache 2.0.
-4. Alchemist0823/three.quarks — Three.js, 3D & Visual Effects.
-   Skor 5,4,3,2,5. MIT. SwiftShader UNKNOWN.
-5. browser-use/video-use — skill/alat editing. Skor 4,4,3,2,5. MIT.
-6. JuneYaooo/rea-video — referensi teknik analisis untuk creative
-   synthesis, bukan replikasi per shot. Skor 4,4,4,3,5. Apache 2.0.
-7. hiwise/qm-muse-skill — referensi pola verifikasi untuk sintesis
-   orisinal. Skor 3,3,3,2,5. MIT.
-8. greensock/gsap-skills — skill dari organisasi GreenSock.
-   Skor 4,4,5,4,5. MIT.
-9. LottieFiles/motion-design-skill — skill prinsip animasi.
-   Skor 4,4,5,4,5. MIT.
-10. librosa/librosa — fondasi analisis audio. Skor 4,4,3,3,5. ISC.
 
-Dasar skor: relevansi dengan video/motion/3D/audio, manfaat kemampuan
-baru, kemudahan skill vs engine, kompatibilitas berbukti (UNKNOWN rendah),
-kejelasan lisensi dan keamanan.
+### 1. EL4CTEO/blender-skills — kumpulan skill, MIT
+Skor 5,5,3,3,5. Relevansi dan manfaat tertinggi untuk pipeline Blender;
+kemudahan sedang karena kompatibilitas headless belum terbukti;
+kompatibilitas perangkat sebagian UNKNOWN; lisensi jelas.
+Manfaat: scene building agentik. Kekurangan: Blender 5.3.1 headless
+tanpa GPU belum teruji. Potensi: mempercepat produksi 3D.
+Perangkat: skill dapat dibaca di mana saja; tool Blender Windows/Linux,
+GPU tidak wajib untuk Cycles CPU kita, rincian lain UNKNOWN.
+
+### 2. staryone/motlab — fondasi potensial, MIT atau Apache 2.0
+Skor 5,5,3,2,5. Relevansi dan manfaat tinggi; kompatibilitas rendah
+karena UNKNOWN. Manfaat: live storyboard dan revisi tanpa screenshot.
+Kekurangan: klaim kecepatan belum terukur. Potensi: engine video kode.
+Perangkat: Android/Windows/Linux/GPU UNKNOWN.
+
+### 3. heygen-com/hyperframes — fondasi potensial, Apache 2.0
+Skor 5,4,3,2,5. Manfaat AI video editor untuk manusia dan agent;
+perangkat UNKNOWN. Kekurangan: belum teruji di lingkungan kita.
+Potensi: pipeline video berbasis kode. Perangkat: UNKNOWN.
+
+### 4. Alchemist0823/three.quarks — fondasi, Three.js 3D & Visual Effects, MIT
+Skor 5,4,3,2,5. Partikel Three.js relevan dengan renderer kita;
+SwiftShader UNKNOWN, tidak disimpulkan dari WebGL.
+Manfaat: partikel sinematik. Kekurangan: beban render belum diukur.
+Potensi: efek visual film. Perangkat: GPU dan platform UNKNOWN.
+
+### 5. browser-use/video-use — skill/alat editing, MIT
+Skor 4,4,3,2,5. Editing footage agentik. Kekurangan: belum teruji.
+Potensi: workflow editing. Perangkat: UNKNOWN.
+
+### 6. JuneYaooo/rea-video — referensi teknik, Apache 2.0
+Skor 4,4,4,3,5. Mempelajari analisis referensi, storyboard, pembedaan
+shot untuk creative synthesis, bukan meniru per shot.
+Kekurangan: hanya membedah. Potensi: tahap analisis orisinal.
+Perangkat: sebagian UNKNOWN.
+
+### 7. hiwise/qm-muse-skill — referensi teknik, MIT
+Skor 3,3,3,2,5. Pola penguncian karakter, prompt, verifikasi frame
+untuk sintesis orisinal. Kekurangan: dokumentasi Mandarin.
+Potensi: verifikasi hasil. Perangkat: UNKNOWN.
+
+### 8. greensock/gsap-skills — kumpulan skill dari organisasi GreenSock, MIT
+Skor 4,4,5,4,5. Easing dan timeline, mudah diterapkan sebagai skill.
+Kekurangan: fokus web. Potensi: standar gerak antarmuka dan motion.
+Perangkat: skill ringan; tool web, GPU UNKNOWN.
+
+### 9. LottieFiles/motion-design-skill — kumpulan skill, MIT
+Skor 4,4,5,4,5. Timing, easing, 12 prinsip animasi.
+Kekurangan: panduan, bukan engine. Potensi: standar kualitas gerak.
+Perangkat: skill ringan, rincian UNKNOWN.
+
+### 10. librosa/librosa — fondasi analisis audio, ISC
+Skor 4,4,3,3,5. Sinkronisasi musik-visual dan beat detection.
+Kekurangan: belum terpasang, butuh Python dan dependensi.
+Potensi: audio-driven animation. Perangkat: Python, GPU tidak
+dinyatakan wajib, platform rinci UNKNOWN.
 
 ## Lisensi berdasarkan skenario
 AGPL-3.0 (rustren, OpenMontage): penggunaan internal, distribusi karya
 turunan, dan versi modifikasi melalui jaringan dibedakan; kewajiban
 source terutama pada distribusi dan layanan jaringan versi modifikasi.
-Bukan larangan menyeluruh; penilaian per skenario konkret.
+Bukan larangan menyeluruh dan bukan kesimpulan hukum umum; penilaian
+per skenario konkret.
 
 PolyForm Noncommercial 1.0.0 (yo-motion-lyric-skill): definisi resmi
 Noncommercial Use menentukan; penggunaan pribadi tidak otomatis
 diperbolehkan. Tidak dipakai untuk produksi komersial.
-
-## Kompatibilitas perangkat
-Kebutuhan skill dibedakan dari tool yang dijalankannya. SwiftShader tidak
-disimpulkan dari WebGL. Android/Windows/Linux tidak dinyatakan tanpa
-bukti dokumentasi/manifest. Belum terbukti berarti UNKNOWN.
 
 ## Batasan
 Dua proprietary RECORD_ONLY, tidak masuk daftar penggunaan. Mirror
