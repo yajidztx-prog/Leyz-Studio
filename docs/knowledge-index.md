@@ -1,246 +1,112 @@
 # Repository Knowledge Index
 
-Indeks pencarian 63 repository Leyz-Studio berdasarkan kebutuhan konten.
-Repository tercatat tidak otomatis aman atau boleh diinstal; pemeriksaan dan persetujuan tetap wajib.
+Peringkat berdasarkan kesesuaian kebutuhan, fungsi utama, teknologi/dependensi, kompatibilitas, lisensi/keamanan, dan status pengujian.
+RECORD_ONLY bukan rekomendasi penggunaan. POSSIBLE_DUPLICATE dan risiko akun diberi peringatan. NOT_TESTED ditampilkan jelas.
 
 ## Lyrics Video
 
-- **tioprtma/yo-motion-lyric-skill** (skill-collection, Animation & Motion): YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps** motion-l | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: PolyForm Noncommercial 1.0.0 (font OFL-1.1) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **adityaputrabramasta/vscode-lyric-studio** (tool/library, Audio): ⚡ VS Code Lyric Studio Studio-grade 3D Curved OLED Monitor Kinetic Coding Typography Engine & AI Agent Skill | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **librosa/librosa** (library/framework, Audio): librosa `librosa` is a Python library for audio and music signal processing. It provides the foundational algorithms and | Dependensi: OBSERVED Python, setuptools | Kompatibilitas: UNKNOWN | Lisensi: ISC | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **WyattBlue/auto-editor** (tool/engine, Developer Tools): **Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of me | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Unlicense | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
+- **adityaputrabramasta/vscode-lyric-studio** (tool/library) skor 30: ⚡ VS Code Lyric Studio Studio-grade 3D Curved OLED Monitor Kinetic Coding Typography Engine & AI Agent Skill | Lisensi: MIT | NOT_TESTED
+- **tioprtma/yo-motion-lyric-skill** (skill-collection) skor 20: YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps* | Lisensi: PolyForm Noncommercial 1.0.0 (font OFL-1.1) | NOT_TESTED
+- **librosa/librosa** (library/framework) skor 10: librosa `librosa` is a Python library for audio and music signal processing. It provides the foundational algo | Lisensi: ISC | NOT_TESTED
+- **WyattBlue/auto-editor** (tool/engine) skor 10: **Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a var | Lisensi: Unlicense | NOT_TESTED
 
-## Typography Animation
+## Blender Cinematic 3D
 
-- **remotion-dev/skills** (skill-collection, 3D & Rendering): Remotion Agent Skills The official [Remotion](https://www.remotion.dev/) Agent Skills. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **kelvinkn17/skills** (skill-collection, AI & Agent Skills): Animation skills for Claude Code and Codex Two free, MIT licensed agent skills. Your agent draws the graphic, animates i | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **airbnb/lottie-web** (tool/library, Animation & Motion): Lottie for Web, [Android](https://github.com/airbnb/lottie-android), [iOS](https://github.com/airbnb/lottie-ios), [React | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **artemnovitckii/animation-skills** (skill-collection, Animation & Motion): POSSIBLE_DUPLICATE dari claude-animation-skills; duplikasi belum terbukti, URL 404 per 2026-12-23, record dipertahankan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN | Keamanan: UNKNOWN | Status: POSSIBLE_DUPLICATE/NOT_TESTED
-- **artemnovitckii/claude-animation-skills** (skill-collection, Animation & Motion): Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished vertical animation. No fo | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bangtutorial/bang-motion** (tool/library, Animation & Motion): Bang Motion **An agent skill that turns your AI coding agent into a motion designer.**<br> | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **Camelmurder/Camel-Motion-pack** (tool/library, Animation & Motion): Camel Motion Pack 1.0.0 Panel CEP untuk After Effects 2024 di Windows. Ada 14 alat, 18 gaya animasi teks dan empat bentu | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **CreateJS/TweenJS** (library/framework, Animation & Motion): TweenJS TweenJS is a simple tweening library for use in Javascript. It was developed to integrate well with the EaselJS  | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **flohoeller/affectui** (tool/library, Animation & Motion): &nbsp;·&nbsp; &nbsp;·&nbsp; | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **franciscop/ola** (library/framework, Animation & Motion): Library animasi/ola (readme.md huruf kecil terverifikasi 2026-12-22). | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **greensock/gsap-skills** (skill-collection, Animation & Motion): ```text ██████╗ ███████╗ █████╗ ██████╗ | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **imMamdouhaboammar/motion-graphics-skills** (skill-collection, Animation & Motion): RECORD_ONLY: proprietary All Rights Reserved; jangan jalankan, instal, salin, atau integrasikan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Proprietary and Confidential, All Rights Reserved (LICENSE dibaca 2026-12-22) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **jeremyckahn/shifty** (tool/library, Animation & Motion): Shifty - The fastest TypeScript animation engine on the web - `main`: [![CI](https://github.com/jeremyckahn/shifty/workf | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **jonobr1/two.js** (tool/library, Animation & Motion): Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render  | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **juliangarnier/anime** (tool/library, Animation & Motion): Anime.js It works with CSS, SVG, HTML, WebGL, WebGPU and Canvas2D objects. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **konvajs/konva** (library/framework, Animation & Motion): Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape its own events, d | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **LottieFiles/motion-design-skill** (skill-collection, Animation & Motion): src="https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1" alt="dotLottie Animation" | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **lume/lume** (tool/library, Animation & Motion): <a href="//lume.io"><img src="./logo.svg" width="200" alt="LUME" title="LUME" /></a> **A toolkit that simplifies the cre | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **ManimCommunity/manim** (tool/library, Animation & Motion): Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatically, as de | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **mattdesl/gifenc** (tool/library, Animation & Motion): gifenc A fast and lightweight pure-JavaScript GIF encoder. Features: | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **mattypark/Motion-graphics-skill** (skill-collection, Animation & Motion): RECORD_ONLY: all rights reserved tanpa file LICENSE; jangan jalankan, instal, salin, atau integrasikan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: All rights reserved (tanpa file LICENSE) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **motion-canvas/motion-canvas** (tool/library, Animation & Motion): Motion Canvas Motion Canvas is two things: | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **motiondivision/motion** (library/framework, Animation & Motion): An open source animation library<br />for JavaScript, React and Vue ```bash | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **systoai-design/astra-animation** (tool/library, Animation & Motion): astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding agent to direct a launch film | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT kecuali docs/media dan soundtrack | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **tioprtma/yo-motion-lyric-skill** (skill-collection, Animation & Motion): YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps** motion-l | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: PolyForm Noncommercial 1.0.0 (font OFL-1.1) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **Yusuke710/manim-skill** (skill-collection, Animation & Motion): Manim Skill **Create videos like you write code, with your coding agent** | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **zainalsalamun/naltech-motion-skills** (skill-collection, Animation & Motion): Naltech Motion Skills Open-source **Agent Skills** (mengikuti standar modular [Agent Skills / `remotion-dev/skills`](htt | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **adityaputrabramasta/vscode-lyric-studio** (tool/library, Audio): ⚡ VS Code Lyric Studio Studio-grade 3D Curved OLED Monitor Kinetic Coding Typography Engine & AI Agent Skill | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-
-## 3D Animation
-
-- **Alchemist0823/three.quarks** (library/framework, 3D & Rendering): three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js](https:// | Dependensi: OBSERVED three >=0.182.0, quarks.core | Kompatibilitas: OBSERVED Linux SwiftShader; GPU UNKNOWN | Lisensi: MIT | Keamanan: OBSERVED tanpa fetch/subprocess pada dist | Status: OBSERVED/NOT_TESTED
-- **EL4CTEO/blender-skills** (skill-collection, 3D & Rendering): Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate, render and verify expor | Dependensi: OBSERVED Blender 5.2 LTS/5.3, Python bpy | Kompatibilitas: OBSERVED Linux Blender 5.3.1; Windows/Android UNKNOWN | Lisensi: MIT | Keamanan: OBSERVED subprocess Blender, tanpa jaringan pada file diaudit | Status: OBSERVED/NOT_TESTED
-- **heygen-com/hyperframes** (tool/engine, 3D & Rendering): HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a vid | Dependensi: OBSERVED monorepo, Puppeteer, FFmpeg; rincian UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Apache 2.0 | Keamanan: OBSERVED telemetri PostHog dengan opt-out HYPERFRAMES_NO_TELEMETRY/DO_NOT_TRACK | Status: OBSERVED/NOT_TESTED
-- **pmndrs/react-three-rapier** (tool/library, 3D & Rendering): Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **remotion-dev/skills** (skill-collection, 3D & Rendering): Remotion Agent Skills The official [Remotion](https://www.remotion.dev/) Agent Skills. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **sharriffajar/rustren** (tool/engine, 3D & Rendering): rustren Browserless video render engine in Rust — built to be **fast** and **predictable for AI-generated video**. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: AGPL-3.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **staryone/motlab** (tool/engine, 3D & Rendering): motlab A video engine where every scene is code, and an agent skill that writes the scenes for you. | Dependensi: OBSERVED: mediabunny 1.66.5, Node >=24, Chrome/Chromium, FFmpeg | Kompatibilitas: OBSERVED Linux; Windows/Android UNKNOWN | Lisensi: MIT atau Apache 2.0 | Keamanan: OBSERVED subprocess Chrome/FFmpeg, fetch lokal viewer, update eksplisit; tanpa telemetri teramati | Status: OBSERVED/NOT_TESTED
-- **artemnovitckii/claude-animation-skills** (skill-collection, Animation & Motion): Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished vertical animation. No fo | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **jonobr1/two.js** (tool/library, Animation & Motion): Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render  | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **lucasmarkes/hairline** (tool/library, Design): hairline Thirty-three isometric line figures that answer the pointer. For React and for anything with a DOM. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bndrwe/bob** (tool/library, Muse): Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
+- **EL4CTEO/blender-skills** (skill-collection) skor 40: Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate, render and ve | Lisensi: MIT | NOT_TESTED
+- **bndrwe/bob** (tool/library) skor 30: Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies. | Lisensi: MIT | NOT_TESTED
+- **systoai-design/astra-animation** (tool/library) skor 20: astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding agent to direct a l | Lisensi: MIT kecuali docs/media dan soundtrack | NOT_TESTED
+- **Alchemist0823/three.quarks** (library/framework) skor 10: three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js | Lisensi: MIT | NOT_TESTED
+- **ManimCommunity/manim** (tool/library) skor 10: Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatica | Lisensi: MIT | NOT_TESTED
+- **motion-canvas/motion-canvas** (tool/library) skor 10: Motion Canvas Motion Canvas is two things: | Lisensi: MIT | NOT_TESTED
 
 ## Scientific Visualization
 
-- **heygen-com/hyperframes** (tool/engine, 3D & Rendering): HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a vid | Dependensi: OBSERVED monorepo, Puppeteer, FFmpeg; rincian UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Apache 2.0 | Keamanan: OBSERVED telemetri PostHog dengan opt-out HYPERFRAMES_NO_TELEMETRY/DO_NOT_TRACK | Status: OBSERVED/NOT_TESTED
-- **sharriffajar/rustren** (tool/engine, 3D & Rendering): rustren Browserless video render engine in Rust — built to be **fast** and **predictable for AI-generated video**. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: AGPL-3.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **staryone/motlab** (tool/engine, 3D & Rendering): motlab A video engine where every scene is code, and an agent skill that writes the scenes for you. | Dependensi: OBSERVED: mediabunny 1.66.5, Node >=24, Chrome/Chromium, FFmpeg | Kompatibilitas: OBSERVED Linux; Windows/Android UNKNOWN | Lisensi: MIT atau Apache 2.0 | Keamanan: OBSERVED subprocess Chrome/FFmpeg, fetch lokal viewer, update eksplisit; tanpa telemetri teramati | Status: OBSERVED/NOT_TESTED
-- **kelvinkn17/skills** (skill-collection, AI & Agent Skills): Animation skills for Claude Code and Codex Two free, MIT licensed agent skills. Your agent draws the graphic, animates i | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **airbnb/lottie-web** (tool/library, Animation & Motion): Lottie for Web, [Android](https://github.com/airbnb/lottie-android), [iOS](https://github.com/airbnb/lottie-ios), [React | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **artemnovitckii/animation-skills** (skill-collection, Animation & Motion): POSSIBLE_DUPLICATE dari claude-animation-skills; duplikasi belum terbukti, URL 404 per 2026-12-23, record dipertahankan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN | Keamanan: UNKNOWN | Status: POSSIBLE_DUPLICATE/NOT_TESTED
-- **artemnovitckii/claude-animation-skills** (skill-collection, Animation & Motion): Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished vertical animation. No fo | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bangtutorial/bang-motion** (tool/library, Animation & Motion): Bang Motion **An agent skill that turns your AI coding agent into a motion designer.**<br> | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **Camelmurder/Camel-Motion-pack** (tool/library, Animation & Motion): Camel Motion Pack 1.0.0 Panel CEP untuk After Effects 2024 di Windows. Ada 14 alat, 18 gaya animasi teks dan empat bentu | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **CreateJS/TweenJS** (library/framework, Animation & Motion): TweenJS TweenJS is a simple tweening library for use in Javascript. It was developed to integrate well with the EaselJS  | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **flohoeller/affectui** (tool/library, Animation & Motion): &nbsp;·&nbsp; &nbsp;·&nbsp; | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **franciscop/ola** (library/framework, Animation & Motion): Library animasi/ola (readme.md huruf kecil terverifikasi 2026-12-22). | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **greensock/gsap-skills** (skill-collection, Animation & Motion): ```text ██████╗ ███████╗ █████╗ ██████╗ | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **imMamdouhaboammar/motion-graphics-skills** (skill-collection, Animation & Motion): RECORD_ONLY: proprietary All Rights Reserved; jangan jalankan, instal, salin, atau integrasikan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Proprietary and Confidential, All Rights Reserved (LICENSE dibaca 2026-12-22) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **jeremyckahn/shifty** (tool/library, Animation & Motion): Shifty - The fastest TypeScript animation engine on the web - `main`: [![CI](https://github.com/jeremyckahn/shifty/workf | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **jonobr1/two.js** (tool/library, Animation & Motion): Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render  | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **juliangarnier/anime** (tool/library, Animation & Motion): Anime.js It works with CSS, SVG, HTML, WebGL, WebGPU and Canvas2D objects. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **konvajs/konva** (library/framework, Animation & Motion): Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape its own events, d | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **LottieFiles/motion-design-skill** (skill-collection, Animation & Motion): src="https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1" alt="dotLottie Animation" | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **lume/lume** (tool/library, Animation & Motion): <a href="//lume.io"><img src="./logo.svg" width="200" alt="LUME" title="LUME" /></a> **A toolkit that simplifies the cre | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **ManimCommunity/manim** (tool/library, Animation & Motion): Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatically, as de | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **mattdesl/gifenc** (tool/library, Animation & Motion): gifenc A fast and lightweight pure-JavaScript GIF encoder. Features: | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **mattypark/Motion-graphics-skill** (skill-collection, Animation & Motion): RECORD_ONLY: all rights reserved tanpa file LICENSE; jangan jalankan, instal, salin, atau integrasikan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: All rights reserved (tanpa file LICENSE) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **motion-canvas/motion-canvas** (tool/library, Animation & Motion): Motion Canvas Motion Canvas is two things: | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **motiondivision/motion** (library/framework, Animation & Motion): An open source animation library<br />for JavaScript, React and Vue ```bash | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **systoai-design/astra-animation** (tool/library, Animation & Motion): astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding agent to direct a launch film | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT kecuali docs/media dan soundtrack | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **tioprtma/yo-motion-lyric-skill** (skill-collection, Animation & Motion): YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps** motion-l | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: PolyForm Noncommercial 1.0.0 (font OFL-1.1) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **Yusuke710/manim-skill** (skill-collection, Animation & Motion): Manim Skill **Create videos like you write code, with your coding agent** | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **zainalsalamun/naltech-motion-skills** (skill-collection, Animation & Motion): Naltech Motion Skills Open-source **Agent Skills** (mengikuti standar modular [Agent Skills / `remotion-dev/skills`](htt | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **WyattBlue/auto-editor** (tool/engine, Developer Tools): **Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of me | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Unlicense | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bungrahman/muse-video-skills** (skill-collection, Muse): Muse Video Skills A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for produci | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **browser-use/video-use** (tool/engine, Video Production): video-use Introducing **video-use** — edit videos with Claude Code. 100% open source. | Dependensi: OBSERVED Python >=3.10, requests, librosa | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN jalur jaringan/browser/kredensial | Status: OBSERVED/NOT_TESTED
-- **calesthio/OpenMontage** (tool/engine, Video Production): **English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md) --- | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: AGPL-3.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **fahniazz/claude-shorts-skills** (skill-collection, Video Production): Shorts Studio Skills **English** · [Bahasa Indonesia](README.id.md) | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **hackerlolord/roblox-shorts-skill-suite** (skill-collection, Video Production): UNKNOWN: repository asli 404 per 2026-12-23; mirror pihak ketiga sspaaron/roblox-shorts-skill-suite adalah petunjuk belu | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN | Keamanan: UNKNOWN | Status: UNKNOWN/NOT_TESTED
-- **Jakeschincariol/youtube-agent-skill** (skill-collection, Video Production): The YouTube agent skill Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **JuneYaooo/rea-video** (tool/library, Video Production): Reverse-engineer any video. Shot by shot: was it filmed, AI-generated or coded, and how to remake it. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Apache 2.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
+- **Alchemist0823/three.quarks** (library/framework) skor 30: three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js | Lisensi: MIT | NOT_TESTED
+- **ManimCommunity/manim** (tool/library) skor 30: Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatica | Lisensi: MIT | NOT_TESTED
+- **motion-canvas/motion-canvas** (tool/library) skor 20: Motion Canvas Motion Canvas is two things: | Lisensi: MIT | NOT_TESTED
+- **Yusuke710/manim-skill** (skill-collection) skor 20: Manim Skill **Create videos like you write code, with your coding agent** | Lisensi: MIT | NOT_TESTED
+- **EL4CTEO/blender-skills** (skill-collection) skor 10: Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate, render and ve | Lisensi: MIT | NOT_TESTED
+- **systoai-design/astra-animation** (tool/library) skor 10: astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding agent to direct a l | Lisensi: MIT kecuali docs/media dan soundtrack | NOT_TESTED
+- **bndrwe/bob** (tool/library) skor 10: Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies. | Lisensi: MIT | NOT_TESTED
 
-## Cinematic Video
+## Education Motion Graphics 2D
 
-- **Alchemist0823/three.quarks** (library/framework, 3D & Rendering): three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js](https:// | Dependensi: OBSERVED three >=0.182.0, quarks.core | Kompatibilitas: OBSERVED Linux SwiftShader; GPU UNKNOWN | Lisensi: MIT | Keamanan: OBSERVED tanpa fetch/subprocess pada dist | Status: OBSERVED/NOT_TESTED
-- **EL4CTEO/blender-skills** (skill-collection, 3D & Rendering): Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate, render and verify expor | Dependensi: OBSERVED Blender 5.2 LTS/5.3, Python bpy | Kompatibilitas: OBSERVED Linux Blender 5.3.1; Windows/Android UNKNOWN | Lisensi: MIT | Keamanan: OBSERVED subprocess Blender, tanpa jaringan pada file diaudit | Status: OBSERVED/NOT_TESTED
-- **heygen-com/hyperframes** (tool/engine, 3D & Rendering): HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a vid | Dependensi: OBSERVED monorepo, Puppeteer, FFmpeg; rincian UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Apache 2.0 | Keamanan: OBSERVED telemetri PostHog dengan opt-out HYPERFRAMES_NO_TELEMETRY/DO_NOT_TRACK | Status: OBSERVED/NOT_TESTED
-- **pmndrs/react-three-rapier** (tool/library, 3D & Rendering): Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **remotion-dev/skills** (skill-collection, 3D & Rendering): Remotion Agent Skills The official [Remotion](https://www.remotion.dev/) Agent Skills. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **sharriffajar/rustren** (tool/engine, 3D & Rendering): rustren Browserless video render engine in Rust — built to be **fast** and **predictable for AI-generated video**. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: AGPL-3.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **staryone/motlab** (tool/engine, 3D & Rendering): motlab A video engine where every scene is code, and an agent skill that writes the scenes for you. | Dependensi: OBSERVED: mediabunny 1.66.5, Node >=24, Chrome/Chromium, FFmpeg | Kompatibilitas: OBSERVED Linux; Windows/Android UNKNOWN | Lisensi: MIT atau Apache 2.0 | Keamanan: OBSERVED subprocess Chrome/FFmpeg, fetch lokal viewer, update eksplisit; tanpa telemetri teramati | Status: OBSERVED/NOT_TESTED
-- **kelvinkn17/skills** (skill-collection, AI & Agent Skills): Animation skills for Claude Code and Codex Two free, MIT licensed agent skills. Your agent draws the graphic, animates i | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **airbnb/lottie-web** (tool/library, Animation & Motion): Lottie for Web, [Android](https://github.com/airbnb/lottie-android), [iOS](https://github.com/airbnb/lottie-ios), [React | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **artemnovitckii/animation-skills** (skill-collection, Animation & Motion): POSSIBLE_DUPLICATE dari claude-animation-skills; duplikasi belum terbukti, URL 404 per 2026-12-23, record dipertahankan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN | Keamanan: UNKNOWN | Status: POSSIBLE_DUPLICATE/NOT_TESTED
-- **artemnovitckii/claude-animation-skills** (skill-collection, Animation & Motion): Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished vertical animation. No fo | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bangtutorial/bang-motion** (tool/library, Animation & Motion): Bang Motion **An agent skill that turns your AI coding agent into a motion designer.**<br> | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **Camelmurder/Camel-Motion-pack** (tool/library, Animation & Motion): Camel Motion Pack 1.0.0 Panel CEP untuk After Effects 2024 di Windows. Ada 14 alat, 18 gaya animasi teks dan empat bentu | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **CreateJS/TweenJS** (library/framework, Animation & Motion): TweenJS TweenJS is a simple tweening library for use in Javascript. It was developed to integrate well with the EaselJS  | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **flohoeller/affectui** (tool/library, Animation & Motion): &nbsp;·&nbsp; &nbsp;·&nbsp; | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **franciscop/ola** (library/framework, Animation & Motion): Library animasi/ola (readme.md huruf kecil terverifikasi 2026-12-22). | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **greensock/gsap-skills** (skill-collection, Animation & Motion): ```text ██████╗ ███████╗ █████╗ ██████╗ | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **imMamdouhaboammar/motion-graphics-skills** (skill-collection, Animation & Motion): RECORD_ONLY: proprietary All Rights Reserved; jangan jalankan, instal, salin, atau integrasikan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Proprietary and Confidential, All Rights Reserved (LICENSE dibaca 2026-12-22) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **jeremyckahn/shifty** (tool/library, Animation & Motion): Shifty - The fastest TypeScript animation engine on the web - `main`: [![CI](https://github.com/jeremyckahn/shifty/workf | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **jonobr1/two.js** (tool/library, Animation & Motion): Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render  | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **juliangarnier/anime** (tool/library, Animation & Motion): Anime.js It works with CSS, SVG, HTML, WebGL, WebGPU and Canvas2D objects. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **konvajs/konva** (library/framework, Animation & Motion): Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape its own events, d | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **LottieFiles/motion-design-skill** (skill-collection, Animation & Motion): src="https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1" alt="dotLottie Animation" | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **lume/lume** (tool/library, Animation & Motion): <a href="//lume.io"><img src="./logo.svg" width="200" alt="LUME" title="LUME" /></a> **A toolkit that simplifies the cre | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **ManimCommunity/manim** (tool/library, Animation & Motion): Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatically, as de | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **mattdesl/gifenc** (tool/library, Animation & Motion): gifenc A fast and lightweight pure-JavaScript GIF encoder. Features: | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **mattypark/Motion-graphics-skill** (skill-collection, Animation & Motion): RECORD_ONLY: all rights reserved tanpa file LICENSE; jangan jalankan, instal, salin, atau integrasikan. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: All rights reserved (tanpa file LICENSE) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **motion-canvas/motion-canvas** (tool/library, Animation & Motion): Motion Canvas Motion Canvas is two things: | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **motiondivision/motion** (library/framework, Animation & Motion): An open source animation library<br />for JavaScript, React and Vue ```bash | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **systoai-design/astra-animation** (tool/library, Animation & Motion): astra-animation **A free agent skill for cinematic 3D product films.** It teaches a coding agent to direct a launch film | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT kecuali docs/media dan soundtrack | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **tioprtma/yo-motion-lyric-skill** (skill-collection, Animation & Motion): YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps** motion-l | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: PolyForm Noncommercial 1.0.0 (font OFL-1.1) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **Yusuke710/manim-skill** (skill-collection, Animation & Motion): Manim Skill **Create videos like you write code, with your coding agent** | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **zainalsalamun/naltech-motion-skills** (skill-collection, Animation & Motion): Naltech Motion Skills Open-source **Agent Skills** (mengikuti standar modular [Agent Skills / `remotion-dev/skills`](htt | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **WyattBlue/auto-editor** (tool/engine, Developer Tools): **Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of me | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Unlicense | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bndrwe/bob** (tool/library, Muse): Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bungrahman/muse-video-skills** (skill-collection, Muse): Muse Video Skills A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for produci | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **browser-use/video-use** (tool/engine, Video Production): video-use Introducing **video-use** — edit videos with Claude Code. 100% open source. | Dependensi: OBSERVED Python >=3.10, requests, librosa | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN jalur jaringan/browser/kredensial | Status: OBSERVED/NOT_TESTED
-- **calesthio/OpenMontage** (tool/engine, Video Production): **English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md) --- | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: AGPL-3.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **fahniazz/claude-shorts-skills** (skill-collection, Video Production): Shorts Studio Skills **English** · [Bahasa Indonesia](README.id.md) | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **hackerlolord/roblox-shorts-skill-suite** (skill-collection, Video Production): UNKNOWN: repository asli 404 per 2026-12-23; mirror pihak ketiga sspaaron/roblox-shorts-skill-suite adalah petunjuk belu | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN | Keamanan: UNKNOWN | Status: UNKNOWN/NOT_TESTED
-- **Jakeschincariol/youtube-agent-skill** (skill-collection, Video Production): The YouTube agent skill Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **JuneYaooo/rea-video** (tool/library, Video Production): Reverse-engineer any video. Shot by shot: was it filmed, AI-generated or coded, and how to remake it. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Apache 2.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
+- **motion-canvas/motion-canvas** (tool/library) skor 30: Motion Canvas Motion Canvas is two things: | Lisensi: MIT | NOT_TESTED
+- **jonobr1/two.js** (tool/library) skor 20: Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api  | Lisensi: MIT | NOT_TESTED
+- **juliangarnier/anime** (tool/library) skor 20: Anime.js It works with CSS, SVG, HTML, WebGL, WebGPU and Canvas2D objects. | Lisensi: MIT | NOT_TESTED
+- **konvajs/konva** (library/framework) skor 20: Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape its own | Lisensi: MIT | NOT_TESTED
+- **ManimCommunity/manim** (tool/library) skor 20: Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatica | Lisensi: MIT | NOT_TESTED
+- **Yusuke710/manim-skill** (skill-collection) skor 20: Manim Skill **Create videos like you write code, with your coding agent** | Lisensi: MIT | NOT_TESTED
+- **Alchemist0823/three.quarks** (library/framework) skor 10: three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js | Lisensi: MIT | NOT_TESTED
+- **airbnb/lottie-web** (tool/library) skor 10: Lottie for Web, [Android](https://github.com/airbnb/lottie-android), [iOS](https://github.com/airbnb/lottie-io | Lisensi: MIT | NOT_TESTED
 
-## Particle Effects
+## Reference Analysis
 
-- **Alchemist0823/three.quarks** (library/framework, 3D & Rendering): three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js](https:// | Dependensi: OBSERVED three >=0.182.0, quarks.core | Kompatibilitas: OBSERVED Linux SwiftShader; GPU UNKNOWN | Lisensi: MIT | Keamanan: OBSERVED tanpa fetch/subprocess pada dist | Status: OBSERVED/NOT_TESTED
-- **pmndrs/react-three-rapier** (tool/library, 3D & Rendering): Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **lucasmarkes/hairline** (tool/library, Design): hairline Thirty-three isometric line figures that answer the pointer. For React and for anything with a DOM. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-
-## Audio Visualization
-
-- **tioprtma/yo-motion-lyric-skill** (skill-collection, Animation & Motion): YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps** motion-l | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: PolyForm Noncommercial 1.0.0 (font OFL-1.1) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **adityaputrabramasta/vscode-lyric-studio** (tool/library, Audio): ⚡ VS Code Lyric Studio Studio-grade 3D Curved OLED Monitor Kinetic Coding Typography Engine & AI Agent Skill | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **librosa/librosa** (library/framework, Audio): librosa `librosa` is a Python library for audio and music signal processing. It provides the foundational algorithms and | Dependensi: OBSERVED Python, setuptools | Kompatibilitas: UNKNOWN | Lisensi: ISC | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **WyattBlue/auto-editor** (tool/engine, Developer Tools): **Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of me | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Unlicense | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-
-## Video Editing
-
-- **Alchemist0823/three.quarks** (library/framework, 3D & Rendering): three.quarks ✨ **three.quarks** is a high-performance particle system and visual effects library for [three.js](https:// | Dependensi: OBSERVED three >=0.182.0, quarks.core | Kompatibilitas: OBSERVED Linux SwiftShader; GPU UNKNOWN | Lisensi: MIT | Keamanan: OBSERVED tanpa fetch/subprocess pada dist | Status: OBSERVED/NOT_TESTED
-- **EL4CTEO/blender-skills** (skill-collection, 3D & Rendering): Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate, render and verify expor | Dependensi: OBSERVED Blender 5.2 LTS/5.3, Python bpy | Kompatibilitas: OBSERVED Linux Blender 5.3.1; Windows/Android UNKNOWN | Lisensi: MIT | Keamanan: OBSERVED subprocess Blender, tanpa jaringan pada file diaudit | Status: OBSERVED/NOT_TESTED
-- **heygen-com/hyperframes** (tool/engine, 3D & Rendering): HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a vid | Dependensi: OBSERVED monorepo, Puppeteer, FFmpeg; rincian UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Apache 2.0 | Keamanan: OBSERVED telemetri PostHog dengan opt-out HYPERFRAMES_NO_TELEMETRY/DO_NOT_TRACK | Status: OBSERVED/NOT_TESTED
-- **pmndrs/react-three-rapier** (tool/library, 3D & Rendering): Belum terverifikasi dari README; fungsi berdasarkan nama/konteks pengumpul. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **remotion-dev/skills** (skill-collection, 3D & Rendering): Remotion Agent Skills The official [Remotion](https://www.remotion.dev/) Agent Skills. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **sharriffajar/rustren** (tool/engine, 3D & Rendering): rustren Browserless video render engine in Rust — built to be **fast** and **predictable for AI-generated video**. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: AGPL-3.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **staryone/motlab** (tool/engine, 3D & Rendering): motlab A video engine where every scene is code, and an agent skill that writes the scenes for you. | Dependensi: OBSERVED: mediabunny 1.66.5, Node >=24, Chrome/Chromium, FFmpeg | Kompatibilitas: OBSERVED Linux; Windows/Android UNKNOWN | Lisensi: MIT atau Apache 2.0 | Keamanan: OBSERVED subprocess Chrome/FFmpeg, fetch lokal viewer, update eksplisit; tanpa telemetri teramati | Status: OBSERVED/NOT_TESTED
-- **kelvinkn17/skills** (skill-collection, AI & Agent Skills): Animation skills for Claude Code and Codex Two free, MIT licensed agent skills. Your agent draws the graphic, animates i | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **artemnovitckii/claude-animation-skills** (skill-collection, Animation & Motion): Claude animation skills Type `/ps2 grandma outruns the cops` in Claude Code and get a finished vertical animation. No fo | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **jonobr1/two.js** (tool/library, Animation & Motion): Two.js A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render  | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **ManimCommunity/manim** (tool/library, Animation & Motion): Manim is an animation engine for explanatory math videos. It's used to create precise animations programmatically, as de | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **tioprtma/yo-motion-lyric-skill** (skill-collection, Animation & Motion): YO Motion Lyric Skill (`yo-motion-lyric-skill`) An open **Agent Skill** for creating fluid, original, **60fps** motion-l | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: PolyForm Noncommercial 1.0.0 (font OFL-1.1) | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **Yusuke710/manim-skill** (skill-collection, Animation & Motion): Manim Skill **Create videos like you write code, with your coding agent** | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **zainalsalamun/naltech-motion-skills** (skill-collection, Animation & Motion): Naltech Motion Skills Open-source **Agent Skills** (mengikuti standar modular [Agent Skills / `remotion-dev/skills`](htt | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **WyattBlue/auto-editor** (tool/engine, Developer Tools): **Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of me | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Unlicense | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bndrwe/bob** (tool/library, Muse): Bob **A 3D modeling, lighting and rendering engine for AI agents.** One 1.16 MB file, no dependencies. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **bungrahman/muse-video-skills** (skill-collection, Muse): Muse Video Skills A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for produci | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **browser-use/video-use** (tool/engine, Video Production): video-use Introducing **video-use** — edit videos with Claude Code. 100% open source. | Dependensi: OBSERVED Python >=3.10, requests, librosa | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN jalur jaringan/browser/kredensial | Status: OBSERVED/NOT_TESTED
-- **calesthio/OpenMontage** (tool/engine, Video Production): **English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md) --- | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: AGPL-3.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **fahniazz/claude-shorts-skills** (skill-collection, Video Production): Shorts Studio Skills **English** · [Bahasa Indonesia](README.id.md) | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **hackerlolord/roblox-shorts-skill-suite** (skill-collection, Video Production): UNKNOWN: repository asli 404 per 2026-12-23; mirror pihak ketiga sspaaron/roblox-shorts-skill-suite adalah petunjuk belu | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: UNKNOWN | Keamanan: UNKNOWN | Status: UNKNOWN/NOT_TESTED
-- **Jakeschincariol/youtube-agent-skill** (skill-collection, Video Production): The YouTube agent skill Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: MIT | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
-- **JuneYaooo/rea-video** (tool/library, Video Production): Reverse-engineer any video. Shot by shot: was it filmed, AI-generated or coded, and how to remake it. | Dependensi: UNKNOWN | Kompatibilitas: UNKNOWN | Lisensi: Apache 2.0 | Keamanan: UNKNOWN | Status: OBSERVED/NOT_TESTED
+- **hiwise/qm-muse-skill** (skill-collection) skor 10: qm-muse-skill 一组面向 AI agent 的视频复刻 skill：从拆解一条参考视频，到逐镜复刻生成、配音、拼装验货的完整工作流。每个 skill 是一个目录，内含标准格式的 `SKILL.md`（YAML | Lisensi: MIT | NOT_TESTED
+- **JuneYaooo/rea-video** (tool/library) skor 10: Reverse-engineer any video. Shot by shot: was it filmed, AI-generated or coded, and how to remake it. | Lisensi: Apache 2.0 | NOT_TESTED
 
 ## Seluruh Repository
 
-- **Alchemist0823/three.quarks** (library/framework, 3D & Rendering, tags: particles, rendering, threejs) — OBSERVED/NOT_TESTED, lisensi MIT
-- **EL4CTEO/blender-skills** (skill-collection, 3D & Rendering, tags: blender-3d, rendering) — OBSERVED/NOT_TESTED, lisensi MIT
-- **heygen-com/hyperframes** (tool/engine, 3D & Rendering, tags: rendering, video) — OBSERVED/NOT_TESTED, lisensi Apache 2.0
-- **pmndrs/react-three-rapier** (tool/library, 3D & Rendering, tags: rendering, threejs) — OBSERVED/NOT_TESTED, lisensi MIT
-- **remotion-dev/skills** (skill-collection, 3D & Rendering, tags: motion-graphics, rendering) — OBSERVED/NOT_TESTED, lisensi UNKNOWN (rujukan upstream Remotion License belum terbukti berlaku)
-- **sharriffajar/rustren** (tool/engine, 3D & Rendering, tags: rendering, video) — OBSERVED/NOT_TESTED, lisensi AGPL-3.0
-- **staryone/motlab** (tool/engine, 3D & Rendering, tags: rendering, video) — OBSERVED/NOT_TESTED, lisensi MIT atau Apache 2.0
-- **anthropics/skills** (skill-collection, AI & Agent Skills, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi Per-skill (LICENSE.txt tiap skill)
-- **cookiy-ai/user-research-skill** (skill-collection, AI & Agent Skills, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi MIT
-- **coreyhaines31/marketingskills** (skill-collection, AI & Agent Skills, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi MIT
-- **emilkowalski/skills** (skill-collection, AI & Agent Skills, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi MIT
-- **kelvinkn17/skills** (skill-collection, AI & Agent Skills, tags: animation, video) — OBSERVED/NOT_TESTED, lisensi MIT
-- **openai/plugins** (tool/library, AI & Agent Skills, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi ESTIMATED
-- **openai/skills** (skill-collection, AI & Agent Skills, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi Lihat LICENSE; repo deprecated
-- **airbnb/lottie-web** (tool/library, Animation & Motion, tags: animation, lottie, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **artemnovitckii/animation-skills** (skill-collection, Animation & Motion, tags: animation, motion-graphics) — POSSIBLE_DUPLICATE/NOT_TESTED, lisensi UNKNOWN
-- **artemnovitckii/claude-animation-skills** (skill-collection, Animation & Motion, tags: animation, motion-graphics, rendering) — OBSERVED/NOT_TESTED, lisensi MIT
-- **bangtutorial/bang-motion** (tool/library, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **Camelmurder/Camel-Motion-pack** (tool/library, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **CreateJS/TweenJS** (library/framework, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **flohoeller/affectui** (tool/library, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **franciscop/ola** (library/framework, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **greensock/gsap-skills** (skill-collection, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **imMamdouhaboammar/motion-graphics-skills** (skill-collection, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi Proprietary and Confidential, All Rights Reserved (LICENSE dibaca 2026-12-22)
-- **jeremyckahn/shifty** (tool/library, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **jonobr1/two.js** (tool/library, Animation & Motion, tags: animation, canvas-2d, motion-graphics, rendering) — OBSERVED/NOT_TESTED, lisensi MIT
-- **juliangarnier/anime** (tool/library, Animation & Motion, tags: animation, canvas-2d, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **konvajs/konva** (library/framework, Animation & Motion, tags: animation, canvas-2d, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **LottieFiles/motion-design-skill** (skill-collection, Animation & Motion, tags: animation, lottie, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **lume/lume** (tool/library, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **ManimCommunity/manim** (tool/library, Animation & Motion, tags: animation, motion-graphics, video) — OBSERVED/NOT_TESTED, lisensi MIT
-- **mattdesl/gifenc** (tool/library, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **mattypark/Motion-graphics-skill** (skill-collection, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi All rights reserved (tanpa file LICENSE)
-- **motion-canvas/motion-canvas** (tool/library, Animation & Motion, tags: animation, canvas-2d, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **motiondivision/motion** (library/framework, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT
-- **systoai-design/astra-animation** (tool/library, Animation & Motion, tags: animation, motion-graphics) — OBSERVED/NOT_TESTED, lisensi MIT kecuali docs/media dan soundtrack
-- **tioprtma/yo-motion-lyric-skill** (skill-collection, Animation & Motion, tags: animation, audio, lyrics-video, motion-graphics, video) — OBSERVED/NOT_TESTED, lisensi PolyForm Noncommercial 1.0.0 (font OFL-1.1)
-- **Yusuke710/manim-skill** (skill-collection, Animation & Motion, tags: animation, motion-graphics, video) — OBSERVED/NOT_TESTED, lisensi MIT
-- **zainalsalamun/naltech-motion-skills** (skill-collection, Animation & Motion, tags: animation, motion-graphics, video) — OBSERVED/NOT_TESTED, lisensi MIT
-- **adityaputrabramasta/vscode-lyric-studio** (tool/library, Audio, tags: audio, lyrics-video, typography) — OBSERVED/NOT_TESTED, lisensi MIT
-- **librosa/librosa** (library/framework, Audio, tags: audio, music) — OBSERVED/NOT_TESTED, lisensi ISC
-- **annnguyentt/anatomy-reveal-skill** (skill-collection, Design, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi MIT
-- **lucasmarkes/hairline** (tool/library, Design, tags: threejs) — OBSERVED/NOT_TESTED, lisensi MIT
-- **nextlevelbuilder/ui-ux-pro-max-skill** (skill-collection, Design, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi MIT
-- **wheresryan22/anatomy** (tool/library, Design, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi MIT
-- **cocopon/tweakpane** (library/framework, Developer Tools, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi MIT
-- **FFmpeg/FFmpeg** (tool/engine, Developer Tools, tags: UNKNOWN) — OBSERVED/TESTED, lisensi LGPL/GPL campuran per komponen
-- **WyattBlue/auto-editor** (tool/engine, Developer Tools, tags: audio, video) — OBSERVED/NOT_TESTED, lisensi Unlicense
-- **andikachr/muse-hub-releases** (tool/library, Muse, tags: muse) — OBSERVED/NOT_TESTED, lisensi UNKNOWN
-- **bndrwe/bob** (tool/library, Muse, tags: muse, rendering) — OBSERVED/NOT_TESTED, lisensi MIT
-- **bungrahman/muse-video-skills** (skill-collection, Muse, tags: muse, short-form, video, youtube) — OBSERVED/NOT_TESTED, lisensi MIT
-- **bungrahman/virtual-office-muse** (tool/library, Muse, tags: muse) — OBSERVED/NOT_TESTED, lisensi MIT
-- **h4rcakedv/muse2gate** (tool/library, Muse, tags: muse) — OBSERVED/NOT_TESTED, lisensi MIT
-- **hiwise/qm-muse-skill** (skill-collection, Muse, tags: muse) — OBSERVED/NOT_TESTED, lisensi MIT
-- **moccalatte/muse-deck** (tool/library, Muse, tags: muse) — OBSERVED/NOT_TESTED, lisensi MIT
-- **yodeput/mused** (tool/library, Muse, tags: muse) — OBSERVED/NOT_TESTED, lisensi MIT
-- **WordPress/openverse** (tool/library, Research & Assets, tags: UNKNOWN) — OBSERVED/NOT_TESTED, lisensi MIT (kode); aset per item
-- **browser-use/video-use** (tool/engine, Video Production, tags: video) — OBSERVED/NOT_TESTED, lisensi MIT
-- **calesthio/OpenMontage** (tool/engine, Video Production, tags: video) — OBSERVED/NOT_TESTED, lisensi AGPL-3.0
-- **fahniazz/claude-shorts-skills** (skill-collection, Video Production, tags: short-form, video) — OBSERVED/NOT_TESTED, lisensi MIT
-- **hackerlolord/roblox-shorts-skill-suite** (skill-collection, Video Production, tags: short-form, video) — UNKNOWN/NOT_TESTED, lisensi UNKNOWN
-- **Jakeschincariol/youtube-agent-skill** (skill-collection, Video Production, tags: video, youtube) — OBSERVED/NOT_TESTED, lisensi MIT
-- **JuneYaooo/rea-video** (tool/library, Video Production, tags: video) — OBSERVED/NOT_TESTED, lisensi Apache 2.0
+- **Alchemist0823/three.quarks** (library/framework, camera-animation, particles, rendering, scientific-visualization, threejs) — OBSERVED/NOT_TESTED NOT_TESTED
+- **EL4CTEO/blender-skills** (skill-collection, 3d-modeling, blender-3d, camera-animation, cinematic-3d, rendering) — OBSERVED/NOT_TESTED NOT_TESTED
+- **heygen-com/hyperframes** (tool/engine, rendering, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **pmndrs/react-three-rapier** (tool/library, rendering, threejs) — OBSERVED/NOT_TESTED NOT_TESTED
+- **remotion-dev/skills** (skill-collection, motion-graphics, rendering) — OBSERVED/NOT_TESTED NOT_TESTED
+- **sharriffajar/rustren** (tool/engine, rendering, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **staryone/motlab** (tool/engine, rendering, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **anthropics/skills** (skill-collection, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **cookiy-ai/user-research-skill** (skill-collection, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **coreyhaines31/marketingskills** (skill-collection, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **emilkowalski/skills** (skill-collection, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **kelvinkn17/skills** (skill-collection, animation, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **openai/plugins** (tool/library, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **openai/skills** (skill-collection, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **airbnb/lottie-web** (tool/library, animation, lottie, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **artemnovitckii/animation-skills** (skill-collection, animation, motion-graphics) — POSSIBLE_DUPLICATE/NOT_TESTED PERINGATAN POSSIBLE_DUPLICATE; NOT_TESTED
+- **artemnovitckii/claude-animation-skills** (skill-collection, animation, motion-graphics, rendering) — OBSERVED/NOT_TESTED NOT_TESTED
+- **bangtutorial/bang-motion** (tool/library, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **Camelmurder/Camel-Motion-pack** (tool/library, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **CreateJS/TweenJS** (library/framework, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **flohoeller/affectui** (tool/library, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **franciscop/ola** (library/framework, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **greensock/gsap-skills** (skill-collection, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **imMamdouhaboammar/motion-graphics-skills** (skill-collection, animation, motion-graphics) — OBSERVED/NOT_TESTED RECORD_ONLY: bukan rekomendasi penggunaan; NOT_TESTED
+- **jeremyckahn/shifty** (tool/library, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **jonobr1/two.js** (tool/library, animation, canvas-2d, motion-graphics, rendering) — OBSERVED/NOT_TESTED NOT_TESTED
+- **juliangarnier/anime** (tool/library, animation, canvas-2d, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **konvajs/konva** (library/framework, animation, canvas-2d, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **LottieFiles/motion-design-skill** (skill-collection, animation, lottie, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **lume/lume** (tool/library, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **ManimCommunity/manim** (tool/library, animation, camera-animation, manim, motion-graphics, scientific-visualization, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **mattdesl/gifenc** (tool/library, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **mattypark/Motion-graphics-skill** (skill-collection, animation, motion-graphics) — OBSERVED/NOT_TESTED RECORD_ONLY: bukan rekomendasi penggunaan; NOT_TESTED
+- **motion-canvas/motion-canvas** (tool/library, animation, camera-animation, canvas-2d, motion-graphics, scientific-visualization) — OBSERVED/NOT_TESTED NOT_TESTED
+- **motiondivision/motion** (library/framework, animation, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **systoai-design/astra-animation** (tool/library, animation, camera-animation, cinematic-3d, motion-graphics) — OBSERVED/NOT_TESTED NOT_TESTED
+- **tioprtma/yo-motion-lyric-skill** (skill-collection, animation, audio, lyrics-video, motion-graphics, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **Yusuke710/manim-skill** (skill-collection, animation, manim, motion-graphics, scientific-visualization, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **zainalsalamun/naltech-motion-skills** (skill-collection, animation, motion-graphics, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **adityaputrabramasta/vscode-lyric-studio** (tool/library, audio, lyrics-video, typography) — OBSERVED/NOT_TESTED NOT_TESTED
+- **librosa/librosa** (library/framework, audio, music) — OBSERVED/NOT_TESTED NOT_TESTED
+- **annnguyentt/anatomy-reveal-skill** (skill-collection, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **lucasmarkes/hairline** (tool/library, threejs) — OBSERVED/NOT_TESTED NOT_TESTED
+- **nextlevelbuilder/ui-ux-pro-max-skill** (skill-collection, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **wheresryan22/anatomy** (tool/library, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **cocopon/tweakpane** (library/framework, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **FFmpeg/FFmpeg** (tool/engine, UNKNOWN) — OBSERVED/TESTED 
+- **WyattBlue/auto-editor** (tool/engine, audio, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **andikachr/muse-hub-releases** (tool/library, muse) — OBSERVED/NOT_TESTED NOT_TESTED
+- **bndrwe/bob** (tool/library, 3d-modeling, camera-animation, cinematic-3d, muse, rendering) — OBSERVED/NOT_TESTED NOT_TESTED
+- **bungrahman/muse-video-skills** (skill-collection, muse, short-form, video, youtube) — OBSERVED/NOT_TESTED NOT_TESTED
+- **bungrahman/virtual-office-muse** (tool/library, muse) — OBSERVED/NOT_TESTED NOT_TESTED
+- **h4rcakedv/muse2gate** (tool/library, muse) — OBSERVED/NOT_TESTED PERINGATAN RISIKO AKUN: dikecualikan dari rekomendasi umum; NOT_TESTED
+- **hiwise/qm-muse-skill** (skill-collection, muse, reference-analysis) — OBSERVED/NOT_TESTED NOT_TESTED
+- **moccalatte/muse-deck** (tool/library, muse) — OBSERVED/NOT_TESTED PERINGATAN RISIKO AKUN: dikecualikan dari rekomendasi umum; NOT_TESTED
+- **yodeput/mused** (tool/library, muse) — OBSERVED/NOT_TESTED PERINGATAN RISIKO AKUN: dikecualikan dari rekomendasi umum; NOT_TESTED
+- **WordPress/openverse** (tool/library, UNKNOWN) — OBSERVED/NOT_TESTED NOT_TESTED
+- **browser-use/video-use** (tool/engine, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **calesthio/OpenMontage** (tool/engine, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **fahniazz/claude-shorts-skills** (skill-collection, short-form, video) — OBSERVED/NOT_TESTED NOT_TESTED
+- **hackerlolord/roblox-shorts-skill-suite** (skill-collection, short-form, video) — UNKNOWN/NOT_TESTED NOT_TESTED
+- **Jakeschincariol/youtube-agent-skill** (skill-collection, video, youtube) — OBSERVED/NOT_TESTED NOT_TESTED
+- **JuneYaooo/rea-video** (tool/library, reference-analysis, video) — OBSERVED/NOT_TESTED NOT_TESTED
