@@ -18,15 +18,18 @@ test_status: NOT_TESTED untuk seluruh 13 repository batch ini.
 ## JuneYaooo/rea-video
 - Kelebihan/kekurangan/potensi: Kelebihan: analisis referensi sistematis. Kekurangan: tidak membuat video. Potensi: tahap analisis replikasi.
 - Commit: 80deb2b46c09242aa3bf20fcd2ba65beb84c0345
-- Temuan README: reverse-engineering video per shot, storyboard, rencana
-  replikasi. Lisensi: Apache 2.0. Kekurangan: hanya membedah.
+- Temuan README: reverse-engineering video per shot, storyboard, rencana analisis;
+  tekniknya dipelajari untuk menghasilkan video baru yang orisinal,
+  bukan meniru atau merekonstruksi video referensi secara langsung. Lisensi: Apache 2.0. Kekurangan: hanya membedah.
 - Bukti: https://github.com/JuneYaooo/rea-video/blob/80deb2b46c09242aa3bf20fcd2ba65beb84c0345/README.md
   https://github.com/JuneYaooo/rea-video/blob/80deb2b46c09242aa3bf20fcd2ba65beb84c0345/LICENSE
 
 ## hiwise/qm-muse-skill
 - Kelebihan/kekurangan/potensi: Kelebihan: pasangan rea-video, verifikasi frame. Kekurangan: dokumentasi Mandarin. Potensi: workflow replikasi shot.
 - Commit: 3544c4ffad04739438f002ea22456c5c7581d9b0
-- Temuan README: skill replikasi video Muse per shot. Lisensi: MIT.
+- Temuan README: skill analisis teknik video referensi per shot untuk Muse; tekniknya
+  dipelajari untuk menghasilkan video baru yang orisinal, bukan meniru
+  atau merekonstruksi video referensi secara langsung. Lisensi: MIT.
   Kekurangan: dokumentasi Mandarin.
 - Bukti: https://github.com/hiwise/qm-muse-skill/blob/3544c4ffad04739438f002ea22456c5c7581d9b0/README.md
   https://github.com/hiwise/qm-muse-skill/blob/3544c4ffad04739438f002ea22456c5c7581d9b0/LICENSE
