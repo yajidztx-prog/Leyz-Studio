@@ -339,6 +339,7 @@ repositories:
     verification_status: OBSERVED
     source_status: OBSERVED
     test_status: NOT_TESTED
+    usage_status: RECORD_ONLY
   - id: jeremyckahn-shifty
     name: "jeremyckahn/shifty"
     url: "https://github.com/jeremyckahn/shifty"
@@ -465,6 +466,7 @@ repositories:
     verification_status: OBSERVED
     source_status: OBSERVED
     test_status: NOT_TESTED
+    usage_status: RECORD_ONLY
   - id: motion-canvas-motion-canvas
     name: "motion-canvas/motion-canvas"
     url: "https://github.com/motion-canvas/motion-canvas"
