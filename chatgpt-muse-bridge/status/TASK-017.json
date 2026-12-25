@@ -1,1 +1,1 @@
-{"id": "TASK-017", "status": "done", "approved_by_user": true}
+{"id":"TASK-017","status":"blocked","approved_by_user":true,"block_reason":"Independent GitHub audit: acceptance A-D not demonstrated. Published schema.py remains incomplete; tests/test_adapter.py contains only one combined test; outbox lacks required full execution evidence and post-publication verification. Original TimelineIR compatibility remains unproven."}
