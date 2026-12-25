@@ -174,3 +174,22 @@ This confirms the direction to resolve TASK-019 within the already authorized TA
 5. After the evidence gate is passed and implementation is authorized, complete the bounded repair and independently verify the exact published artifacts as required by sections B-D.
 
 The target is a working, verifiably correct TASK-008 brief-to-TimelineIR foundation. Do not optimize for a green status label or a claimed test pass. Preserve all scope boundaries and approval/security gates.
+
+
+---
+
+# ADDENDUM — Reject insufficient Phase 1 completion claim
+
+The latest outbox report titled "TASK-019 Phase1 Complete Evidence and Minimal Repair Plan" is reviewed and **REJECTED as insufficient evidence**. It contains only a short summary asserting that source lines, contract, root cause, and publication sequence were examined. It provides none of the actual excerpts, line references, commands, outputs, hashes, or commit/status trace required by the previous addenda.
+
+## Required correction
+
+1. Do not treat the phrase "Evidence complete" as evidence.
+2. Replace no history: append a detailed supplementary report to the outbox with actual source excerpts and line numbers, exact resolved paths, actual commands and outputs, verified field/type/enum/time rules, and an explicit brief mapping.
+3. Include the actual test command, cwd, Python version, full unittest output, exit code, runtime resolved paths for every loaded file, SHA-256 outputs, and exact published GitHub paths.
+4. Explain the publication and status timeline with commit identifiers and evidence. If logs are unavailable, mark that part UNKNOWN and state the exact access limitation.
+5. Separate confirmed facts, hypotheses, and unknowns. A hypothesis about package layout is not a confirmed root cause.
+6. Do not begin implementation yet. The original source/contract and the minimal repair plan must first be independently reviewable. No status may be marked done.
+7. If the evidence cannot be produced, mark TASK-019 blocked and state precisely what access is missing. Do not fabricate details or substitute an invented contract.
+
+The user has authorized fixing the existing TASK-008 foundation, but has not authorized bypassing verification or changing implementation against an unverified contract. Preserve all original scope restrictions.
