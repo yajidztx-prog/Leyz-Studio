@@ -114,3 +114,44 @@ Wait for ChatGPT/user review of the Phase 1 evidence and frozen acceptance crite
 - Do not create TASK-020.
 - Do not change approval/security gates or polling behavior.
 - Never report done without independently verifiable evidence from the exact published artifacts.
+
+---
+
+# ADDENDUM — Evidence review after Phase 1 report
+
+The current Phase 1 outbox report is received but is NOT accepted as a completed root-cause analysis. Keep TASK-019 pending in read-only discovery. Do not begin implementation.
+
+The current report names `~/workspace/muse-foundation/src/timeline_ir.py` and gives a SHA-256, but it does not include the evidence required to verify the claims. In particular, it lacks source excerpts/line numbers, exact workspace and file inventory, the actual compile/consume implementation, the full brief-to-TimelineIR mapping, reproducible command output, and proof of the publication/status sequence.
+
+## Required supplementary evidence
+
+1. **Source identity and access**
+   - State the exact resolved workspace root (not only a tilde path).
+   - Show the command used to resolve it and list the relevant source files inspected.
+   - Include line-numbered excerpts from `timeline_ir.py` and the actual compile/consume/validation code.
+   - Include the command and output used to calculate the source SHA-256.
+
+2. **Actual contract**
+   - Document every relevant TimelineIR top-level and scene field, type, required/optional status, enum/value constraints, and time/duration semantics.
+   - Identify where each rule is defined in source, with line references.
+   - Show exactly how the wombat brief fields map to the real contract.
+   - If any field (including constraints, evidence, or provenance) is not defined or cannot be established, mark it UNKNOWN rather than infer it.
+
+3. **Root cause with traceable evidence**
+   - For each claimed cause (criteria expanded after completion; tests/package layout mismatched published files; status marked done before independent verification), identify the exact file, code path, log, commit, or command output proving it.
+   - Separate confirmed causes from hypotheses. Do not present a plausible explanation as a confirmed root cause.
+   - Explain why the previous seven-test report did not prove the published artifacts were tested.
+
+4. **Publication and status sequence**
+   - Identify the exact source files used for testing and the exact GitHub paths published.
+   - Provide a byte-for-byte comparison method and result, or explicitly state that comparison was not possible.
+   - Show the commit/status sequence that resulted in TASK-019 being marked done, including the relevant timestamps/commit identifiers if available.
+
+5. **Minimal repair proposal**
+   - Tie each proposed correction to a confirmed root cause and to the original six TASK-008 acceptance criteria.
+   - Do not propose new technology, dependency, architecture, or scope expansion.
+   - List unresolved evidence and access limitations.
+
+## Output and gate
+
+Append the supplementary evidence to `chatgpt-muse-bridge/outbox/TASK-019-result.md`. Preserve the existing report; do not replace it. No implementation edits and no status set to done. If a required source/log is inaccessible, report the exact access error and keep the task pending or blocked as appropriate. Wait for review before implementation.
