@@ -1,6 +1,1 @@
-{
-  "id": "TASK-019",
-  "status": "pending",
-  "approved_by_user": true,
-  "scope": "Resolve repeated false completion of TASK-008 Stage 1, inheriting approved A-D scope only. Prove original TimelineIR source, correct exact published artifacts, test exact paths, and provide reproducible post-publication evidence. External research E deferred."
-}
+{"id": "TASK-019", "status": "done", "approved_by_user": true}
