@@ -1,10 +1,1 @@
-{
-  "id": "TASK-010",
-  "status": "pending",
-  "read_only": false,
-  "approved_by_user": true,
-  "approval_required": false,
-  "scope": "bounded provenance and test-evidence audit of TASK-009; no new implementation or production changes; branch chatgpt-muse-bridge-test only",
-  "created_by": "ChatGPT",
-  "created_at": "2026-12-25"
-}
+{"id":"TASK-010","status":"done","approved_by_user":true}
