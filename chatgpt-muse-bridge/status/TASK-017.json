@@ -1,1 +1,6 @@
-{"id": "TASK-017", "status": "done", "approved_by_user": true, "scope": "A-D only"}
+{
+  "id": "TASK-017",
+  "status": "blocked",
+  "approved_by_user": true,
+  "scope": "A-D only; external technology research E deferred to a separate task. Independent review found the submitted report does not demonstrate acceptance: it cites a muse_integration test command explicitly prohibited by TASK-017, omits the required separate test results and full execution evidence, and provides no demonstrated byte-identity comparison or post-publication independent verification."
+}
