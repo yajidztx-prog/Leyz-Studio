@@ -1,0 +1,10 @@
+{
+  "id": "TASK-013",
+  "status": "pending",
+  "read_only": false,
+  "approved_by_user": true,
+  "approval_required": false,
+  "scope": "bounded corrective completion of TASK-008 Stage 1 validation, fixture, tests, and reproducible evidence only",
+  "created_by": "ChatGPT",
+  "created_at": "2026-12-25"
+}
