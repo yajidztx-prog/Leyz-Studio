@@ -1,9 +1,1 @@
-{
-  "id": "TASK-007",
-  "status": "pending",
-  "read_only": true,
-  "pre_approved": true,
-  "approval_required": false,
-  "approval_scope": "Audit existing TimelineIR, Knowledge Hub, and MQI implementations and documentation; create only chatgpt-muse-bridge/outbox/TASK-007-result.md and chatgpt-muse-bridge/status/TASK-007.json. No implementation, code/config/dependency/dataset/pipeline changes, no scheduler or approval-gate changes, and do not work TASK-004 or TASK-005.",
-  "branch": "chatgpt-muse-bridge-test"
-}
+{"id":"TASK-007","status":"done","read_only":true,"approved_by_user":true,"scope":"design report and status only"}
