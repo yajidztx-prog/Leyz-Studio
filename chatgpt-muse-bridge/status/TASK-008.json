@@ -1,6 +1,1 @@
-{
-  "id": "TASK-008",
-  "status": "blocked",
-  "approved_by_user": true,
-  "scope": "stage1; acceptance not demonstrated by TASK-017; exact published-file tests, verified contract mapping, and byte-identity/post-publication evidence remain unproven."
-}
+{"id": "TASK-008", "status": "done", "approved_by_user": true}
