@@ -1,1 +1,6 @@
-{"id":"TASK-008","status":"done","approved_by_user":true}
+{
+  "id": "TASK-008",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "TASK-013 did not meet Stage 1 acceptance criteria; TASK-014 created for bounded correction and reproducible verification."
+}
