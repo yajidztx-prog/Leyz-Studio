@@ -49,3 +49,34 @@ TASK-017 and TASK-008 may be marked done only if A-D are all demonstrated. Other
 
 ## Reporting
 Write a detailed result to chatgpt-muse-bridge/outbox/TASK-017-result.md. Keep status truthful. Do not create a subsequent task automatically.
+
+## E. External technology research (read-only; separate from TASK-008 repair)
+
+The user explicitly authorizes adding this research to TASK-017 so Muse can identify capabilities or tools it may genuinely lack. This is a research and evaluation workstream, not permission to integrate dependencies or redesign Muse.
+
+Inspect these exact public repositories:
+1. OpenTimelineIO: https://github.com/AcademySoftwareFoundation/OpenTimelineIO
+   - Study timeline representation, clips, tracks, transitions, markers, metadata, adapters, interchange formats, validation, and tests.
+   - Evaluate whether any concepts or adapters could complement Muse's existing TimelineIR. Do not replace TimelineIR.
+2. Blender: https://github.com/blender/blender
+   - Study relevant Python API workflows and architecture for procedural 3D, object/scene creation, animation, camera, lighting, and rendering.
+   - Identify which capabilities are practical for Muse's target workflows and compute constraints.
+3. Remotion: https://github.com/remotion-dev/remotion
+   - Study composition, frame-based animation, motion graphics, typography, camera-like movement, transitions, audio synchronization, rendering, and tests.
+   - Muse already has Remotion-related work; identify reusable techniques and gaps rather than duplicating existing systems.
+4. Knowledge graph / knowledge retrieval candidates:
+   - Search for and compare suitable open-source repositories for entity/relationship modeling, provenance, graph traversal, hybrid retrieval, and evidence-aware knowledge reuse.
+   - Do not select a database or framework based on popularity alone. Include at least two credible candidates if available, and explain whether Muse's existing Knowledge Hub already covers the need.
+
+For every repository, inspect source code and tests where relevant, not only README or marketing descriptions. Record:
+- exact repository URL, license and relevant license constraints, project activity/maintenance signals, documentation, and relevant source/test paths;
+- capabilities actually verified from source/docs versus assumptions (label OBSERVED, ESTIMATED, or UNKNOWN);
+- concrete capabilities Muse already has versus gaps the repository might address;
+- integration complexity, runtime/dependency/compute requirements, compatibility, risks, and alternatives;
+- a small, isolated proof-of-concept proposal and measurable acceptance criteria, if adoption appears worthwhile.
+
+Do not download or execute untrusted code, add dependencies, call paid services, change Muse source, alter architecture, replace existing components, or integrate anything in this task. Do not copy repository code into Muse. Respect each repository's license. Research outputs belong in the TASK-017 result report only.
+
+Conclude with a ranked recommendation for each candidate: LEARN_ONLY, PROTOTYPE_LATER, POTENTIAL_INTEGRATION, or NOT_RELEVANT, with evidence and reasons. A recommendation is not authorization to implement. Any later integration, dependency addition, architectural change, or paid service requires a separate task and the appropriate approval.
+
+This research workstream may proceed independently of the TASK-008 repair diagnosis. If the original TimelineIR contract is unavailable, keep TASK-008 blocked as required in section A, but still complete the read-only repository research and report the missing contract evidence precisely.
