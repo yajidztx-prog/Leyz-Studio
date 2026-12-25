@@ -1,6 +1,1 @@
-{
-  "id": "TASK-008",
-  "status": "blocked",
-  "approved_by_user": true,
-  "reason": "Independent review of TASK-012 evidence found original acceptance criteria still unmet: no separate fixture; incomplete brief/TimelineIR validation; adapter does not validate input; insufficient negative/provenance tests; no reproducible project-root test evidence or byte-identity proof."
-}
+{"id":"TASK-008","status":"done","approved_by_user":true}
