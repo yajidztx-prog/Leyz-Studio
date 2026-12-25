@@ -76,3 +76,41 @@ Do not create TASK-020 automatically.
 
 ## Exclusions
 External research E (OpenTimelineIO, Blender, Remotion, knowledge-graph/retrieval) remains deferred. No Three.js/Remotion replacement decision is authorized.
+
+---
+
+# ADDENDUM — 25 December 2026: Root-cause discovery before repair
+
+This addendum is authorized by the user. It clarifies the immediate next action and does not replace or delete the original TASK-019 instructions.
+
+## Main direction
+Fix the existing Muse foundation. Do not add new technologies, features, dependencies, services, or architectural layers merely to address this incident. First establish the real cause using the existing workspace and code. Prefer the smallest reversible correction that restores the original TASK-008 contract.
+
+## Phase 1 — read-only discovery (do this first)
+1. Locate the actual Muse workspace and the original TimelineIR implementation. Search the real local workspace and connected project locations available to Muse; do not assume that the GitHub repository root is the workspace.
+2. Inspect the actual TimelineIR definition and the code that creates, compiles, validates, or consumes it. Also inspect the existing TASK-008 implementation/test workspace and the process that publishes files to GitHub.
+3. Trace why TASK-019 was marked done despite missing source evidence and unchanged published artifacts. Identify the exact point(s) where execution, testing, publication, or status reporting diverged.
+4. Return concrete evidence: exact paths, relevant line numbers or excerpts, actual commands and working directories, and the relationship between tested files and published files.
+5. Distinguish confirmed facts from estimates and unknowns. Do not fabricate paths, source contracts, test results, hashes, or successful access.
+6. Do not edit implementation files during this phase. Do not mark TASK-019 done.
+
+## Phase 1 deliverable
+Append a concise root-cause report to the TASK-019 outbox. It must state:
+- whether the real source/workspace was found and how it was accessed;
+- exact source and implementation paths inspected;
+- the verified TimelineIR contract and brief-to-TimelineIR mapping, or the exact reason they remain unknown;
+- why prior completion claims were unsupported;
+- the smallest proposed repair, limited to the original TASK-008 scope;
+- which evidence is still missing.
+
+If the original source/workspace cannot be accessed, stop and mark TASK-019 blocked with the exact access error. Do not invent a substitute contract and do not implement a lookalike.
+
+## Phase 2 — after discovery
+Wait for ChatGPT/user review of the Phase 1 evidence and frozen acceptance criteria before making implementation changes. After approval, continue the original TASK-019 B-D requirements, strictly within the existing TASK-008 scope.
+
+## Explicit prohibitions
+- No new technology or dependency unless later shown to be strictly necessary and separately approved.
+- No broad refactor, architecture redesign, renderer changes, or unrelated work.
+- Do not create TASK-020.
+- Do not change approval/security gates or polling behavior.
+- Never report done without independently verifiable evidence from the exact published artifacts.
