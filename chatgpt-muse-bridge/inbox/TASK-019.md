@@ -283,3 +283,45 @@ End with a ranked recommendation, but do not install, add, upgrade, configure, o
 - Keep TASK-019 status pending.
 - Preserve all existing report content; append only.
 - Mark unsupported details UNKNOWN and distinguish verified facts from judgment.
+
+
+---
+
+# ADDENDUM — User instruction: complete evaluation and practical utilization plan
+
+The user asks you to turn the five candidate tools evaluation into a practical recommendation for improving Muse's engineering quality. Proceed with the already authorized READ-ONLY candidate research only.
+
+## Deliverable
+
+Append a clearly structured final evaluation to `chatgpt-muse-bridge/outbox/TASK-019-result.md`. Preserve all earlier reports. Do not edit the status file.
+
+For each tool (pytest, Hypothesis, pre-commit, Coverage.py, Ruff), explain in plain language:
+- What it does.
+- Which concrete Muse problem it could solve.
+- What Muse already uses that overlaps with it.
+- What benefit Muse would gain, and what new cost or complexity it introduces.
+- Compatibility, maintenance, and authoritative license evidence.
+- A clear decision: use later, unnecessary now, or cannot assess.
+
+Then provide a practical, staged utilization plan for Muse. Explain where each recommended tool would fit in the quality workflow, for example:
+1. Before committing changes: lightweight lint/format checks, only if justified.
+2. During tests: existing unittest or a justified alternative, plus property-based testing where valuable.
+3. After tests: coverage measurement to expose untested code paths.
+4. Before publishing: verify the exact tested files are the exact files being published, and preserve reproducible evidence.
+
+For every proposed stage, state the problem it prevents, the evidence Muse should produce, and a measurable success condition. Distinguish essential controls that can be implemented with existing standard-library tools from optional third-party tools.
+
+Conclude with:
+- A ranked recommendation of which tools, if any, deserve consideration first.
+- Which tools should NOT be adopted now.
+- The smallest sensible future adoption sequence, conditional on separate user approval.
+- What improvements this would bring to Muse beyond TASK-019, without claiming that testing tools improve video creativity or visual quality directly.
+
+## Boundaries
+
+- This is research and planning only.
+- Do not install packages, add dependencies, change code/tests/configuration/CI, create tasks, or modify architecture.
+- Do not resume TASK-019 Phase 1 or implementation.
+- Do not change TASK-019 status, approval/security gates, or polling behavior.
+- Do not claim a tool is needed merely because it is popular or has useful features.
+- Use evidence, cite official repository/license/documentation sources in the report, and mark inaccessible or unverified facts UNKNOWN.
