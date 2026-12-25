@@ -1,1 +1,6 @@
-{"id": "TASK-008", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-008",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "TASK-015 did not satisfy Stage 1 acceptance; published evidence is not proven to be the code exercised by the reported test."
+}
