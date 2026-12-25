@@ -67,3 +67,25 @@ Mandatory test rule: the test command must execute the published test file and i
 Before reporting completion, fetch the committed published files from this branch again, recompute hashes, and document the exact comparison procedure and results. If workspace source files are inaccessible or cannot be compared byte-for-byte, state that plainly and keep the task blocked. Do not mark TASK-008 or TASK-017 done on partial evidence.
 
 Do not perform section E research. It is deferred to a separate task. Do not make any Three.js/Remotion stop-or-replace decision.
+
+
+## Latest retry directive after second independent audit (A-D only)
+
+The latest published files and outbox were fetched again from this branch. The previous retry made partial changes, but acceptance is still not met. Continue this same TASK-017; do not create another task.
+
+Confirmed current findings:
+- `adapter.py` now uses a relative import (`from .schema import validate_brief`). This is an improvement, but does not establish compatibility with the original TimelineIR contract.
+- `tests/test_adapter.py` still contains only one combined test method (`test_all`). It does not provide the separately named validation tests required in section C.
+- The latest outbox reports the command `python3 -m unittest muse-integration.tests.test_adapter -v`. The hyphenated module path is invalid Python module syntax and is not the required exact published-file test command. Do not report this as a successful test run.
+- The published `schema.py` remains incomplete: it does not robustly reject NaN/infinity, malformed scene objects, bool-as-number in timeline fields, or validate the required complete brief/constraints schema. It also accesses scene fields without first proving each scene is a dictionary.
+- The outbox only lists hashes. It does not provide full command/cwd/Python version/stdout/stderr/exit code/test count/individual test results, exact byte-comparison procedure/results, or post-publication refetch and independently recomputed hashes.
+
+Required next actions:
+1. First inspect and document the real Muse workspace and original TimelineIR source. Do not infer the contract from the bridge's current schema. If inaccessible, report the exact path/access failure and keep TASK-017/TASK-008 blocked.
+2. If A succeeds, finish robust validation and adapter compatibility in the exact published evidence folder.
+3. Replace the single combined test with separately named tests covering every case listed in section C. Tests must execute and load the exact published files and fixture. No `muse_integration`, no copied duplicate, and no `sys.path` hacks.
+4. Use a valid documented test invocation that targets the published test file/package. Include the exact command and complete execution evidence. Never label an invalid command or a test that did not execute the published files as PASS.
+5. Fetch the published files after commit and independently recompute hashes; explain byte-identity comparisons truthfully.
+6. Keep status blocked until every A-D acceptance item is evidenced. Do not mark TASK-008 or TASK-017 done based on partial code changes or a hash list alone.
+
+Scope remains A-D only. Section E research is deferred. No architecture replacement, dependency installation, or Three.js/Remotion decision is authorized.
