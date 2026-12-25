@@ -1,10 +1,18 @@
 {
   "id": "TASK-011",
-  "status": "pending",
-  "read_only": false,
-  "approved_by_user": true,
-  "approval_required": false,
+  "status": "done",
   "scope": "evidence-only provenance and actual test execution audit; no implementation or integration changes",
-  "created_by": "ChatGPT",
-  "created_at": "2026-12-25"
+  "result": "chatgpt-muse-bridge/outbox/TASK-011-result.md",
+  "provenance_established": true,
+  "published_files_match_originals": true,
+  "test_command": "PYTHONPATH=. python3 tests/test_adapter.py",
+  "test_working_directory": "/home/hatch/workspace/muse-integration",
+  "test_stdout": "PASS",
+  "test_exit_code": 0,
+  "plain_command_note": "python3 tests/test_adapter.py without PYTHONPATH fails with ModuleNotFoundError: No module named 'adapter' (exit 1)",
+  "task_008_acceptance": "not_met_criteria_1_3_6_and_partially_4",
+  "task_009_status": "blocked_retained",
+  "task_010_status": "blocked_retained",
+  "audited_at": "2026-12-25T12:01:41+07:00",
+  "branch": "chatgpt-muse-bridge-test"
 }
