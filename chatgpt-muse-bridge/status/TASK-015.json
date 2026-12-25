@@ -1,1 +1,6 @@
-{"id": "TASK-015", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-015",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "Independent review: published validator still omits finite-number checks and required constraints; only one bundled test covers a few cases; test imports muse_integration.* and reads muse_integration/fixtures rather than the published evidence/task-008 files; no verified TimelineIR contract or byte-identity evidence is present."
+}
