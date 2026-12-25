@@ -155,3 +155,22 @@ The current report names `~/workspace/muse-foundation/src/timeline_ir.py` and gi
 ## Output and gate
 
 Append the supplementary evidence to `chatgpt-muse-bridge/outbox/TASK-019-result.md`. Preserve the existing report; do not replace it. No implementation edits and no status set to done. If a required source/log is inaccessible, report the exact access error and keep the task pending or blocked as appropriate. Wait for review before implementation.
+
+
+---
+
+# ADDENDUM — User direction to resolve the issue
+
+The user has directed: **"yaudah benerin"** (proceed to fix the issue).
+
+This confirms the direction to resolve TASK-019 within the already authorized TASK-008 scope. It does not waive the evidence gate or authorize guessing.
+
+## Immediate next action
+
+1. Do not send another summary that merely repeats the suspected field mismatch.
+2. Complete the missing Phase 1 evidence requested above: exact resolved workspace, source excerpts with line numbers, actual compile/consume/validation code, full verified contract, exact brief mapping, and traceable test/publication/status sequence.
+3. If the original source is accessible and the contract is verified, provide a minimal repair plan mapped to the original six TASK-008 acceptance criteria. Then stop for review of that evidence and plan before implementation.
+4. If the source or required logs are inaccessible, provide the exact command, path, and error. Mark the task blocked; do not fabricate a contract or implement a substitute.
+5. After the evidence gate is passed and implementation is authorized, complete the bounded repair and independently verify the exact published artifacts as required by sections B-D.
+
+The target is a working, verifiably correct TASK-008 brief-to-TimelineIR foundation. Do not optimize for a green status label or a claimed test pass. Preserve all scope boundaries and approval/security gates.
