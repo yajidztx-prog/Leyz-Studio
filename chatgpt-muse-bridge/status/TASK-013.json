@@ -1,1 +1,6 @@
-{"id":"TASK-013","status":"done","approved_by_user":true}
+{
+  "id": "TASK-013",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "The corrective attempt did not satisfy its required validation, test invocation, negative test coverage, and reproducible evidence criteria."
+}
