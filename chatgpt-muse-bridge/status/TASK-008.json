@@ -1,7 +1,1 @@
-{
-  "id": "TASK-008",
-  "status": "blocked",
-  "approved_by_user": true,
-  "scope": "stage 1 schema adapter only",
-  "reason": "TASK-011 verified provenance but found original acceptance criteria 1, 3, and 6 unmet and criterion 4 only partially met. TASK-012 is authorized to complete these bounded gaps."
-}
+{"id":"TASK-008","status":"done","approved_by_user":true}
