@@ -1,1 +1,6 @@
-{"id": "TASK-013", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-013",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "Prior independent audit found fixture mismatch, premature PASS reporting, import-path hacks, weak schema, and inadequate evidence; no verified remediation is present."
+}
