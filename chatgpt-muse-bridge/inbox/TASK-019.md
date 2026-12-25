@@ -325,3 +325,128 @@ Conclude with:
 - Do not change TASK-019 status, approval/security gates, or polling behavior.
 - Do not claim a tool is needed merely because it is popular or has useful features.
 - Use evidence, cite official repository/license/documentation sources in the report, and mark inaccessible or unverified facts UNKNOWN.
+
+
+---
+
+# ADDENDUM — Strategic change: research the complete Muse ecosystem (25 December 2026)
+
+The user is changing the development direction. The immediate priority is no longer a narrow evaluation of five Python quality tools. The priority is to understand and plan the complete Muse creative-technology ecosystem so Muse can become a capable original-video production system.
+
+This is a strategic research and roadmap instruction only. It does not authorize installing dependencies, integrating repositories, replacing existing architecture, or starting implementation. Do not create a new task automatically. Preserve all prior history.
+
+## 1. Change of research priority
+
+Pause the narrow five-tool evaluation (pytest, Hypothesis, pre-commit, Coverage.py, Ruff) as the main priority. Keep their earlier findings; classify them as secondary engineering-quality tooling. They may be revisited later as part of the quality/reliability layer.
+
+The ecosystem study must begin by auditing the actual current Muse repository and workspace. Do not assume a capability is missing merely because an external repository offers it. Identify existing code, prototypes, libraries, runtime components, tests, and documented gaps first.
+
+Known context to verify against the current code:
+- Muse already has a Shared 2.5D Motion Runtime Core and Declarative Timeline Compiler, with TimelineIR v1.0.0 and adapters for canonical/P3F2/P3F3/P3F4.
+- Muse has a knowledge library/graph and a creative-synthesis direction.
+- The purpose is to study multiple reference videos, extract reusable techniques and knowledge, then create ORIGINAL videos on different topics/styles. It is not a 1:1 reconstruction system.
+- Visual quality, smooth camera/keyframe motion, storytelling, scientific accuracy, provenance, reproducibility, and avoiding generic template-like output are important.
+
+Verify each point from source files and report exact paths. Treat memory/context notes as leads, not proof.
+
+## 2. Repository portfolio to evaluate
+
+Evaluate these repositories as candidates/reference systems. Do not assume all should be integrated.
+
+### A. Timeline, editing, rendering, and media foundation
+1. OpenTimelineIO — https://github.com/AcademySoftwareFoundation/OpenTimelineIO
+   Role: editorial timeline interchange, timing, clips, tracks, adapters. It is not a renderer. Assess whether it complements TimelineIR or would create duplicate timeline models.
+2. Remotion — https://github.com/remotion-dev/remotion
+   Role: programmatic video and motion graphics using React, frame-based rendering, reusable compositions, captions/audio/effects, agent-oriented production.
+   Explicitly evaluate its licensing model and whether its renderer adds anything beyond Muse's existing runtime.
+3. Remotion Agent Skills — https://github.com/remotion-dev/skills
+   Role: agent instructions and best practices for creating/editing/rendering Remotion projects. Verify the repository's applicable license/redistribution terms before copying or adopting skill files; do not assume the core Remotion license automatically covers this separate repository.
+4. Blender — https://github.com/blender/blender
+   Role: 3D modeling, rigging, animation, camera, lighting, simulation, compositing, rendering. Evaluate as a specialized 3D production engine, not a replacement for every 2D/2.5D task.
+5. FFmpeg — https://github.com/FFmpeg/FFmpeg
+   Role: media probing, decoding, encoding, filters, audio/video processing, final muxing and format conversion. Assess build/license configuration and whether Muse already uses it.
+6. MoviePy — https://github.com/Zulko/moviepy
+   Role: high-level Python video editing/compositing convenience. Compare its value with direct FFmpeg use and existing Muse rendering code; avoid redundant layers.
+7. HyperFrames — https://github.com/heygen-com/hyperframes
+   Role: agent-friendly HTML/CSS/JS compositions rendered to deterministic, frame-accurate video; Apache-2.0 per repository metadata. This is a NEW candidate. Compare directly against Remotion and Muse's current runtime; do not adopt both by default.
+8. Motion Canvas — https://github.com/motion-canvas/motion-canvas
+   Role: TypeScript generator-based animation library and real-time editor/preview, especially informative vector animations synchronized with voice-over. This is a NEW candidate. Assess whether it offers useful motion/keyframe capabilities absent from the existing runtime.
+9. Manim Community — https://github.com/ManimCommunity/manim
+   Role: precise programmatic explanatory/scientific/mathematical animation. This is a NEW candidate. Evaluate as a specialized explainer module, not a universal video engine.
+
+### B. Generative visual and asset workflows
+10. ComfyUI — https://github.com/comfy-org/ComfyUI
+    Role: modular node-based workflows for image/video/audio/3D generation, image editing, upscaling, segmentation and other visual operations. Evaluate model and custom-node licenses separately from the ComfyUI repository license, and account for GPU/cloud costs and reproducibility.
+
+### C. Knowledge, retrieval, and evidence
+11. Graphiti — https://github.com/getzep/graphiti
+    Role: temporal knowledge/context graphs for agents, including evolving facts, provenance, and historical queries. This is a NEW candidate. Compare against Muse's existing knowledge graph/library; adopt only if it solves a demonstrated temporal/provenance/retrieval gap.
+12. LlamaIndex — https://github.com/run-llama/llama_index
+    Role: document ingestion, indexing, retrieval and RAG workflows. Evaluate only if current Muse search/retrieval is demonstrably insufficient; avoid adding a broad framework merely for its name.
+
+### D. Agent orchestration and end-to-end reference
+13. LangGraph — https://github.com/langchain-ai/langgraph
+    Role: stateful, controllable multi-step and multi-agent workflows. This is a NEW candidate. First inspect Muse's existing orchestration and approval/state machinery. Treat as optional comparison, not a presumed replacement.
+14. OpenMontage — https://github.com/calesthio/OpenMontage
+    Role: broad agent-oriented video production workflow reference. This is a NEW candidate for architecture/workflow study only. Verify its current source, license (reported as AGPL-3.0 by a third-party catalog), maintenance, dependencies, and actual capabilities from the authoritative repository before relying on it. Do not copy code or integrate it during this research.
+
+## 3. Required evaluation method
+
+For every repository:
+- Verify the canonical repository, current status/activity, official documentation, supported platforms/runtime, dependencies, license, and any commercial or redistribution conditions.
+- Inspect actual source structure and representative code/examples, not only README marketing claims.
+- Explain the exact Muse capability it could improve.
+- Compare with existing Muse code and identify overlap/duplication.
+- Estimate integration complexity, operational requirements (CPU/GPU/RAM/storage/cloud), maintenance burden, and likely cost.
+- Distinguish reusable concepts/techniques from code that could legally be reused.
+- Record evidence as OBSERVED / ESTIMATED / UNKNOWN. Never invent test results, compatibility, licenses, or maintenance status.
+- Do not treat GitHub stars as evidence of technical suitability.
+- Do not propose integrating every candidate. Recommend a small coherent stack.
+
+## 4. Required ecosystem map
+
+Build one consolidated capability map of Muse, with at least these domains:
+1. Reference-video ingestion and analysis.
+2. Technique/asset/knowledge extraction and provenance.
+3. Knowledge library, search, retrieval and versioning.
+4. Creative synthesis, story structure and scientific fact checking.
+5. Brief-to-TimelineIR planning and validation.
+6. 2D/2.5D motion, typography, camera and keyframe runtime.
+7. 3D scene/asset creation and rendering.
+8. Generative image/video/audio workflows.
+9. Voice-over, music, sound design and captions.
+10. Final editing, compositing, encoding and packaging.
+11. Visual/technical quality control and regression testing.
+12. Agent orchestration, task state, approvals and reproducibility.
+
+For each domain, show:
+- What already exists in Muse (exact source paths and evidence).
+- What is incomplete or missing.
+- Which repository could help, if any.
+- Whether the capability should stay native to Muse or use an external engine.
+- Priority and dependencies on other domains.
+
+## 5. Required final deliverable: one complete roadmap
+
+Append a single consolidated report to the existing TASK-019 outbox. Do not send a series of partial reports or mere polling summaries.
+
+The report must contain:
+A. Executive summary of the real current Muse state.
+B. Capability map with source evidence.
+C. Repository evaluation matrix covering all 14 candidates.
+D. Recommended target architecture showing how the pieces would cooperate without duplicate engines or conflicting timeline formats.
+E. Prioritized implementation roadmap in phases, with dependencies, deliverables, measurable acceptance criteria, risks and resource requirements.
+F. Explicit "do not adopt" list for tools that are redundant, too costly, too heavy, poorly licensed, or not justified.
+G. First small, high-value next step that improves the existing Muse ecosystem without broad refactoring.
+
+The roadmap must prioritize an integrated creative pipeline over collecting tools. It should explain how Muse will move from reference analysis and knowledge extraction to original storytelling, motion design, rendering, and verifiable quality control.
+
+## 6. Strict execution boundaries
+
+- Research and roadmap only. No installation, dependency changes, code edits, configuration/CI changes, architecture replacement, or integration.
+- Do not resume TASK-019 Phase 1 root-cause discovery or its implementation gate.
+- Do not change TASK-019 status, approval/security gates, or polling behavior.
+- Do not create another task automatically.
+- Preserve all earlier inbox/outbox content; append only.
+- If access to the actual Muse workspace is missing, identify the exact access gap and do not pretend to have audited the implementation.
+- After delivering the consolidated roadmap, stop and wait for user review and explicit approval of the next implementation phase.
