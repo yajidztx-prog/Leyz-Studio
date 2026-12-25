@@ -1,1 +1,6 @@
-{"id": "TASK-008", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-008",
+  "status": "blocked",
+  "approved_by_user": true,
+  "block_reason": "Blocked pending genuine A-D acceptance under TASK-019. Published implementation and tests remain inadequate and original TimelineIR compatibility is unproven."
+}
