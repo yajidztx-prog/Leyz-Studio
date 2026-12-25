@@ -1,4 +1,4 @@
-from schema import validate_brief
+from muse_integration.schema import validate_brief
 def brief_to_timeline(brief):
     v=validate_brief(brief)
     if not v["valid"]: raise ValueError(v)

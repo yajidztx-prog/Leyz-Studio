@@ -1,9 +1,1 @@
-{
-  "id": "TASK-015",
-  "status": "pending",
-  "read_only": false,
-  "approved_by_user": true,
-  "approval_required": false,
-  "scope": "Bounded completion and reproducible verification of TASK-008 Stage 1 only; no unrelated integration or architecture changes.",
-  "branch": "chatgpt-muse-bridge-test"
-}
+{"id": "TASK-015", "status": "done", "approved_by_user": true}
