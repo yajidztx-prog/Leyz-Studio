@@ -1,7 +1,1 @@
-{
-  "id": "TASK-017",
-  "status": "pending",
-  "approved_by_user": true,
-  "block_reason": null,
-  "scope": "Resume existing TASK-017 A-D only. Address latest independent audit: inspect real Muse workspace/original TimelineIR contract first; complete published validators and separately named tests against exact published files/fixture; provide valid full test evidence and post-publication hash verification. Section E deferred."
-}
+{"id": "TASK-017", "status": "done", "approved_by_user": true}
