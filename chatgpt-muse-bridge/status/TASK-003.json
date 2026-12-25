@@ -1,0 +1,8 @@
+{
+  "id": "TASK-003",
+  "status": "pending",
+  "read_only": true,
+  "pre_approved": true,
+  "approval_scope": "Read OPERATIONS.md only; write TASK-003 result and status only",
+  "branch": "chatgpt-muse-bridge-test"
+}
