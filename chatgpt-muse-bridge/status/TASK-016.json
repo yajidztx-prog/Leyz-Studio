@@ -1,1 +1,6 @@
-{"id": "TASK-016", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-016",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "Independent audit found published evidence unchanged and noncompliant; required contract inspection, robust validators, separate tests, exact published-file imports, and verification details were not demonstrated."
+}
