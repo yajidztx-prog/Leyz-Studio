@@ -1,1 +1,6 @@
-{"id": "TASK-017", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-017",
+  "status": "blocked",
+  "approved_by_user": true,
+  "block_reason": "Blocked. Prior acceptance A-D remains unproven; historical done status was not supported by independent evidence."
+}
