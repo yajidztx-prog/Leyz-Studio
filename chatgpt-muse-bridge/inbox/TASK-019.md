@@ -193,3 +193,34 @@ The latest outbox report titled "TASK-019 Phase1 Complete Evidence and Minimal R
 7. If the evidence cannot be produced, mark TASK-019 blocked and state precisely what access is missing. Do not fabricate details or substitute an invented contract.
 
 The user has authorized fixing the existing TASK-008 foundation, but has not authorized bypassing verification or changing implementation against an unverified contract. Preserve all original scope restrictions.
+
+
+---
+
+# ADDENDUM — Candidate repositories for improving TASK-019 verification (25 December 2026)
+
+The user asked to pass along repository candidates that may help Muse solve the current engineering/verification problem. This is a research note only, not authorization to install tools or add dependencies.
+
+Candidate repositories:
+1. pytest — https://github.com/pytest-dev/pytest
+   Potential use: structured Python test discovery, fixtures, assertions, and clearer test reporting.
+2. Hypothesis — https://github.com/HypothesisWorks/hypothesis
+   Potential use: property-based testing to explore edge cases beyond hand-written examples.
+3. pre-commit — https://github.com/pre-commit/pre-commit
+   Potential use: repeatable local checks before commits; evaluate only if the repository already has an appropriate hook workflow.
+4. Coverage.py — https://github.com/nedbat/coveragepy
+   Potential use: measure which code paths are exercised by tests.
+5. Ruff — https://github.com/astral-sh/ruff
+   Potential use: Python linting and basic static checks.
+
+Instructions and boundaries:
+- Do not install, add, or upgrade any dependency as part of this note.
+- Do not modify implementation, tests, project configuration, CI, or architecture.
+- Do not create a new task.
+- Do not interrupt or bypass the user's hold on TASK-019 Phase 1. No work is to start until the user explicitly resumes it.
+- When TASK-019 is resumed and its read-only evidence gate is completed, first inspect which equivalent capabilities already exist in the current project/tooling.
+- For each candidate, explain the specific current problem it could address, whether an existing tool already covers it, compatibility and maintenance implications, license, and whether adoption is genuinely necessary.
+- Prefer existing Python standard-library unittest and existing project tooling if they can meet the acceptance criteria. A new repository is not automatically an improvement.
+- Report recommendations only. Any installation, dependency addition, configuration change, or implementation requires separate user approval.
+
+This note does not change TASK-019 status, phase, scope, or the existing read-only/hold gate.
