@@ -1,1 +1,6 @@
-{"id":"TASK-012","status":"done","approved_by_user":true}
+{
+  "id": "TASK-012",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "Claimed PASS was not supported by implementation and test evidence. TASK-013 created to address the remaining bounded Stage 1 acceptance gaps."
+}
