@@ -52,3 +52,18 @@ Write a detailed result to chatgpt-muse-bridge/outbox/TASK-017-result.md. Keep s
 
 ## Scope clarification
 Per the user's approval, TASK-017 is limited to sections A-D. External technology research (OpenTimelineIO, Blender, Remotion, and knowledge-graph/retrieval candidates) is deferred to a separate future task. Do not perform that research under TASK-017. No Three.js/Remotion stop-or-replace decision is authorized here.
+
+## Retry directive after independent audit (A-D only)
+The previous submitted result did NOT pass acceptance. Do not treat the existing outbox report or the existing published files as completed work. The current published `schema.py`, `adapter.py`, and `tests/test_adapter.py` were independently inspected and remain inadequate:
+- `schema.py` lacks finite-number checks, robust malformed-object checks, and the required constraints schema validation.
+- `adapter.py` imports `muse_integration.schema`, so it is not self-contained and does not prove the published implementation is the one used.
+- `tests/test_adapter.py` imports `muse_integration`, contains only one combined test, and reads a fixture from `muse_integration/fixtures/` rather than the published fixture.
+These are confirmed blockers, not suggestions.
+
+Resume only this existing TASK-017, sections A-D. Do not create a new task. First establish access to the real Muse workspace and original TimelineIR source. If you cannot access that workspace/source, stop and report the exact access/path failure; do not guess a path or invent a contract. If accessible, implement and test the exact files under `chatgpt-muse-bridge/evidence/task-008/` as specified above.
+
+Mandatory test rule: the test command must execute the published test file and import/load the published `schema.py` and `adapter.py` by their exact repository paths, without importing `muse_integration`, without copying their contents elsewhere, and without `sys.path` hacks. The test must load the published fixture by its exact path. A command targeting `muse_integration.tests.test_adapter` is an automatic failure.
+
+Before reporting completion, fetch the committed published files from this branch again, recompute hashes, and document the exact comparison procedure and results. If workspace source files are inaccessible or cannot be compared byte-for-byte, state that plainly and keep the task blocked. Do not mark TASK-008 or TASK-017 done on partial evidence.
+
+Do not perform section E research. It is deferred to a separate task. Do not make any Three.js/Remotion stop-or-replace decision.
