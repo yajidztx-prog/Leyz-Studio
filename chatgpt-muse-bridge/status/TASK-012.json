@@ -1,1 +1,6 @@
-{"id":"TASK-012","status":"done","approved_by_user":true}
+{
+  "id": "TASK-012",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "TASK-012's original claimed PASS was unsupported; subsequent TASK-013 correction also failed independent acceptance review. Retain blocked status as historical result."
+}
