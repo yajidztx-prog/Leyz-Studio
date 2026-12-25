@@ -224,3 +224,30 @@ Instructions and boundaries:
 - Report recommendations only. Any installation, dependency addition, configuration change, or implementation requires separate user approval.
 
 This note does not change TASK-019 status, phase, scope, or the existing read-only/hold gate.
+
+
+---
+
+# ADDENDUM — Clarification after polling report (25 December 2026)
+
+The latest outbox update titled "Evaluation Report TASK-019" is NOT a repository evaluation report. It only repeats polling metadata, the earlier adapter-gap summary, the seven-test claim, and the existing hold. It contains no substantive evaluation of the five candidate repositories.
+
+This clarification is feedback only. It does NOT resume Phase 1, authorize research execution, or change the existing hold. Do not start any work until the user explicitly resumes it.
+
+When the user explicitly resumes the candidate-research note, a valid evaluation report must address each of the five candidates separately:
+- pytest
+- Hypothesis
+- pre-commit
+- Coverage.py
+- Ruff
+
+For each candidate, provide:
+1. The exact TASK-019 problem it could help address.
+2. Whether the current project or standard-library tooling already provides equivalent capability, with evidence from inspected project files/configuration.
+3. Compatibility and maintenance implications for the actual project environment.
+4. License, verified from the repository's authoritative license file or official documentation.
+5. Whether adoption is genuinely necessary, and why or why not.
+
+Research must be read-only. Do not install dependencies, add or upgrade packages, modify implementation/tests/configuration/CI/architecture, create another task, or alter approval/security/polling behavior. Prefer existing unittest and existing project tooling when sufficient. Mark unverified details UNKNOWN; do not infer them.
+
+Until explicit resumption, do not perform the research or any implementation. Keep TASK-019 pending and preserve the Phase 1 hold.
