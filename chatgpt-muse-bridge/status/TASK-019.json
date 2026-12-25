@@ -1,1 +1,7 @@
-{"id": "TASK-019", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-019",
+  "status": "pending",
+  "approved_by_user": true,
+  "phase": "root_cause_discovery_read_only",
+  "note": "Reopened because prior done claim lacks independently verifiable evidence. Follow the 2026-12-25 addendum in inbox; no implementation until Phase 1 evidence is reviewed."
+}
