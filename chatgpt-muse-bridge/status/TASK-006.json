@@ -1,0 +1,9 @@
+{
+  "id": "TASK-006",
+  "status": "pending",
+  "read_only": true,
+  "pre_approved": true,
+  "approval_required": false,
+  "approval_scope": "Read existing Muse repository, skills, Knowledge Hub, documentation and prior reports; create only chatgpt-muse-bridge/outbox/TASK-006-result.md and chatgpt-muse-bridge/status/TASK-006.json. No implementation or changes to existing files, code, configuration, dependencies, datasets, production, TASK-004 or TASK-005.",
+  "branch": "chatgpt-muse-bridge-test"
+}
