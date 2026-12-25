@@ -1,6 +1,7 @@
 {
   "id": "TASK-017",
-  "status": "blocked",
+  "status": "pending",
   "approved_by_user": true,
-  "scope": "A-D only; external technology research E deferred to a separate task. Independent review found the submitted report does not demonstrate acceptance: it cites a muse_integration test command explicitly prohibited by TASK-017, omits the required separate test results and full execution evidence, and provides no demonstrated byte-identity comparison or post-publication independent verification."
+  "scope": "Retry A-D only: previous implementation and tests failed independent acceptance. Diagnose actual Muse workspace/TimelineIR contract, remediate exact published evidence files, test those exact files and fixture without muse_integration imports or sys.path hacks, and provide full reproducible evidence plus post-publication hash verification. Section E repository research is deferred; no Three.js/Remotion replacement decision.",
+  "approval_required": false
 }
