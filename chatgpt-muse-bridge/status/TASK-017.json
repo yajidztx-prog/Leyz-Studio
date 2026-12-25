@@ -1,0 +1,8 @@
+{
+  "id": "TASK-017",
+  "status": "pending",
+  "read_only": false,
+  "approved_by_user": true,
+  "approval_required": false,
+  "scope": "Diagnose and remediate TASK-008 Stage 1 only; inspect original TimelineIR contract, fix published evidence and test exact published files, or remain blocked if contract cannot be verified."
+}
