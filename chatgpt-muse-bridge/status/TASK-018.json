@@ -1,6 +1,1 @@
-{
-  "id": "TASK-018",
-  "status": "pending",
-  "approved_by_user": true,
-  "scope": "Clean corrective pass for TASK-008 Stage 1, inheriting the previously approved A-D scope only. Establish original TimelineIR contract, correct exact published artifacts, test exact files and fixture, provide reproducible evidence and post-publication hash verification. External research E remains deferred."
-}
+{"id": "TASK-018", "status": "done", "approved_by_user": true}

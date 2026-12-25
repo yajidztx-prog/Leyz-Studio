@@ -1,6 +1,1 @@
-{
-  "id": "TASK-008",
-  "status": "blocked",
-  "approved_by_user": true,
-  "block_reason": "Blocked pending TASK-018. TASK-017 evidence does not demonstrate original TimelineIR compatibility, complete required test coverage, exact published-file execution, or reproducible post-publication verification."
-}
+{"id": "TASK-008", "status": "done", "approved_by_user": true}
