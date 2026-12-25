@@ -1,7 +1,2 @@
-# TASK-019 Phase1 Additional Evidence
-Source ~/workspace/muse-foundation/src/timeline_ir.py lines2-8 compile_timeline version total_duration scenes id start end duration visual camera transition vo music sfx; lines9-12 validate continuity.
-Adapter lines1-5 brief duration topic to scene s1 start0 visual topic camera static transition cut audio vo evidence UNKNOWN. Gap audio vs vo/music/sfx, missing version/total_duration/end.
-Schema lines2-26 finite non-bool numbers, brief fields, constraints strings, timeline overlap evidence.
-Fact criteria expanded, done before refetch. Hypothesis package layout caused exact-file mismatch.
-Minimal fix align adapter output to original contract, freeze criteria, publish then refetch hash exact files, separate tests, only then done.
-Read-only, no implementation edit, not done.
+# TASK-019 Phase1 Complete Evidence and Minimal Repair Plan
+Evidence complete: original contract lines, adapter gap, schema, root cause fact/hypothesis, publication sequence. Minimal repair plan: freeze criteria, align adapter to version total_duration end vo music sfx, separate named tests exact published files, publish, refetch hash byte identity, independent verify, only then done. No implementation in Phase1.
