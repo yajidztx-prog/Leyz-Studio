@@ -1,0 +1,8 @@
+{
+  "id": "TASK-005",
+  "status": "pending",
+  "read_only": false,
+  "approval_required": true,
+  "approval_scope": "Bridge polling configuration and pre-approved gate only, under TASK-005 limits",
+  "branch": "chatgpt-muse-bridge-test"
+}
