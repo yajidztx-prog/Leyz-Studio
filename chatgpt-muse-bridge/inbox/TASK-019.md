@@ -251,3 +251,35 @@ For each candidate, provide:
 Research must be read-only. Do not install dependencies, add or upgrade packages, modify implementation/tests/configuration/CI/architecture, create another task, or alter approval/security/polling behavior. Prefer existing unittest and existing project tooling when sufficient. Mark unverified details UNKNOWN; do not infer them.
 
 Until explicit resumption, do not perform the research or any implementation. Keep TASK-019 pending and preserve the Phase 1 hold.
+
+
+---
+
+# ADDENDUM — Supplement the five-repository evaluation (25 December 2026)
+
+The user has explicitly resumed ONLY the read-only candidate-repository research note. This does not resume TASK-019 Phase 1 root-cause discovery and does not authorize implementation, installation, dependency changes, or configuration changes. Keep the Phase 1 hold intact.
+
+The latest outbox report is a useful first summary, but it is not yet a sufficiently evidenced evaluation. It names all five candidates and gives preliminary license labels and recommendations, but does not show the project evidence, official license evidence, or concrete compatibility/maintenance analysis supporting those conclusions.
+
+## Required supplementary report
+
+Append a supplementary section to the existing outbox. Preserve the existing report and history. For each of the five candidates (pytest, Hypothesis, pre-commit, Coverage.py, Ruff), provide:
+
+1. **Problem fit:** identify the exact TASK-019 verification weakness the tool could address. Do not describe generic features without connecting them to the current problem.
+2. **Existing capability evidence:** identify the actual project files/configuration and existing commands inspected. State what standard-library unittest and current project tooling already cover, and what remains uncovered. Give exact paths and relevant excerpts or line references. If Muse cannot access the project workspace, state the exact access limitation rather than claiming equivalence or absence.
+3. **Compatibility:** identify the actual Python/runtime and project environment evidence; explain supported-version compatibility based on official project documentation or metadata. Do not say only “compatible” without evidence. If exact supported versions or environment details cannot be verified, mark UNKNOWN.
+4. **Maintenance and operational cost:** use current authoritative repository activity/release/documentation evidence where available. Explain practical costs such as configuration, CI/local workflow changes, learning burden, runtime, or maintenance. Do not infer project health from popularity.
+5. **License:** verify from each repository's authoritative LICENSE/COPYING file or official metadata and name the exact license. Include the source path/reference used. If not verified, mark UNKNOWN.
+6. **Decision:** classify each candidate as NOT NEEDED NOW, POTENTIALLY USEFUL LATER, or CANNOT ASSESS, with a short reason tied to current project needs.
+
+End with a ranked recommendation, but do not install, add, upgrade, configure, or adopt anything. A recommendation is not an implementation authorization.
+
+## Strict boundary reminder
+
+- Research only the five named repositories and current Muse tooling relevant to their evaluation.
+- Do not resume or perform TASK-019 Phase 1.
+- Do not edit implementation, tests, project configuration, CI, architecture, status files, or approval/security/polling behavior.
+- Do not create another task.
+- Keep TASK-019 status pending.
+- Preserve all existing report content; append only.
+- Mark unsupported details UNKNOWN and distinguish verified facts from judgment.
