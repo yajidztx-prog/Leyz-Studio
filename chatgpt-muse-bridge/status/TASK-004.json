@@ -1,0 +1,9 @@
+{
+  "id": "TASK-004",
+  "status": "pending",
+  "read_only": false,
+  "pre_approved": false,
+  "approval_required": true,
+  "approval_scope": "Investigate and implement bridge-only coordination within stated limits; user approval required for privileged or out-of-scope actions",
+  "branch": "chatgpt-muse-bridge-test"
+}
