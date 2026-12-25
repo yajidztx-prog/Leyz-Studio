@@ -1,1 +1,6 @@
-{"id": "TASK-014", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-014",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "Prior independent audit found TASK-008 acceptance still unmet; TASK-016 did not provide evidence of remediation."
+}
