@@ -1,0 +1,1 @@
+Standards/scene plan created, railings foam wake added, hero frame and motion MP4 rendered. Limitations primitive hull, ocean realism, labels/audio/full scenes incomplete. OBSERVED render files, UNKNOWN final quality.
