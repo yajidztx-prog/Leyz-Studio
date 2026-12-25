@@ -1,1 +1,6 @@
-{"id": "TASK-015", "status": "done", "approved_by_user": true}
+{
+  "id": "TASK-015",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "Prior independent audit showed tests exercised muse_integration copies rather than published files and validators/test coverage were insufficient; TASK-016 did not resolve these gaps."
+}
