@@ -1,1 +1,6 @@
-{"id":"TASK-009","status":"done","approved_by_user":true}
+{
+  "id": "TASK-009",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "TASK-008 provenance and actual test execution evidence remain unverified; prior PASS claim is insufficient."
+}
