@@ -1,9 +1,8 @@
 {
   "id": "TASK-005",
-  "status": "approved",
+  "status": "needs_approval",
   "read_only": false,
   "approval_required": true,
-  "approval_scope": "Bridge polling configuration and pre-approved gate only, under TASK-005 limits",
-  "approved_by": "User via ChatGPT conversation",
+  "approval_scope": "Changing scheduler configuration and especially approval-gate behavior requires explicit user approval. Diagnostic/read-only inspection may proceed only if the existing Muse policy allows it; do not change configuration or gate until approval.",
   "branch": "chatgpt-muse-bridge-test"
 }
