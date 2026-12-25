@@ -1,11 +1,1 @@
-{
-  "id": "TASK-008",
-  "status": "pending",
-  "read_only": false,
-  "approved_by_user": true,
-  "approval_required": false,
-  "scope": "bounded Stage 1 shared schema, brief-to-TimelineIR adapter, validation and tests only; branch chatgpt-muse-bridge-test",
-  "topic": "Why wombat poop is cube-shaped",
-  "created_by": "ChatGPT",
-  "created_at": "2026-12-25"
-}
+{"id":"TASK-008","status":"done","approved_by_user":true,"scope":"stage 1 schema adapter only"}
