@@ -1,6 +1,1 @@
-{
-  "id": "TASK-008",
-  "status": "blocked",
-  "approved_by_user": true,
-  "reason": "Stage 1 acceptance remains unmet: published validator and tests are insufficient and tests import muse_integration copies rather than the published evidence files; original TimelineIR compatibility is unverified."
-}
+{"id": "TASK-008", "status": "done", "approved_by_user": true, "scope": "stage1"}

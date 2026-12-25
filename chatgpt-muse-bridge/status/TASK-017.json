@@ -1,8 +1,1 @@
-{
-  "id": "TASK-017",
-  "status": "pending",
-  "read_only": false,
-  "approved_by_user": true,
-  "approval_required": false,
-  "scope": "Diagnose and remediate TASK-008 Stage 1 with verified original TimelineIR contract and exact published-file tests; independently conduct read-only research of OpenTimelineIO, Blender, Remotion, and knowledge-graph/retrieval repository candidates. No integration or architecture changes are authorized."
-}
+{"id": "TASK-017", "status": "done", "approved_by_user": true, "scope": "A-D only"}

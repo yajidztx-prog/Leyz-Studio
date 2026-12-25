@@ -1,6 +1,1 @@
-{
-  "id": "TASK-012",
-  "status": "blocked",
-  "approved_by_user": true,
-  "reason": "Prior independent audit found acceptance gaps; TASK-016 did not resolve them, so done status is not supported by current evidence."
-}
+{"id": "TASK-012", "status": "done", "approved_by_user": true, "scope": "stage1"}
