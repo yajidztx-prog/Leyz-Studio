@@ -1,1 +1,6 @@
-{"id":"TASK-010","status":"done","approved_by_user":true}
+{
+  "id": "TASK-010",
+  "status": "blocked",
+  "approved_by_user": true,
+  "reason": "Required provenance and test execution evidence absent from committed result."
+}
